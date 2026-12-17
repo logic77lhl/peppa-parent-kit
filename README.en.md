@@ -32,7 +32,8 @@ peppa-parent-kit/
 │   └── MANIFEST.json                     # dataset scope: counts / gaps / season numbering
 ├── tools/
 │   ├── content_check.py                  # quality checker: schema / counts / interlock / repetition / difficulty
-│   └── render_daily_cards.py             # content JSON → A4 two-column printable HTML(/PDF)
+│   ├── render_daily_cards.py             # content JSON → A4 two-column printable HTML(/PDF)
+│   └── batch_generate.py                 # batch generation: 30-day anti-repetition + self-check + resume
 ├── samples/
 │   └── content_gold.json                 # gold sample: 3 episodes fully filled
 └── docs/
@@ -139,13 +140,28 @@ State which scope a number belongs to before citing it.
 
 ---
 
-## Suggested batch workflow
+## Batch generation workflow
 
-1. Use `data/tvmaze_peppa_episodes.json` summaries as `plot.source_en`.
-2. Generate `content` episode by episode — **the prompt must include the words and questions used in the previous 30 days**. This is what prevents repetition.
-3. Merge into one JSON and run `tools/content_check.py`.
-4. Fix every error; judge warnings one by one.
-5. Validate with `--limit 10`, then run the full batch.
+`tools/batch_generate.py` automates anti-repetition: for each episode it injects the words / questions / activities / key lines used in the last 30 days into the prompt, self-checks the result with the business rules, retries on errors, and supports resuming.
+
+It uses the OpenAI-compatible service from environment variables (`WB2API_BASE` + `WB2API_KEY`/`WORKBUDDY_API_KEY`):
+
+```bash
+# small pilot first
+python tools/batch_generate.py --limit 10 --model global:hy4flash
+
+# then run the full batch (--start/--end for range, --out for output)
+python tools/batch_generate.py --model global:hy4flash --out data/generated_content.json
+
+# validate the result immediately
+python tools/content_check.py data/generated_content.json
+```
+
+Notes:
+
+- With **thinking models** (e.g. hy4flash), reasoning eats most of the token budget; the script defaults to `max_tokens=20000` so the JSON body is complete. Raise it if a different model truncates.
+- Episodes without an English summary (110 of them) are skipped and reported; backfill from TMDB/subtitles first.
+- Content quality (factual accuracy, whether key lines are real quotes) still needs human spot-checking; the machine only guarantees structure / counts / interlock / repetition / difficulty.
 
 ---
 

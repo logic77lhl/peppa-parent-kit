@@ -36,7 +36,8 @@ peppa-parent-kit/
 │   └── MANIFEST.json                     # 数据集口径：集数 / 缺失数 / 季号体系
 ├── tools/
 │   ├── content_check.py                  # 质量校验器：结构(schema)/数量/咬合/重复/难度
-│   └── render_daily_cards.py             # 内容 JSON → A4 双栏打印版 HTML(/PDF)
+│   ├── render_daily_cards.py             # 内容 JSON → A4 双栏打印版 HTML(/PDF)
+│   └── batch_generate.py                 # 批量生成：30 天滑窗防重复 + 自检 + 断点续跑
 ├── samples/
 │   └── content_gold.json                 # 黄金样例：3 集完整填写
 └── docs/
@@ -148,13 +149,30 @@ TVMaze 无需 API key。缺失的 110 集可由 TMDB 或字幕回填，
 
 ---
 
-## 批量生成建议流程
+## 批量生成流程
 
-1. 以 `data/tvmaze_peppa_episodes.json` 的 summary 作为 `plot.source_en`
-2. LLM 逐集生成 `content`，**输入需包含前 30 天已用词与已用问题**（防重复的关键）
-3. 合并为单个 JSON，跑 `tools/content_check.py`
-4. 错误必须修，警告逐条判断
-5. 先 `--limit 10` 验证质量，再放开全量
+仓库提供 `tools/batch_generate.py`，把"防重复"这件事自动化：每生成一集，自动把最近 30 天已用的单词/提问/玩法/金句注入 prompt，生成后立刻跑业务规则自检，有错自动重试，并支持断点续跑。
+
+接口走环境变量里的 OpenAI 兼容服务（`WB2API_BASE` + `WB2API_KEY`/`WORKBUDDY_API_KEY`）：
+
+```bash
+# 先小批量试点 10 集
+python tools/batch_generate.py --limit 10 --model global:hy4flash
+
+# 验证通过后放开（ --start/--end 指定区间， --out 指定输出）
+python tools/batch_generate.py --model global:hy4flash --out data/generated_content.json
+
+# 生成结果立即校验
+python tools/content_check.py data/generated_content.json
+```
+
+注意：
+
+- 模型是**思考模型**时（如 hy4flash），`reasoning` 会吃掉大量 token，脚本默认 `max_tokens=20000` 保证正文完整；换模型若出现 JSON 截断，调大该值。
+- 110 集无英文 summary 的会被跳过并计入报告，需先从 TMDB/字幕回填后才能生成。
+- 内容质量（事实准确、金句是否原句）仍需人工抽检，机器只保证结构/数量/咬合/重复/难度。
+
+手动流程等价于：以 `data/tvmaze_peppa_episodes.json` 的 summary 作为 `plot.source_en` → 逐集生成 `content`（输入含前 30 天已用词与问题）→ 合并 JSON → 跑 `tools/content_check.py`。
 
 ---
 
