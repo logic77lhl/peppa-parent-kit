@@ -2,7 +2,7 @@
 
 # Peppa Parent Kit
 
-> Turn *Peppa Pig* episodes into printable parent–child reading material: **a per-episode content schema + plot data for 446 episodes + a quality checker + a print renderer**.
+> Turn *Peppa Pig* episodes into printable parent–child reading material: **a per-episode content schema + TVMaze plot data + a quality checker + a print renderer**.
 
 This is not "yet another template generator". It solves one specific problem:
 **how do you make 400+ days genuinely different from each other, and prove it with a machine?**
@@ -28,10 +28,11 @@ peppa-parent-kit/
 ├── schema/
 │   └── peppa_daily_content.schema.json   # JSON Schema (draft 2020-12)
 ├── data/
-│   └── tvmaze_peppa_episodes.json        # 446 English plot summaries (TVMaze public API)
+│   ├── tvmaze_peppa_episodes.json        # TVMaze 9 seasons, 451 episodes (341 with a summary)
+│   └── MANIFEST.json                     # dataset scope: counts / gaps / season numbering
 ├── tools/
-│   ├── content_check.py                  # quality checker: structure / counts / interlock / repetition / difficulty
-│   └── render_daily_cards.py             # content JSON → A4 two-column printable PDF
+│   ├── content_check.py                  # quality checker: schema / counts / interlock / repetition / difficulty
+│   └── render_daily_cards.py             # content JSON → A4 two-column printable HTML(/PDF)
 ├── samples/
 │   └── content_gold.json                 # gold sample: 3 episodes fully filled
 └── docs/
@@ -45,12 +46,19 @@ peppa-parent-kit/
 ```bash
 git clone https://github.com/logic77lhl/peppa-parent-kit.git
 cd peppa-parent-kit
+pip install -r requirements.txt            # jsonschema + pytest
 
 # validate a content file (exit code 0 = pass)
 python tools/content_check.py samples/content_gold.json
 
-# render the printable version (needs Edge + pymupdf)
+# render: defaults to samples/content_gold.html
 python tools/render_daily_cards.py
+python tools/render_daily_cards.py --input samples/content_gold.json --out my_cards
+# add --pdf to render via local Edge (in PATH, or set EDGE_PATH)
+python tools/render_daily_cards.py --pdf
+
+# run tests
+python -m pytest -q
 ```
 
 ---
@@ -94,7 +102,7 @@ episodes: 3   errors: 0   warnings: 0
   ✓ all clear
 ```
 
-Five categories:
+Five categories (JSON Schema structural validation first, then these business rules; falls back to built-in checks if jsonschema is absent):
 
 | Category | Checks |
 |---|---|
@@ -112,15 +120,22 @@ Measured: the gold sample gets **0 errors, 0 warnings**; older template-generate
 
 | Data | Source | Coverage |
 |---|---|---|
-| Episode list | Bilibili 12-season verified table (446 episodes, Chinese + English) | 100% |
-| Plot summaries | [TVMaze](https://www.tvmaze.com/shows/4972/peppa-pig) public API | complete for S1–S5; partial after S6 |
-| Chinese plot / questions / activities | LLM, grounded on those summaries | — |
+| Plot summaries (in-repo data file) | [TVMaze](https://www.tvmaze.com/shows/4972/peppa-pig) public API | 9 seasons, 451 episodes; 341 with a summary, 110 empty |
+| Episode list (planning) | Bilibili 12-season verified table (446 episodes) | reference table **not in this repo**; planning only |
+| Chinese plot / questions / activities | LLM, grounded on those summaries | repo contains only a 3-episode gold sample |
 
-TVMaze needs no API key. The missing part (~111 episodes) can be backfilled from TMDB or subtitles; `plot.source` already carries the provenance.
+Exact counts, gaps and season numbering: [data/MANIFEST.json](data/MANIFEST.json).
 
-### About season numbering
+TVMaze needs no API key. The missing 110 episodes can be backfilled from TMDB or subtitles; `plot.source` already carries the provenance.
 
-The same episodes ship as different season numbers in different markets (TMDB 9, mainland China 11, Bilibili 12). This repo uses the **Bilibili 12-season numbering**; cite it when referencing.
+### About season numbering (important)
+
+The same episodes ship as different season numbers in different markets (TVMaze/TMDB 9, mainland China 11, Bilibili 12). Do not mix the two scopes:
+
+- **The plot data file** uses TVMaze 9-season numbering (451 episodes) — this is the actual in-repo data.
+- **446 episodes / Bilibili 12 seasons** is the planning episode list; the verified table is not yet in the repo.
+
+State which scope a number belongs to before citing it.
 
 ---
 
@@ -136,7 +151,7 @@ The same episodes ship as different season numbers in different markets (TMDB 9,
 
 ## Print rendering
 
-`tools/render_daily_cards.py` turns content JSON into an A4 two-column printable PDF.
+`tools/render_daily_cards.py` turns content JSON into an A4 two-column printable HTML (add `--pdf` for PDF via Edge). Defaults to `samples/content_gold.json`; use `--input` / `--out` to override.
 
 Traps already handled in code:
 
@@ -144,6 +159,17 @@ Traps already handled in code:
 - **The complete overflow test**: total pages after printing must equal designed pages; any single overflowing page increases the total.
 - **When one column doesn't fit, go two columns** — halving the A4 height works far better than shrinking type.
 - Image blocks need `-webkit-print-color-adjust: exact` to survive the PDF.
+
+---
+
+## Tests
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q        # 9 tests: checker pass/fail + renderer fields/escaping
+```
+
+GitHub Actions (`.github/workflows/validate.yml`) runs the checker and tests on every push / PR.
 
 ---
 

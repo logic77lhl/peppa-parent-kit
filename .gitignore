@@ -1,28 +1,9 @@
-# Byte-compiled / cache
-__pycache__/
-*.py[cod]
-*.egg-info/
-
-# 虚拟环境
-.venv/
-venv/
-env/
-
-# 生成产物（体积大，可由 schema + data 重新生成）
+# 直接运行脚本、导入 tools 模块、pytest 与渲染产物
+tools/__pycache__/
+tests/__pycache__/
+.pytest_cache/
+*.pyc
+samples/*.html
+samples/*.pdf
+*.html
 *.pdf
-*.png
-*.jpg
-output/
-dist/
-build/
-
-# 编辑器
-.vscode/
-.idea/
-*.swp
-.DS_Store
-
-# 本地覆盖配置
-.env
-local.json
-*.local

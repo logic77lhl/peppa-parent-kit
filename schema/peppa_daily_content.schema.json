@@ -89,7 +89,7 @@
 
     "content": {
       "type": "object",
-      "required": ["plot", "core", "beats", "words", "lines", "ask", "play", "checkin"],
+      "required": ["plot", "core", "beats", "words", "lines", "ask", "play"],
       "properties": {
         "plot": {"$ref": "#/$defs/plot"},
         "core": {"$ref": "#/$defs/core"},
@@ -225,7 +225,7 @@
       "type": "object",
       "required": ["activity", "duration_min"],
       "properties": {
-        "activity": {"type": "string", "maxLength": 80, "description": "怎么玩，必须用家里现成东西"},
+        "activity": {"type": "string", "maxLength": 120, "description": "怎么玩，必须用家里现成东西"},
         "duration_min": {"type": "integer", "minimum": 1, "maximum": 20},
         "materials": {"type": "array", "items": {"type": "string"}, "description": "需要准备的材料"},
         "indoor": {"type": "boolean", "description": "是否适合室内/雨天"},
@@ -238,7 +238,7 @@
       "required": ["kind", "text"],
       "properties": {
         "kind": {"type": "string", "enum": ["发音", "文化", "育儿", "安全"]},
-        "text": {"type": "string", "maxLength": 60}
+        "text": {"type": "string", "maxLength": 80}
       }
     },
 

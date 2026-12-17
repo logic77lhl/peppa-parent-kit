@@ -4,7 +4,7 @@
 
 # 小猪佩奇 · 亲子共读内容工具包
 
-> 把《小猪佩奇》剧集变成可打印的亲子阅读材料：**逐集内容 schema + 446 集剧情数据 + 质量校验器 + 打印渲染器**。
+> 把《小猪佩奇》剧集变成可打印的亲子阅读材料：**逐集内容 schema + TVMaze 剧情数据 + 质量校验器 + 打印渲染器**。
 
 这个仓库不是「又一个模板生成器」。它解决的是一个具体问题：
 **如何为 400+ 集内容保证「每一天真的不一样」，并且能被机器检查出来。**
@@ -32,10 +32,11 @@ peppa-parent-kit/
 ├── schema/
 │   └── peppa_daily_content.schema.json   # JSON Schema (draft 2020-12)
 ├── data/
-│   └── tvmaze_peppa_episodes.json        # 446 集英文剧情摘要（TVMaze 公开 API）
+│   ├── tvmaze_peppa_episodes.json        # TVMaze 9 季 451 集英文剧情摘要（其中 341 集有 summary）
+│   └── MANIFEST.json                     # 数据集口径：集数 / 缺失数 / 季号体系
 ├── tools/
-│   ├── content_check.py                  # 质量校验器：结构/数量/咬合/重复/难度
-│   └── render_daily_cards.py             # 内容 JSON → A4 双栏打印版 PDF
+│   ├── content_check.py                  # 质量校验器：结构(schema)/数量/咬合/重复/难度
+│   └── render_daily_cards.py             # 内容 JSON → A4 双栏打印版 HTML(/PDF)
 ├── samples/
 │   └── content_gold.json                 # 黄金样例：3 集完整填写
 └── docs/
@@ -49,12 +50,20 @@ peppa-parent-kit/
 ```bash
 git clone https://github.com/logic77lhl/peppa-parent-kit.git
 cd peppa-parent-kit
+pip install -r requirements.txt            # jsonschema（结构校验）+ pytest（测试）
 
 # 校验内容文件（退出码 0 = 通过）
 python tools/content_check.py samples/content_gold.json
 
-# 渲染打印版（需要 edge + pymupdf）
+# 渲染打印版：默认输出 samples/content_gold.html
 python tools/render_daily_cards.py
+# 指定输入 / 输出名：
+python tools/render_daily_cards.py --input samples/content_gold.json --out my_cards
+# 想直接出 PDF（需本机 Edge / msedge 在 PATH，或用 EDGE_PATH 指定）：
+python tools/render_daily_cards.py --pdf
+
+# 跑测试
+python -m pytest -q
 ```
 
 ---
@@ -100,7 +109,7 @@ $ python tools/content_check.py samples/content_gold.json
   ✓ 全部通过
 ```
 
-检查五类问题：
+检查五类问题（先经 JSON Schema 做结构校验，再跑下列业务规则；未装 jsonschema 时自动降级为内置结构检查）：
 
 | 类别 | 检查内容 |
 |---|---|
@@ -118,17 +127,24 @@ $ python tools/content_check.py samples/content_gold.json
 
 | 数据 | 来源 | 覆盖度 |
 |---|---|---|
-| 剧集清单 | B站 12 季核实表（446 集，中英对照） | 100% |
-| 剧情摘要 | [TVMaze](https://www.tvmaze.com/shows/4972/peppa-pig) 公开 API | S1–S5 完整；S6 后部分缺失 |
-| 中文剧情/提问/玩法 | LLM 基于上述摘要生成 | — |
+| 剧情摘要（本仓库数据文件） | [TVMaze](https://www.tvmaze.com/shows/4972/peppa-pig) 公开 API | 9 季 451 集，其中 341 集有 summary、110 集为空 |
+| 剧集清单（规划用） | B站 12 季核实表（446 集，中英对照） | 参考表**不在本仓库**；仅作为内容规划的剧集口径 |
+| 中文剧情/提问/玩法 | LLM 基于上述摘要生成 | 仓库内仅含 3 集黄金样例 |
 
-TVMaze 无需 API key。缺失部分（约 111 集）可由 TMDB 或字幕回填，
+精确集数、缺失数与季号体系见 [data/MANIFEST.json](data/MANIFEST.json)。
+
+TVMaze 无需 API key。缺失的 110 集可由 TMDB 或字幕回填，
 `plot.source` 字段已预留追溯能力。
 
-### 关于季号
+### 关于季号（重要）
 
-同一批剧集在不同市场被称为不同季号（TMDB 9 季 / 大陆 11 季 / B站 12 季）。
-本仓库统一采用 **B站 12 季口径**，引用时请注明。
+同一批剧集在不同市场被称为不同季号（TVMaze/TMDB 9 季 / 大陆 11 季 / B站 12 季）。
+两套口径不可混用：
+
+- **剧情数据文件**用 TVMaze 9 季口径（451 集）——这是仓库里实际的数据。
+- **446 集 / B站 12 季**是规划用的剧集清单口径，核实表尚未纳入仓库。
+
+引用某个数字前，先说明它属于哪一套口径。
 
 ---
 
@@ -144,7 +160,8 @@ TVMaze 无需 API key。缺失部分（约 111 集）可由 TMDB 或字幕回填
 
 ## 打印渲染
 
-`tools/render_daily_cards.py` 把内容 JSON 渲染成 A4 双栏打印版。
+`tools/render_daily_cards.py` 把内容 JSON 渲染成 A4 双栏打印版 HTML（加 `--pdf` 经 Edge 转 PDF）。
+默认读取 `samples/content_gold.json`，可用 `--input` / `--out` 指定输入输出。
 
 几个踩过的坑（都已在代码中处理）：
 
@@ -152,6 +169,17 @@ TVMaze 无需 API key。缺失部分（约 111 集）可由 TMDB 或字幕回填
 - **判断溢出的完备判据**：打印整本后总页数 == 设计页数，任何一页溢出都会让总页数变多
 - **单栏塞不下就改双栏**：A4 高度减半，比缩字号有效得多
 - 图片色块需要 `-webkit-print-color-adjust: exact` 才能在 PDF 里保留
+
+---
+
+## 测试
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q        # 9 项：校验器正向/负向 + 渲染器字段与转义
+```
+
+GitHub Actions（`.github/workflows/validate.yml`）在每次 push / PR 时自动跑校验与测试。
 
 ---
 

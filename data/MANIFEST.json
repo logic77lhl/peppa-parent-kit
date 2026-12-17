@@ -1,0 +1,11 @@
+{
+  "dataset": "tvmaze_peppa_episodes.json",
+  "generated_at": "2026-10-10",
+  "source": "TVMaze public API (https://www.tvmaze.com/shows/4972/peppa-pig)",
+  "season_numbering": "TVMaze 9-season numbering (NOT Bilibili 12-season)",
+  "season_count": 9,
+  "episode_count": 451,
+  "episodes_with_summary": 341,
+  "episodes_without_summary": 110,
+  "note": "本文件是仓库内实际剧情摘要数据集的口径说明。README 中提到的『B站12季446集核实表』是剧集清单来源，并不在本仓库内；引用集数时请以本 manifest 为准，避免混淆两套口径。"
+}

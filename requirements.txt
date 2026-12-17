@@ -1,0 +1,4 @@
+# 内容校验器核心只依赖标准库；以下为可选增强与开发依赖。
+# 安装：pip install -r requirements.txt
+jsonschema>=4.18          # 用 schema/peppa_daily_content.schema.json 做结构校验（未装时校验器自动降级）
+pytest>=7.0               # 运行 tests/
