@@ -309,6 +309,8 @@ def content_errors(content):
         if len(tp.get("text", "")) > 80:
             errs.append("tips.text 超长")
     for l in content.get("lines", []):
+        if not str(l.get("en", "")).strip() or not str(l.get("zh", "")).strip():
+            errs.append("lines 缺 en 或 zh")
         if len(l.get("why", "")) > 50:
             errs.append("lines.why 超长")
         if "repeat" in l and not isinstance(l["repeat"], bool):
@@ -331,6 +333,13 @@ def content_errors(content):
     for w in words:
         if w.get("pos") and w["pos"] not in {"n", "v", "adj", "adv", "num", "phrase"}:
             errs.append("words.pos 枚举")
+        # schema 只要求字段存在，空字符串能过——这里补上内容非空检查
+        for f in ("en", "ipa", "zh"):
+            if not str(w.get(f, "")).strip():
+                errs.append("words 缺 " + f)
+    for b in beats:
+        if not str(b.get("stage", "")).strip() or not str(b.get("desc", "")).strip():
+            errs.append("beats 缺 stage 或 desc")
     return errs
 
 

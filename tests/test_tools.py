@@ -204,3 +204,18 @@ def test_prompt_is_compact_and_requests_single_line():
     assert len(text) < 1500                    # 优化后 ~1177，防止再次膨胀
     assert "单行紧凑" in text
     assert "source_en" not in text             # 已改为代码回填
+
+
+def test_content_errors_catches_empty_text_fields(gold):
+    """schema 允许空字符串，自检必须拦住（minimax 曾漏出空 en 金句）。"""
+    c = copy.deepcopy(gold["episodes"][0]["content"])
+    c["lines"][0]["en"] = ""
+    assert any("lines" in e for e in batch_generate.content_errors(c))
+
+    c = copy.deepcopy(gold["episodes"][0]["content"])
+    c["words"][0]["zh"] = ""
+    assert any("words" in e for e in batch_generate.content_errors(c))
+
+    c = copy.deepcopy(gold["episodes"][0]["content"])
+    c["beats"][0]["desc"] = ""
+    assert any("beats" in e for e in batch_generate.content_errors(c))
