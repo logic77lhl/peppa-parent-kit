@@ -5,7 +5,7 @@
     "total_days": 446,
     "start_date": "2026-09-21",
     "generator": "batch_generate.py",
-    "model": "global:deepseek-v4.1-flash"
+    "model": "global:minimax-m3.1-flash"
   },
   "episodes": [
     {
@@ -23009,6 +23009,1881 @@
             "2-30",
             "2-16"
           ]
+        }
+      }
+    },
+    {
+      "ep": "2-38",
+      "day": 90,
+      "date": "2026-12-19",
+      "title": {
+        "zh": "School Bus Trip",
+        "en": "School Bus Trip"
+      },
+      "day_type": "家庭日",
+      "difficulty": "简单",
+      "airdate": "2007-03-20",
+      "content": {
+        "plot": {
+          "summary": "盖泽尔老师带佩奇和同学们乘校车去山区。大家从山顶欣赏壮丽景色，还在山间呼喊并听见了回声，度过了一段愉快的旅程。",
+          "source": "llm",
+          "source_en": "Madame Gazelle takes Peppa and her school friends on a school bus trip to the mountains. From the top of the mountains there is a fantastic view and Peppa and her friends have fun hearing echoes."
+        },
+        "core": {
+          "lesson": "大声呼喊会听见回声",
+          "keywords": [
+            "校车",
+            "山景",
+            "回声"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "校车之旅",
+          "山区",
+          "声音回声"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "盖泽尔老师宣布去山区开展校车之旅。",
+            "en": "Today we are going on a school trip to the mountains."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "佩奇和同学们乘上校车，兴奋地前往山区。",
+            "en": ""
+          },
+          {
+            "stage": "转折",
+            "desc": "大家到达山顶，看见了壮丽的景色。",
+            "en": "What a fantastic view!"
+          },
+          {
+            "stage": "小冲突",
+            "desc": "同学们轮流大声喊，试图寻找声音的来源。",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "山谷把声音送回来，大家听见了清楚的回声。",
+            "en": ""
+          },
+          {
+            "stage": "结尾",
+            "desc": "佩奇和朋友们笑着结束这次山间体验。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "期待→兴奋→快乐",
+            "learned": "在山谷大声喊会听到回声",
+            "say": "What a fantastic view!"
+          },
+          {
+            "who": "盖泽尔老师",
+            "emotion_path": "平静→开心",
+            "learned": "带领大家体验山景与回声",
+            "say": "Today we are going on a school trip to the mountains."
+          },
+          {
+            "who": "乔治",
+            "emotion_path": "好奇→兴奋→开心",
+            "learned": "回声会重复人的声音",
+            "say": ""
+          }
+        ],
+        "words": [
+          {
+            "en": "school trip",
+            "ipa": "/skuːl trɪp/",
+            "zh": "学校旅行",
+            "level": 2,
+            "pos": "phrase",
+            "example": "Today we are going on a school trip to the mountains."
+          },
+          {
+            "en": "bus",
+            "ipa": "/bʌs/",
+            "zh": "公共汽车",
+            "level": 1,
+            "pos": "n",
+            "example": "Today we are going on a school trip to the mountains."
+          },
+          {
+            "en": "mountain",
+            "ipa": "/ˈmaʊntən/",
+            "zh": "山",
+            "level": 1,
+            "pos": "n",
+            "example": "Today we are going on a school trip to the mountains."
+          },
+          {
+            "en": "view",
+            "ipa": "/vjuː/",
+            "zh": "景色",
+            "level": 2,
+            "pos": "n",
+            "example": "What a fantastic view!"
+          },
+          {
+            "en": "echo",
+            "ipa": "/ˈekəʊ/",
+            "zh": "回声",
+            "level": 2,
+            "pos": "n",
+            "example": ""
+          }
+        ],
+        "lines": [
+          {
+            "en": "Today we are going on a school trip to the mountains.",
+            "zh": "今天我们要坐校车去山区开展学校旅行。",
+            "why": "本集开头交代目的地和活动主题。",
+            "grammar": "be going to 表示计划做某事",
+            "repeat": false
+          },
+          {
+            "en": "What a fantastic view!",
+            "zh": "多么壮丽的景色啊！",
+            "why": "表达大家看到山顶风景时的惊喜。",
+            "grammar": "What a fantastic view为感叹句",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "盖泽尔老师带大家去哪里旅行？",
+            "expect": "去山区或山上。"
+          },
+          {
+            "type": "想象",
+            "q": "如果你站在山谷大喊，会听见什么？",
+            "expect": "会听见自己的回声。"
+          },
+          {
+            "type": "判断",
+            "q": "回声是因为山谷把声音送回来了吗？",
+            "expect": "是的。"
+          },
+          {
+            "type": "预测",
+            "q": "下一辆车到达山顶后，大家会先做什么？",
+            "expect": "欣赏山景或一起呼喊。"
+          }
+        ],
+        "play": {
+          "activity": "用纸箱当校车，玩具动物依次上车并去“山区”；到达山顶后轮流喊“Hello”，家长躲在纸板后延迟回应，模拟回声。",
+          "duration_min": 15,
+          "materials": [
+            "纸箱",
+            "玩具动物",
+            "纸板"
+          ],
+          "indoor": true,
+          "lang_en": "What a fantastic view! Hello!"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "echo读作“埃-口”，开头是短元音/e/，不要读成“诶酷”。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国常称校车为school bus；课堂外出活动常称school trip。"
+          },
+          {
+            "kind": "安全",
+            "text": "户外喊声试验应远离公路、陡坡和落石区域，并始终跟随老师。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "大家去哪里开展校车旅行？",
+            "options": [
+              "山区",
+              "海边",
+              "商店"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "从山顶看到的是什么？",
+            "options": [
+              "车辆",
+              "壮丽景色",
+              "下雨"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          },
+          {
+            "q": "山谷里喊声被送回来叫什么？",
+            "options": [
+              "回声",
+              "雷声",
+              "铃声"
+            ],
+            "answer": 0,
+            "kind": "常识"
+          }
+        ],
+        "review": {
+          "recall_prompt": "回故事：大家在哪里听到回声？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "2-39",
+      "day": 91,
+      "date": "2026-12-20",
+      "title": {
+        "zh": "Rebecca Rabbit",
+        "en": "Rebecca Rabbit"
+      },
+      "day_type": "复习日",
+      "difficulty": "中等",
+      "airdate": "2007-03-21",
+      "content": {
+        "plot": {
+          "summary": "佩奇和乔治今天去丽贝卡兔子的家玩耍。丽贝卡的家建在山丘里面，里面有隧道，没有楼梯和走廊。佩奇和乔治很喜欢这座特别的房子。",
+          "source": "llm",
+          "source_en": "Peppa and George are going to Rebecca Rabbit's house today. Rebecca's house is a bit different; it is inside a hill and has tunnels instead of stairs and corridors. Peppa and George love Rebecca's house."
+        },
+        "core": {
+          "lesson": "山丘隧道屋真特别",
+          "keywords": [
+            "兔子",
+            "山丘",
+            "隧道"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "隧道屋",
+          "奇趣住宅",
+          "朋友拜访"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇和乔治去丽贝卡兔子家。",
+            "en": "Peppa and George are going to Rebecca Rabbit's house today."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "他们发现丽贝卡的家有些不同。",
+            "en": "Rebecca's house is a bit different."
+          },
+          {
+            "stage": "转折",
+            "desc": "这座房子竟在山丘里面。",
+            "en": "It is inside a hill."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "家里不用楼梯和走廊，而是有隧道。",
+            "en": "It has tunnels instead of stairs and corridors."
+          },
+          {
+            "stage": "高潮",
+            "desc": "佩奇和乔治非常喜爱这栋房子。",
+            "en": "Peppa and George love Rebecca's house."
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "好奇→惊喜→快乐",
+            "learned": "山丘屋里可以设置隧道",
+            "say": "Rebecca's house is a bit different."
+          },
+          {
+            "who": "乔治",
+            "emotion_path": "好奇→兴奋→快乐",
+            "learned": "隧道能代替楼梯和走廊",
+            "say": "It has tunnels instead of stairs and corridors."
+          },
+          {
+            "who": "丽贝卡兔子",
+            "emotion_path": "平静→开心→骄傲",
+            "learned": "欢迎朋友参观山丘隧道屋",
+            "say": "Peppa and George love Rebecca's house."
+          }
+        ],
+        "words": [
+          {
+            "en": "rabbit",
+            "ipa": "/ˈræbɪt/",
+            "zh": "兔子",
+            "level": 1,
+            "pos": "n",
+            "example": "Rebecca Rabbit's house"
+          },
+          {
+            "en": "house",
+            "ipa": "/haʊs/",
+            "zh": "房子",
+            "level": 1,
+            "pos": "n",
+            "example": "Rebecca's house is a bit different."
+          },
+          {
+            "en": "hill",
+            "ipa": "/hɪl/",
+            "zh": "山丘",
+            "level": 2,
+            "pos": "n",
+            "example": "It is inside a hill."
+          },
+          {
+            "en": "tunnels",
+            "ipa": "/ˈtʌnlz/",
+            "zh": "隧道",
+            "level": 2,
+            "pos": "n",
+            "example": "It has tunnels instead of stairs and corridors."
+          },
+          {
+            "en": "corridors",
+            "ipa": "/ˈkɒrɪdɔːz/",
+            "zh": "走廊",
+            "level": 3,
+            "pos": "n",
+            "example": "It has tunnels instead of stairs and corridors."
+          }
+        ],
+        "lines": [
+          {
+            "en": "It is inside a hill.",
+            "zh": "它就在一座山丘里面。",
+            "why": "用be句说明山丘屋的位置，适合练习位置表达。",
+            "grammar": "主语 + be + 地点介词",
+            "repeat": false
+          },
+          {
+            "en": "It has tunnels instead of stairs and corridors.",
+            "zh": "它有隧道，而不是楼梯和走廊。",
+            "why": "用instead of对比房间里的不同通道。",
+            "grammar": "主语 + have + 名词 + instead of + 名词",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "丽贝卡的家建在哪里里面？",
+            "expect": "山丘里面。"
+          },
+          {
+            "type": "想象",
+            "q": "如果山丘屋有滑梯，佩奇会先玩什么？",
+            "expect": "开放回答，如先玩隧道或滑梯。"
+          },
+          {
+            "type": "联系生活",
+            "q": "你会用纸箱设计哪种特别的房子？",
+            "expect": "开放回答，如树屋、隧道屋或海底屋。"
+          },
+          {
+            "type": "判断",
+            "q": "山丘屋里需要楼梯和走廊吗？",
+            "expect": "不需要，因为有隧道代替。"
+          }
+        ],
+        "play": {
+          "activity": "用纸箱、彩纸和胶带搭一座“山丘隧道屋”。孩子剪出圆形洞口，在纸箱内部画通道，再让玩具动物沿隧道找到彼此。",
+          "duration_min": 15,
+          "materials": [
+            "纸箱",
+            "彩纸",
+            "胶带",
+            "剪刀",
+            "玩具动物"
+          ],
+          "indoor": true,
+          "lang_en": "Make a house inside a hill. It has tunnels."
+        },
+        "tips": [
+          {
+            "kind": "育儿",
+            "text": "剪纸箱时由家长操作刀具，孩子负责涂色、贴洞口和摆放玩具。"
+          },
+          {
+            "kind": "安全",
+            "text": "隧道入口要宽畅，避免尖角和容易脱落的小零件。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国住宅常称house；这里是虚构的山丘屋，重点是inside a hill的空间表达。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "丽贝卡的房子在哪里？",
+            "options": [
+              "山丘里面",
+              "树上",
+              "河里"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "山丘屋里用什么代替走廊？",
+            "options": [
+              "楼梯",
+              "隧道",
+              "电梯"
+            ],
+            "answer": 1,
+            "kind": "词汇"
+          },
+          {
+            "q": "佩奇和乔治喜欢丽贝卡的家吗？",
+            "options": [
+              "喜欢",
+              "不喜欢",
+              "害怕"
+            ],
+            "answer": 0,
+            "kind": "判断"
+          }
+        ],
+        "review": {
+          "recall_prompt": "丽贝卡的房子有什么特别之处？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "2-40",
+      "day": 92,
+      "date": "2026-12-21",
+      "title": {
+        "zh": "Nature Trail",
+        "en": "Nature Trail"
+      },
+      "day_type": "新剧日",
+      "difficulty": "中等",
+      "airdate": "2007-03-22",
+      "content": {
+        "plot": {
+          "summary": "佩奇和家人到郊外徒步并沿自然小径前行。她和乔治发现小鸟与蚂蚁留下的脚印，随后在林中迷路，最后沿着自己的脚印原路返回野餐处。",
+          "source": "llm",
+          "source_en": "Peppa and her family go for a walk in the woods and follow a nature trail in the countryside. Peppa and George discover footprints left by little birds and ants. When they get lost they follow their own footprints back to the picnic."
+        },
+        "core": {
+          "lesson": "认清脚印能帮助我们观察动物，也能寻找归路。",
+          "keywords": [
+            "自然小径",
+            "动物脚印",
+            "辨别方向",
+            "家庭陪伴"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "自然小径",
+          "动物脚印",
+          "方向判断",
+          "野餐"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇和家人来到树林，开始 countryside 徒步。",
+            "en": "Peppa and her family are going for a walk in the woods."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "大家沿着自然小径前进，观察林间痕迹。",
+            "en": "They are following the nature trail."
+          },
+          {
+            "stage": "转折",
+            "desc": "佩奇和乔治发现小鸟留下的细小脚印。",
+            "en": "These are bird footprints."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "两人又看到蚂蚁的脚印，却逐渐偏离野餐地点。",
+            "en": "These are ant footprints."
+          },
+          {
+            "stage": "高潮",
+            "desc": "大家发现迷路了，只好仔细寻找熟悉的痕迹。",
+            "en": "They follow their footprints back to the picnic."
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "好奇→兴奋→慌张→开心",
+            "learned": "观察脚印可以辨认动物和道路",
+            "say": "These are bird footprints."
+          },
+          {
+            "who": "乔治",
+            "emotion_path": "开心→好奇→紧张→轻松",
+            "learned": "循着自己的脚印也能找到归路",
+            "say": "These are ant footprints."
+          },
+          {
+            "who": "妈妈猪",
+            "emotion_path": "平静→警觉→沉着→开心",
+            "learned": "迷路时保持冷静并沿原路寻找",
+            "say": "We should follow our own footprints back."
+          },
+          {
+            "who": "爸爸猪",
+            "emotion_path": "平静→着急→冷静→快乐",
+            "learned": "自然徒步要留意方向和周围标志",
+            "say": "Let's follow our footprints back to the picnic."
+          }
+        ],
+        "words": [
+          {
+            "en": "trail",
+            "ipa": "/treɪl/",
+            "zh": "小径",
+            "level": 1,
+            "pos": "n",
+            "example": "They are following the nature trail."
+          },
+          {
+            "en": "footprints",
+            "ipa": "/ˈfʊtprɪnts/",
+            "zh": "脚印",
+            "level": 2,
+            "pos": "n",
+            "example": "These are bird footprints."
+          },
+          {
+            "en": "ant",
+            "ipa": "/ænt/",
+            "zh": "蚂蚁",
+            "level": 1,
+            "pos": "n",
+            "example": "These are ant footprints."
+          },
+          {
+            "en": "bird",
+            "ipa": "/bɜːd/",
+            "zh": "鸟",
+            "level": 1,
+            "pos": "n",
+            "example": "These are bird footprints."
+          }
+        ],
+        "lines": [
+          {
+            "en": "They are following the nature trail.",
+            "zh": "他们正沿着自然小径前进。",
+            "why": "介绍徒步地点和行动，也自然引出沿途发现。",
+            "grammar": "现在进行时：are following + 名词",
+            "repeat": true
+          },
+          {
+            "en": "These are bird footprints.",
+            "zh": "这些是小鸟的脚印。",
+            "why": "用指示代词these指代眼前发现的痕迹。",
+            "grammar": "指示句型：These are + 名词复数",
+            "repeat": true
+          },
+          {
+            "en": "These are ant footprints.",
+            "zh": "这些是蚂蚁的脚印。",
+            "why": "继续辨认不同动物留下的脚印。",
+            "grammar": "同类名词替换：bird→ant",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇和乔治发现了哪两种动物的脚印？",
+            "expect": "小鸟和蚂蚁的脚印。"
+          },
+          {
+            "type": "联系生活",
+            "q": "你在公园见过小鸟或蚂蚁的脚印吗？",
+            "expect": "联系亲眼见过的脚印，说出样子和大小。"
+          },
+          {
+            "type": "预测",
+            "q": "若小径被树叶遮住，下一步该怎么找路？",
+            "expect": "观察路标、辨认自己的脚印，并请家人帮忙。"
+          }
+        ],
+        "play": {
+          "activity": "在安全步道旁找三处不同形状的脚印图片，孩子判断属于鸟、蚂蚁还是其他动物，再用纸胶带沿脚印铺一条回家路线。",
+          "duration_min": 12,
+          "materials": [
+            "脚印图片",
+            "纸胶带",
+            "夹子",
+            "寻宝提示卡"
+          ],
+          "indoor": false,
+          "lang_en": "These are bird footprints. / These are ant footprints. / We follow our footprints back."
+        },
+        "tips": [
+          {
+            "kind": "安全",
+            "text": "应选择有明确步道且人流适中的路线，孩子走在成人之间，不离开视线。"
+          },
+          {
+            "kind": "育儿",
+            "text": "可让孩子先猜脚印属于哪种动物，再比较脚趾、间距和大小，培养观察力。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国郊野常设自然小径；步行时遵守步道标识，并注意不踩踏保护植物。"
+          },
+          {
+            "kind": "发音",
+            "text": "footprints重音在前，bird的字母组合ir发长音，ant短促清晰。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "他们发现的第一种脚印属于谁？",
+            "options": [
+              "小鸟",
+              "蚂蚁",
+              "狐狸"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          },
+          {
+            "q": "迷路后，他们怎样找到野餐处？",
+            "options": [
+              "跟着自己的脚印走",
+              "乘公交车",
+              "向飞机求助"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "哪种痕迹可能是蚂蚁留下的？",
+            "options": [
+              "鸟形脚印",
+              "细小连续脚印",
+              "大熊掌印"
+            ],
+            "answer": 1,
+            "kind": "常识"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇和乔治沿什么前进，最后靠什么回到野餐处？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "2-41",
+      "day": 93,
+      "date": "2026-12-22",
+      "title": {
+        "zh": "Pen Pal",
+        "en": "Pen Pal"
+      },
+      "day_type": "台词日",
+      "difficulty": "中等",
+      "airdate": "2007-06-05",
+      "content": {
+        "plot": {
+          "summary": "佩奇认识了一位住在法国的小驴笔友德尔菲娜。她们通过书信和电话交流，虽然一个说英语、一个说法语，却都喜欢在泥坑里跳来跳去。",
+          "source": "llm",
+          "source_en": "Peppa has a new pen pal in France, a little donkey named Delphine. Peppa receives letters from Delphine Donkey and speaks to her on the telephone. Although Peppa speaks English and Delphine speaks French, they discover that they love lots of the same things, especially jumping up and down in muddy puddles."
+        },
+        "core": {
+          "lesson": "语言不同也能成为好友",
+          "keywords": [
+            "笔友",
+            "泥坑",
+            "友谊"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "笔友",
+          "法国",
+          "泥坑",
+          "友谊"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇收到法国笔友德尔菲娜的信",
+            "en": ""
+          },
+          {
+            "stage": "铺垫",
+            "desc": "佩奇与德尔菲娜通过电话交谈",
+            "en": ""
+          },
+          {
+            "stage": "小冲突",
+            "desc": "两人发现彼此不会说对方的语言",
+            "en": ""
+          },
+          {
+            "stage": "转折",
+            "desc": "她们聊起共同喜欢的泥坑",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "两个女孩兴奋地讨论跳泥坑",
+            "en": ""
+          },
+          {
+            "stage": "结尾",
+            "desc": "语言不同没有影响她们的友谊",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "开心→惊讶→快乐",
+            "learned": "不同语言也能找到共同爱好",
+            "say": "Delphine likes jumping in muddy puddles too."
+          },
+          {
+            "who": "德尔菲娜",
+            "emotion_path": "开心→好奇→快乐",
+            "learned": "朋友即使相隔很远也能亲近",
+            "say": "Me too!"
+          }
+        ],
+        "words": [
+          {
+            "en": "pen pal",
+            "ipa": "/pen pæl/",
+            "zh": "笔友",
+            "level": 2,
+            "pos": "n",
+            "example": "Peppa has got a new pen pal."
+          },
+          {
+            "en": "France",
+            "ipa": "/frɑːns/",
+            "zh": "法国",
+            "level": 1,
+            "pos": "n",
+            "example": "Delphine Donkey lives in France."
+          },
+          {
+            "en": "letter",
+            "ipa": "/ˈletə(r)/",
+            "zh": "信",
+            "level": 1,
+            "pos": "n",
+            "example": "Peppa receives a letter from Delphine Donkey."
+          },
+          {
+            "en": "telephone",
+            "ipa": "/ˈtelɪfəʊn/",
+            "zh": "电话",
+            "level": 2,
+            "pos": "n",
+            "example": "Peppa speaks to Delphine on the telephone."
+          },
+          {
+            "en": "muddy puddles",
+            "ipa": "/ˈmʌdi ˈpʌdlz/",
+            "zh": "泥坑",
+            "level": 2,
+            "pos": "phrase",
+            "example": "They love jumping up and down in muddy puddles."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Peppa has got a new pen pal.",
+            "zh": "佩奇有了一位新笔友。",
+            "why": "介绍人物关系，句型为现在完成时。",
+            "grammar": "现在完成时 have got",
+            "repeat": false
+          },
+          {
+            "en": "Delphine Donkey lives in France.",
+            "zh": "德尔菲娜·唐克住在法国。",
+            "why": "说明笔友所在地点，第三人称单数。",
+            "grammar": "一般现在时",
+            "repeat": false
+          },
+          {
+            "en": "Me too!",
+            "zh": "我也是！",
+            "why": "表达共同爱好和惊喜。",
+            "grammar": "省略句",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇的新笔友叫什么名字？",
+            "expect": "德尔菲娜·唐克。"
+          },
+          {
+            "type": "回忆",
+            "q": "德尔菲娜住在哪个国家？",
+            "expect": "法国。"
+          },
+          {
+            "type": "联系生活",
+            "q": "你会用什么方式和远方笔友交流？",
+            "expect": "书信、电子邮件、视频或电话。"
+          },
+          {
+            "type": "预测",
+            "q": "如果她们都喜欢画画，会交流什么？",
+            "expect": "喜欢的颜色、画的主题或交换作品。"
+          }
+        ],
+        "play": {
+          "activity": "两人分别扮演佩奇和德尔菲娜，用书信或玩具电话互相问候；再轮流说出相同爱好，最后用纸胶搭泥坑、一起玩跳跃游戏。",
+          "duration_min": 15,
+          "materials": [
+            "信纸",
+            "信封",
+            "玩具电话",
+            "彩纸",
+            "胶带",
+            "玩偶"
+          ],
+          "indoor": true,
+          "lang_en": "Hello! My name is Peppa. What do you like? Me too!"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "练习pen pal时，pal读短元音æ；France结尾发辅音ʒs，轻读即可。"
+          },
+          {
+            "kind": "文化",
+            "text": "法国以信函、笔友和法式问候语闻名，可介绍bonjour作为简单文化体验。"
+          },
+          {
+            "kind": "育儿",
+            "text": "引导孩子理解语言不同不妨碍交朋友，也可练习向陌生人礼貌问候。"
+          },
+          {
+            "kind": "安全",
+            "text": "进入户外泥坑前检查水深与地面，穿好雨靴并避免靠近道路。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "佩奇的笔友住在哪里？",
+            "options": [
+              "法国",
+              "英国",
+              "美国"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "pen pal是什么意思？",
+            "options": [
+              "笔友",
+              "邻居",
+              "老师"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          },
+          {
+            "q": "佩奇和德尔菲娜共同喜欢什么？",
+            "options": [
+              "跳泥坑",
+              "骑自行车",
+              "打枕头仗"
+            ],
+            "answer": 0,
+            "kind": "判断"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇和德尔菲娜虽语言不同，却共同喜欢什么？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "2-42",
+      "day": 94,
+      "date": "2026-12-23",
+      "title": {
+        "zh": "Granny and Grandpa's Attic",
+        "en": "Granny and Grandpa's Attic"
+      },
+      "day_type": "单词日",
+      "difficulty": "中等",
+      "airdate": "2007-06-06",
+      "content": {
+        "plot": {
+          "summary": "佩奇和乔治帮猪奶奶、猪爷爷整理堆满旧物的阁楼。大家舍不得扔掉任何东西，佩奇却在杂物中发现了仍能播放的老唱片机和有趣唱片，最后众人一起跳舞。",
+          "source": "llm",
+          "source_en": "Peppa and George are helping Granny and Grandpa Pig tidy their attic. Although the attic is very full, they have trouble deciding what to throw out, because Granny and Grandpa want to keep everything. Amongst the clutter, Peppa finds an old record player and some funny old records. The record player still works and soon everyone is dancing."
+        },
+        "core": {
+          "lesson": "旧物可以留下并变成新的快乐",
+          "keywords": [
+            "阁楼",
+            "旧物",
+            "唱片",
+            "跳舞"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "整理阁楼",
+          "怀旧",
+          "音乐",
+          "家庭"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇和乔治来到爷爷奶奶家帮忙整理阁楼。",
+            "en": "Peppa and George are helping Granny and Grandpa Pig tidy their attic."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "阁楼堆满旧东西，大家却舍不得丢弃。",
+            "en": "Although the attic is very full, they have trouble deciding what to throw out, because Granny and Grandpa want to keep everything."
+          },
+          {
+            "stage": "转折",
+            "desc": "佩奇在杂物中发现了老式唱片机和唱片。",
+            "en": "Amongst the clutter, Peppa finds an old record player and some funny old records."
+          },
+          {
+            "stage": "高潮",
+            "desc": "唱片机仍然能用，大家听到旧唱片跳起舞来。",
+            "en": "The record player still works and soon everyone is dancing."
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "好奇→兴奋→快乐",
+            "learned": "探索旧物能发现意外惊喜",
+            "say": "Amongst the clutter, Peppa finds an old record player and some funny old records."
+          },
+          {
+            "who": "乔治",
+            "emotion_path": "好奇→期待→快乐",
+            "learned": "一起听音乐能带来欢乐",
+            "say": "The record player still works and soon everyone is dancing."
+          },
+          {
+            "who": "猪奶奶和猪爷爷",
+            "emotion_path": "犹豫→意外→快乐",
+            "learned": "旧物也能带来新的乐趣",
+            "say": "Although the attic is very full, they have trouble deciding what to throw out, because Granny and Grandpa want to keep everything."
+          }
+        ],
+        "words": [
+          {
+            "en": "attic",
+            "ipa": "/ˈætɪk/",
+            "zh": "阁楼",
+            "level": 1,
+            "pos": "n",
+            "example": "Peppa and George are helping Granny and Grandpa Pig tidy their attic."
+          },
+          {
+            "en": "tidy",
+            "ipa": "/ˈtaɪdi/",
+            "zh": "整理",
+            "level": 2,
+            "pos": "v",
+            "example": "Peppa and George are helping Granny and Grandpa Pig tidy their attic."
+          },
+          {
+            "en": "throw out",
+            "ipa": "/θrəʊ aʊt/",
+            "zh": "扔掉",
+            "level": 2,
+            "pos": "phrase",
+            "example": "Although the attic is very full, they have trouble deciding what to throw out, because Granny and Grandpa want to keep everything."
+          },
+          {
+            "en": "record player",
+            "ipa": "/ˈrekɔːd ˌpleɪə/",
+            "zh": "唱片机",
+            "level": 2,
+            "pos": "n",
+            "example": "Amongst the clutter, Peppa finds an old record player and some funny old records."
+          },
+          {
+            "en": "dancing",
+            "ipa": "/ˈdɑːnsɪŋ/",
+            "zh": "跳舞",
+            "level": 1,
+            "pos": "v",
+            "example": "The record player still works and soon everyone is dancing."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Peppa finds an old record player.",
+            "zh": "佩奇找到了一台老唱片机。",
+            "why": "本集转折句，点出佩奇发现关键旧物。",
+            "grammar": "主语＋动词＋宾语",
+            "repeat": true
+          },
+          {
+            "en": "The record player still works.",
+            "zh": "这台唱片机还能用。",
+            "why": "说明旧物没有坏掉，并引出跳舞高潮。",
+            "grammar": "主语＋系动词＋副词＋动词",
+            "repeat": true
+          },
+          {
+            "en": "Soon everyone is dancing.",
+            "zh": "很快大家都跳起舞来。",
+            "why": "概括本集热闹快乐的结尾。",
+            "grammar": "soon＋主语＋be＋doing",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇在阁楼杂物里找到了什么？",
+            "expect": "她找到了一台老唱片机和一些有趣的老唱片。"
+          },
+          {
+            "type": "判断",
+            "q": "唱片机坏了，所以大家不能跳舞，对吗？",
+            "expect": "不对，唱片机仍然能播放，大家还跳了舞。"
+          },
+          {
+            "type": "想象",
+            "q": "如果阁楼里有一件旧玩具，你会留下还是扔掉？",
+            "expect": "说出自己的选择和理由，表达对旧物的态度。"
+          }
+        ],
+        "play": {
+          "activity": "把玩具旧物摆进“阁楼”，先让孩子分类，再播放一首音乐；讨论哪些物品值得保留，并用纸箱制作唱片机，最后全家跟着音乐跳舞。",
+          "duration_min": 15,
+          "materials": [
+            "旧玩具",
+            "纸箱",
+            "彩笔",
+            "音乐播放器",
+            "胶带"
+          ],
+          "indoor": true,
+          "lang_en": "What old thing do you want to keep? Why? Let's make a record player and dance!"
+        },
+        "tips": [
+          {
+            "kind": "育儿",
+            "text": "孩子舍不得丢旧物时，可先听其讲述，再一起分类：纪念品留下，普通物品再利用。"
+          },
+          {
+            "kind": "安全",
+            "text": "阁楼收纳和制作纸箱玩具时注意高处、灰尘及尖锐物品，全程由成人陪同。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "佩奇在阁楼里找到了什么？",
+            "options": [
+              "旧唱片机",
+              "新自行车",
+              "生日蛋糕"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          },
+          {
+            "q": "唱片机还能不能播放？",
+            "options": [
+              "不能",
+              "能",
+              "没人知道"
+            ],
+            "answer": 1,
+            "kind": "判断"
+          },
+          {
+            "q": "大家最后做了什么？",
+            "options": [
+              "继续扔东西",
+              "一起离开",
+              "跳舞"
+            ],
+            "answer": 2,
+            "kind": "剧情"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇找到什么旧物？大家最后怎样庆祝？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "2-44",
+      "day": 96,
+      "date": "2026-12-25",
+      "title": {
+        "zh": "The Toy Cupboard",
+        "en": "The Toy Cupboard"
+      },
+      "day_type": "创作日",
+      "difficulty": "中等",
+      "airdate": "2007-06-08",
+      "content": {
+        "plot": {
+          "summary": "佩奇和乔治的玩具篮装满了，床上也散落着玩具。妈妈决定订购新的玩具柜。柜子送到后需要组装，猪爸爸和猪妈妈不擅长动手幸好邮差斑马先生热爱组装平板家具前来帮忙。",
+          "source": "llm",
+          "source_en": "Peppa and George's toy basket is full and their beds are covered in toys, so Mummy Pig decides it is time to order a new toy cupboard. The cupboard arrives in the post but it needs to be assembled - and Mummy and Daddy Pig are not very good at DIY. Luckily help is at hand, as Mr Zebra, the postman, loves assembling flat pack furniture."
+        },
+        "core": {
+          "lesson": "遇到不会做的事，可以勇敢地向熟悉的人求助。",
+          "keywords": [
+            "玩具收纳",
+            "组装家具",
+            "求助"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "玩具柜",
+          "组装",
+          "求助",
+          "收纳"
+        ],
+        "beats": [
+          {
+            "stage": "铺垫",
+            "desc": "玩具篮和床上堆满玩具，家里需要新的玩具柜。",
+            "en": "Peppa and George's toy basket is full and their beds are covered in toys"
+          },
+          {
+            "stage": "转折",
+            "desc": "妈妈决定订购玩具柜，包裹很快就送来了。",
+            "en": "The cupboard arrives in the post"
+          },
+          {
+            "stage": "小冲突",
+            "desc": "柜子还没组装，猪爸爸和猪妈妈都不擅长做这活。",
+            "en": "Mummy and Daddy Pig are not very good at DIY"
+          },
+          {
+            "stage": "高潮",
+            "desc": "邮差斑马先生赶来帮忙，他非常会组装平板家具。",
+            "en": "Mr Zebra, the postman, loves assembling flat pack furniture"
+          },
+          {
+            "stage": "解决",
+            "desc": "大家齐心协力组装玩具柜，让玩具各有地方可放。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "平静→期待→快乐",
+            "learned": "玩具应该分类收好。",
+            "say": "Let's put all our toys in the new toy cupboard."
+          },
+          {
+            "who": "乔治",
+            "emotion_path": "开心→好奇→骄傲",
+            "learned": "不会组装时可以请别人帮忙。",
+            "say": "Mr Zebra can help us assemble the toy cupboard."
+          },
+          {
+            "who": "猪妈妈",
+            "emotion_path": "坚定→着急→欣慰",
+            "learned": "收纳玩具能保持房间整洁。",
+            "say": "It is time to order a new toy cupboard."
+          },
+          {
+            "who": "斑马先生",
+            "emotion_path": "自信→热情→快乐",
+            "learned": "帮助别人能一起解决问题。",
+            "say": "I love assembling flat pack furniture."
+          }
+        ],
+        "words": [
+          {
+            "en": "toy cupboard",
+            "ipa": "/tɔɪ ˈkʌbɔːd/",
+            "zh": "玩具柜",
+            "level": 2,
+            "pos": "phrase",
+            "example": "it is time to order a new toy cupboard"
+          },
+          {
+            "en": "assemble",
+            "ipa": "/əˈsembl/",
+            "zh": "组装",
+            "level": 3,
+            "pos": "v",
+            "example": "it needs to be assembled"
+          },
+          {
+            "en": "postman",
+            "ipa": "/ˈpəʊstmən/",
+            "zh": "邮差",
+            "level": 2,
+            "pos": "n",
+            "example": "Mr Zebra, the postman, loves assembling flat pack furniture."
+          },
+          {
+            "en": "flat pack",
+            "ipa": "/ˌflæt ˈpæk/",
+            "zh": "平板包装的家具",
+            "level": 3,
+            "pos": "adj",
+            "example": "Mr Zebra, the postman, loves assembling flat pack furniture."
+          },
+          {
+            "en": "DIY",
+            "ipa": "/ˌdiː aɪ ˈwaɪ/",
+            "zh": "自己动手制作",
+            "level": 2,
+            "pos": "phrase",
+            "example": "Mummy and Daddy Pig are not very good at DIY"
+          }
+        ],
+        "lines": [
+          {
+            "en": "It is time to order a new toy cupboard.",
+            "zh": "是时候订购一个新的玩具柜了。",
+            "why": "妈妈看到玩具到处散落，决定购买收纳家具。",
+            "grammar": "It is time to do sth.",
+            "repeat": true
+          },
+          {
+            "en": "Mummy and Daddy Pig are not very good at DIY.",
+            "zh": "猪妈妈和猪爸爸不太擅长自己动手做东西。",
+            "why": "用对比突显两位家长不擅长组装。",
+            "grammar": "be good at + 名词或动名词",
+            "repeat": false
+          },
+          {
+            "en": "Mr Zebra, the postman, loves assembling flat pack furniture.",
+            "zh": "邮差斑马先生热爱组装平板包装的家具。",
+            "why": "介绍斑马先生出现并带来解决办法。",
+            "grammar": "主语+第三人称单数动词+动名词",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "玩具柜送到后，谁需要先把柜子组装起来？",
+            "expect": "猪妈妈和猪爸爸需要组装柜子。"
+          },
+          {
+            "type": "想象",
+            "q": "如果你是斑马先生，会怎样教他们组装？",
+            "expect": "会分步骤示范，并耐心说明零件的安装方法。"
+          },
+          {
+            "type": "判断",
+            "q": "遇到不会组装的家具时，向会做的人求助好吗？",
+            "expect": "好，请求合适的帮助能更快解决问题。"
+          }
+        ],
+        "play": {
+          "activity": "用纸箱做玩具柜，孩子先给玩具按种类分好，再按家长画出的步骤组装“柜门”。最后让玩偶分别住进不同收纳格，练习求助和合作。",
+          "duration_min": 15,
+          "materials": [
+            "纸箱",
+            "胶带",
+            "彩笔",
+            "玩具玩偶",
+            "分类卡片"
+          ],
+          "indoor": true,
+          "lang_en": "Let's sort the toys, then ask Mr Zebra to help us assemble the cupboard."
+        },
+        "tips": [
+          {
+            "kind": "育儿",
+            "text": "鼓励孩子先按种类整理玩具，再一起检查哪些物品适合保留或分享。"
+          },
+          {
+            "kind": "安全",
+            "text": "使用胶带和剪刀时须由家长操作或全程陪同。"
+          },
+          {
+            "kind": "发音",
+            "text": "postman中的post重音在前，flat pack连读时要清晰。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "为什么家里需要玩具柜？",
+            "options": [
+              "玩具到处散落",
+              "天气太冷",
+              "没有床"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "assemble最合适的中文意思是？",
+            "options": [
+              "组装",
+              "送走",
+              "猜测"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          },
+          {
+            "q": "谁帮助猪爸爸和猪妈妈组装家具？",
+            "options": [
+              "斑马先生",
+              "德 Delphine小姐",
+              "河马先生"
+            ],
+            "answer": 0,
+            "kind": "常识"
+          }
+        ],
+        "review": {
+          "recall_prompt": "请说说玩具柜为何需要组装，以及谁帮助了大家。",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "2-45",
+      "day": 97,
+      "date": "2026-12-26",
+      "title": {
+        "zh": "School Camp",
+        "en": "School Camp"
+      },
+      "day_type": "家庭日",
+      "difficulty": "中等",
+      "airdate": "2007-06-11",
+      "content": {
+        "plot": {
+          "summary": "佩奇和朋友们跟山羊老师去学校露营。他们搭起帐篷、捡树枝生篝火，围火堆唱歌。睡觉时大家有点害怕，最后都挤进山羊老师的帐篷一起睡。",
+          "source": "llm",
+          "source_en": "Peppa and her friends go on a camping trip with their teacher, Madame Gazelle. After pitching their tents and collecting sticks, they all sing a song around the campfire. At bedtime Peppa and her friends get a little scared so they all end up sleeping in Madame Gazelle's tent."
+        },
+        "core": {
+          "lesson": "勇敢一点点， 친구互相依靠就不怕了",
+          "keywords": [
+            "露营",
+            "篝火",
+            "勇气",
+            "友谊"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "露营",
+          "帐篷",
+          "篝火",
+          "合唱"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇和朋友们跟山羊老师到达露营地。",
+            "en": "Peppa and her friends arrive at the camp."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "大家动手搭起一顶顶帐篷。",
+            "en": "Let's put our tents up."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "小朋友们去捡树枝准备生火。",
+            "en": "Let's collect some sticks for the campfire."
+          },
+          {
+            "stage": "高潮",
+            "desc": "大家围坐篝火，唱起露营歌曲。",
+            "en": "Let's sit around the campfire and sing a song."
+          },
+          {
+            "stage": "转折",
+            "desc": "天黑睡觉时，大家有点害怕。",
+            "en": "I'm a bit scared."
+          },
+          {
+            "stage": "解决",
+            "desc": "所有人都睡进山羊老师的帐篷。",
+            "en": "Can we all sleep in your tent, Madame Gazelle?"
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "快乐→紧张→快乐",
+            "learned": "害怕时开口请求帮助就不怕",
+            "say": "Can we all sleep in your tent, Madame Gazelle?"
+          },
+          {
+            "who": "Madame Gazelle",
+            "emotion_path": "平静→安慰→平静",
+            "learned": "接纳朋友的害怕并给予陪伴",
+            "say": "You can all sleep in my tent."
+          },
+          {
+            "who": "Rebecca Rabbit",
+            "emotion_path": "开心→害怕→开心",
+            "learned": "有朋友一起睡就不害怕",
+            "say": "I'm a bit scared too."
+          }
+        ],
+        "words": [
+          {
+            "en": "tent",
+            "ipa": "/tent/",
+            "zh": "帐篷",
+            "level": 1,
+            "pos": "n",
+            "example": "Can we all sleep in your tent, Madame Gazelle?"
+          },
+          {
+            "en": "campfire",
+            "ipa": "/ˈkæmpaɪə/",
+            "zh": "篝火",
+            "level": 2,
+            "pos": "n",
+            "example": "Let's sit around the campfire and sing a song."
+          },
+          {
+            "en": "stick",
+            "ipa": "/stɪk/",
+            "zh": "树枝",
+            "level": 1,
+            "pos": "n",
+            "example": "Let's collect some sticks for the campfire."
+          },
+          {
+            "en": "scared",
+            "ipa": "/skeəd/",
+            "zh": "害怕的",
+            "level": 2,
+            "pos": "adj",
+            "example": "I'm a bit scared."
+          },
+          {
+            "en": "song",
+            "ipa": "/sɒŋ/",
+            "zh": "歌曲",
+            "level": 1,
+            "pos": "n",
+            "example": "Let's sit around the campfire and sing a song."
+          },
+          {
+            "en": "sleep",
+            "ipa": "/sliːp/",
+            "zh": "睡觉",
+            "level": 1,
+            "pos": "v",
+            "example": "Let's go to sleep."
+          }
+        ],
+        "lines": [
+          {
+            "en": "I'm a bit scared.",
+            "zh": "我有点害怕。",
+            "why": "本集最关键的情绪句，说明夜晚露营时大家的真实感受。",
+            "grammar": "be + a bit + 形容词",
+            "repeat": true
+          },
+          {
+            "en": "Let's collect some sticks for the campfire.",
+            "zh": "我们捡些树枝来生篝火。",
+            "why": "Let’s + 动词原形，表示大家一起提议做某事。",
+            "grammar": "Let's + 动词原形 + 目的状语",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "大家最后睡在了谁的帐篷里？",
+            "expect": "山羊老师（Madame Gazelle）的帐篷"
+          },
+          {
+            "type": "回忆",
+            "q": "唱歌前大家捡树枝做什么用？",
+            "expect": "用来生篝火"
+          },
+          {
+            "type": "想象",
+            "q": "如果是你第一次睡帐篷，你会带什么？",
+            "expect": "手电、玩偶、家人照片等能带来安全感的东西"
+          },
+          {
+            "type": "预测",
+            "q": "如果第二天早上火灭了，大家会怎么做？",
+            "expect": "重新捡树枝生火或去找老师帮忙"
+          }
+        ],
+        "play": {
+          "activity": "用纸箱和床单搭“帐篷”，在室内地上画一条“森林小路”当露营路线；孩子沿途捡小树枝（纸筒）放进“篝火篮”，围坐一起唱英文歌。",
+          "duration_min": 15,
+          "materials": [
+            "纸箱",
+            "床单",
+            "纸筒",
+            "小树枝",
+            "英文歌"
+          ],
+          "indoor": true,
+          "lang_en": "Let's collect some sticks for the campfire."
+        },
+        "tips": [
+          {
+            "kind": "育儿",
+            "text": "孩子说“我有点害怕”时，先接纳情绪再给方案：握着手、留一盏小灯、陪他睡在大人帐篷里。"
+          },
+          {
+            "kind": "安全",
+            "text": "真露营务必由家长看护，篝火远离帐篷和干草，睡觉前确认火已熄灭并留人值守。"
+          },
+          {
+            "kind": "发音",
+            "text": "scared 的 s 音：/skeəd/，嘴略开，尾音轻收，不要读成“斯凯尔德”。"
+          },
+          {
+            "kind": "文化",
+            "text": "英式露营常唱silly campfire songs，围火而坐是分享故事和交朋友的好时机。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "大家用什么生篝火？",
+            "options": [
+              "树枝",
+              "石头",
+              "树叶"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "“I'm a bit scared.”意思是？",
+            "options": [
+              "我有点害怕",
+              "我有点开心",
+              "我有点累"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          },
+          {
+            "q": "睡觉时朋友们做了什么？",
+            "options": [
+              "各自帐篷睡",
+              "都睡老师帐篷",
+              "回家睡"
+            ],
+            "answer": 1,
+            "kind": "判断"
+          }
+        ],
+        "review": {
+          "recall_prompt": "回想一下：佩奇和朋友们最后睡进了谁的帐篷？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "2-46",
+      "day": 98,
+      "date": "2026-12-27",
+      "title": {
+        "zh": "Captain Daddy Pig",
+        "en": "Captain Daddy Pig"
+      },
+      "day_type": "复习日",
+      "difficulty": "中等",
+      "airdate": "2007-06-12",
+      "content": {
+        "plot": {
+          "summary": "佩奇和家人借了猪爷爷的小船，一家人到河上玩得很开心。可是小船被茂密的长芦苇困住了，爸爸猪挺身而出，帮助大家脱困。",
+          "source": "llm",
+          "source_en": "Peppa and her family borrow Grandpa Pig's boat and head out for a day on the river. All is going well until the boat gets stuck in some long reeds - Daddy Pig to the rescue!"
+        },
+        "core": {
+          "lesson": "遇到困难时，勇敢想办法就能解决问题",
+          "keywords": [
+            "小船",
+            "芦苇",
+            "救援"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "乘船",
+          "被困",
+          "救援"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇和家人借猪爷爷的船去河上玩。",
+            "en": "We are going on the river."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "大家在船上享受河上风光。",
+            "en": "This is a lovely day for a boat ride."
+          },
+          {
+            "stage": "转折",
+            "desc": "小船突然被长长的芦苇困住了。",
+            "en": "The boat is stuck in the reeds."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "大家找不到办法让小船动起来。",
+            "en": "We cannot get the boat out."
+          },
+          {
+            "stage": "高潮",
+            "desc": "爸爸猪站出来带领大家脱困。",
+            "en": "Daddy Pig to the rescue!"
+          },
+          {
+            "stage": "结尾",
+            "desc": "小船终于离开芦苇，继续在河上前进。",
+            "en": "Hooray! The boat is moving again."
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "快乐→紧张→快乐",
+            "learned": "遇到麻烦要相信家人",
+            "say": "Daddy Pig will help us!"
+          },
+          {
+            "who": "Daddy Pig",
+            "emotion_path": "平静→勇敢→骄傲",
+            "learned": "勇敢站出来解决问题",
+            "say": "Daddy Pig to the rescue!"
+          },
+          {
+            "who": "Mummy Pig",
+            "emotion_path": "开心→担心→开心",
+            "learned": "困难时一起想办法",
+            "say": "We will get the boat unstuck."
+          }
+        ],
+        "words": [
+          {
+            "en": "boat",
+            "ipa": "/bəʊt/",
+            "zh": "小船",
+            "level": 1,
+            "pos": "n",
+            "example": "We are going on the river."
+          },
+          {
+            "en": "borrow",
+            "ipa": "/ˈbɒrəʊ/",
+            "zh": "借用",
+            "level": 2,
+            "pos": "v",
+            "example": "We are going on the river."
+          },
+          {
+            "en": "stuck",
+            "ipa": "/stʌk/",
+            "zh": "卡住的",
+            "level": 2,
+            "pos": "adj",
+            "example": "The boat is stuck in the reeds."
+          },
+          {
+            "en": "rescue",
+            "ipa": "/ˈreskjuː/",
+            "zh": "救援",
+            "level": 2,
+            "pos": "n",
+            "example": "Daddy Pig to the rescue!"
+          }
+        ],
+        "lines": [
+          {
+            "en": "The boat is stuck in the reeds.",
+            "zh": "小船被芦苇困住了。",
+            "why": "这是本集小冲突的关键句子。",
+            "grammar": "主语+be动词+过去分词+介词短语",
+            "repeat": true
+          },
+          {
+            "en": "Daddy Pig to the rescue!",
+            "zh": "爸爸猪来救援啦！",
+            "why": "爸爸猪勇敢解决问题的经典表达。",
+            "grammar": "专有名词+介词短语+感叹句",
+            "repeat": true
+          },
+          {
+            "en": "We cannot get the boat out.",
+            "zh": "我们没法让小船出来。",
+            "why": "说明大家遇到了困难。",
+            "grammar": "主语+情态动词+动词原形+宾语",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "小船被什么东西困住了？",
+            "expect": "长芦苇"
+          },
+          {
+            "type": "想象",
+            "q": "如果你是爸爸猪，你会怎样让小船脱困？",
+            "expect": "孩子提出拉船、划船或求助等办法"
+          },
+          {
+            "type": "预测",
+            "q": "小船脱困后，大家可能会做什么？",
+            "expect": "继续在河上玩或回家"
+          },
+          {
+            "type": "判断",
+            "q": "爸爸猪在困难出现时选择勇敢帮助大家，对吗？",
+            "expect": "对"
+          }
+        ],
+        "play": {
+          "activity": "用玩具盆当河面，用纸船和长纸条模拟芦苇。先让小船“困”在纸条中，再轮流扮演爸爸猪，想办法把小船救出。",
+          "duration_min": 15,
+          "materials": [
+            "玩具盆",
+            "纸船",
+            "长纸条",
+            "小玩偶"
+          ],
+          "indoor": true,
+          "lang_en": "The boat is stuck in the reeds. Daddy Pig to the rescue!"
+        },
+        "tips": [
+          {
+            "kind": "安全",
+            "text": "进行乘船主题游戏时必须由成人陪同，不能靠近真实水域。"
+          },
+          {
+            "kind": "育儿",
+            "text": "鼓励孩子先说出遇到的困难，再一起想办法，培养解决问题的信心。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "小船被什么困住了？",
+            "options": [
+              "长芦苇",
+              "石头",
+              "冰块"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "“rescue”是什么意思？",
+            "options": [
+              "救援",
+              "逃跑",
+              "唱歌"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          },
+          {
+            "q": "爸爸猪最后帮助了大家吗？",
+            "options": [
+              "是的",
+              "没有",
+              "不愿意"
+            ],
+            "answer": 0,
+            "kind": "判断"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇一家遇到什么困难，谁来帮助他们？",
+          "review_prompt": "佩奇一家遇到什么困难，谁来帮助他们？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
         }
       }
     }
