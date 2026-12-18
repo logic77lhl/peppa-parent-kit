@@ -159,3 +159,48 @@ def test_build_review_links_is_idempotent():
     build_review_links.build(data)
     second = [e["content"]["review"]["links_to"] for e in data["episodes"]]
     assert first == second  # 重复运行不累加
+
+# ---------- batch_generate 纯函数（优化后的回填/修补逻辑）----------
+
+import batch_generate  # noqa: E402
+
+
+def test_fill_fixed_injects_code_owned_fields():
+    """source/source_en/review_days/links_to 由代码回填，不依赖模型输出。"""
+    content = {"plot": {"summary": "猪爸爸的车没油了"}, "review": {"recall_prompt": "车怎么了"}}
+    out = batch_generate.fill_fixed(content, "The car ran out of petrol.")
+    assert out["plot"]["source"] == "llm"
+    assert out["plot"]["source_en"] == "The car ran out of petrol."
+    assert out["review"]["review_days"] == [1, 3, 7, 21]
+    assert out["review"]["links_to"] == []
+    assert out["review"]["recall_prompt"] == "车怎么了"  # 模型内容不被覆盖
+
+
+def test_fill_fixed_creates_missing_blocks():
+    out = batch_generate.fill_fixed({}, "EN")
+    assert out["plot"]["source_en"] == "EN"
+    assert out["review"]["review_days"] == [1, 3, 7, 21]
+
+
+def test_err_keys_maps_errors_to_top_level_keys():
+    errs = ["beats 数量", "lines.why 超长", "缺键 quiz", "play.indoor 非布尔"]
+    assert batch_generate.err_keys(errs) == ["beats", "lines", "quiz", "play"]
+    assert batch_generate.err_keys(["某些未知错误"]) == ["words", "ask"]  # 兜底
+
+
+def test_repair_messages_asks_only_for_failed_keys():
+    msgs = [{"role": "system", "content": "s"}, {"role": "user", "content": "u"}]
+    out = batch_generate.repair_messages(msgs, '{"words":[]}', ["words 数量"], ["words"])
+    assert [m["role"] for m in out] == ["system", "user", "assistant", "user"]
+    assert out[2]["content"] == '{"words":[]}'          # 带上坏版本
+    assert "words" in out[3]["content"]                 # 只要求补这些字段
+    assert msgs == [{"role": "system", "content": "s"}, {"role": "user", "content": "u"}]  # 不改原列表
+
+
+def test_prompt_is_compact_and_requests_single_line():
+    ep = {"ep": "2-27", "title": {"zh": "x", "en": "y"}, "airdate": None}
+    msgs = batch_generate.build_prompt(ep, "summary", [])
+    text = "".join(m["content"] for m in msgs)
+    assert len(text) < 1500                    # 优化后 ~1177，防止再次膨胀
+    assert "单行紧凑" in text
+    assert "source_en" not in text             # 已改为代码回填

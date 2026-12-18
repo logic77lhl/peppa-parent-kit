@@ -46,7 +46,8 @@ CONTENT_KEYS = ["plot", "core", "concepts", "beats", "roles", "words",
 
 # 优化#1：schema 骨架在模块加载时构建一次，不再每集读盘 + 传 5KB 真实样例。
 # 只保留结构/类型/枚举/字数约束，去掉黄金样例的真实内容，体积从 ~5KB 降到 ~1.5KB。
-SCHEMA_HINT = """plot={summary(中文30-160字,只写发生了什么),source,source_en}
+# 优化#6：source / source_en / review_days / links_to 由代码回填，模型不必输出
+SCHEMA_HINT = """plot={summary(中文30-160字,只写发生了什么)}
 core={lesson(<=40字),keywords(2-4个),emotion(快乐|难过|生气|害怕|骄傲|感动|平静|紧张|失落)}
 concepts=[1-4个2-4字标签]
 beats=[3-6个{stage(开场|铺垫|转折|小冲突|高潮|解决|结尾),desc(<=40字),en(英文原句或空)}]
@@ -57,7 +58,7 @@ ask=[2-4个{type(回忆|联系生活|想象|情绪|判断|预测),q(<=40字),exp
 play={activity(<=120字),duration_min(1-20整数),materials(字符串数组),indoor(true/false),lang_en(英文句型字符串)}
 tips=[{kind(发音|文化|育儿|安全),text(<=80字)}]
 quiz=[2-3个{q(<=30字),options[2-3项],answer(正确下标),kind(词汇|剧情|常识|判断)}]
-review={review_days([1,3,7,21]),recall_prompt,links_to([])}"""
+review={recall_prompt(<=40字,复习提问)}"""
 
 
 def health_check(model, timeout=15):
@@ -71,7 +72,7 @@ def health_check(model, timeout=15):
         return (False, str(e)[:80])
 
 
-def chat(messages, model, temperature=0.7, max_tokens=20000,
+def chat(messages, model, temperature=0.7, max_tokens=12000,
          retries=2, timeout=40, timeout_total=100):
     """调用 OpenAI 兼容 chat/completions，剥离思考内容，返回 message.content 文本。
 
@@ -104,7 +105,11 @@ def chat(messages, model, temperature=0.7, max_tokens=20000,
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 obj = json.loads(resp.read().decode("utf-8"))
-            msg = obj["choices"][0]["message"]
+            choice = obj["choices"][0]
+            # 优化#3：截断直接判失败，不必等 JSON 解析报错、也不必白等一次重试
+            if choice.get("finish_reason") == "length":
+                raise RuntimeError("输出被截断(finish_reason=length)")
+            msg = choice["message"]
             content = msg.get("content") or ""
             # 部分模型把正文塞在 reasoning_content 之外的字段；content 为空时兜底
             if not content.strip():
@@ -181,11 +186,11 @@ def build_prompt(ep, summary_en, hist):
             "【字段骨架】\n" + SCHEMA_HINT +
             "\n【本集】ep=%s | 中文名=%s | 英文名=%s\n英文剧情摘要：%s\n\n"
             "【硬性要求】\n"
-            "1. plot.summary 30-160字只写发生了什么；source=llm；source_en 原样填上面英文摘要。\n"
+            "1. plot.summary 30-160字只写发生了什么。\n"
             "2. words 的 example、beats 的 en、lines 的 en 必须是本集原句，不得杜撰剧情。\n"
             "3. ask 必须含1条「回忆」+至少1条发散类（想象/判断/预测）；play.activity<=120字。\n"
-            "4. core.emotion 注意是「快乐」不是「开心」。review_days=[1,3,7,21]。\n"
-            "5. 严格输出 JSON，不要任何多余文字。\n\n"
+            "4. core.emotion 注意是「快乐」不是「开心」。\n"
+            "5. 输出单行紧凑 JSON：不要换行、不要缩进、不要空格美化、不要任何多余文字。\n\n"
             "【防重复·最近%d天已用，严禁再用】\n"
             "单词: %s\n提问: %s\n玩法: %s\n"
             "本集提问/玩法/金句须咬合本集剧情且与上面明显不同。"
@@ -196,6 +201,49 @@ def build_prompt(ep, summary_en, hist):
 
 
 DAY_TYPES = ["新剧日", "台词日", "单词日", "动手日", "创作日", "家庭日", "复习日"]
+
+
+def fill_fixed(content, summary_en):
+    """优化#6：代码回填模型不必写的固定字段——省输出 token，也消除一类出错点。"""
+    if not isinstance(content, dict):
+        raise ValueError("模型输出不是 JSON 对象")
+    plot = content.get("plot")
+    if not isinstance(plot, dict):
+        plot = {}
+        content["plot"] = plot
+    plot["source"] = "llm"
+    plot["source_en"] = summary_en
+    review = content.get("review")
+    if not isinstance(review, dict):
+        review = {}
+        content["review"] = review
+    review["review_days"] = [1, 3, 7, 21]
+    review["links_to"] = []
+    return content
+
+
+def err_keys(errs):
+    """从错误描述里抽出涉及的一级字段，用于增量修补（只重出这些字段）。"""
+    keys = []
+    for e in errs:
+        s = str(e).strip()
+        m = re.match(r"^缺键\s*([\w,\s]+)$", s)
+        cands = ([k.strip() for k in m.group(1).split(",")] if m
+                 else [re.split(r"[ .:：]", s)[0]])
+        for k in cands:
+            if k in CONTENT_KEYS and k not in keys:
+                keys.append(k)
+    return keys or ["words", "ask"]
+
+
+def repair_messages(messages, bad_text, errs, keys):
+    """优化#5：把不合规 JSON + 错误清单发回，只要它重出错的字段（省 90% token）。"""
+    return list(messages) + [
+        {"role": "assistant", "content": bad_text},
+        {"role": "user", "content": (
+            "上一版不合规：%s。\n只输出需要修正的字段（%s）组成的紧凑 JSON 对象，"
+            "单行、无换行缩进、不要其他字段、不要解释。" % ("；".join(errs), ",".join(keys)))},
+    ]
 
 
 def schedule(day):
@@ -406,21 +454,40 @@ def main(argv=None):
             "airdate": raw.get("airdate"),
         }
         episode = None
-        for attempt in range(2):
+        content = None
+        bad_text = ""
+        errs = []
+        messages = build_prompt(ep, summary, hist)
+        for attempt in range(3):
             try:
-                text = chat(build_prompt(ep, summary, hist), args.model, args.temperature)
-                content = parse_json(text)
+                if attempt == 1 and content is not None and errs:
+                    # 优化#5：只让模型重出错的字段，成本约为整集重生成的 1/10
+                    keys = err_keys(errs)
+                    text = chat(repair_messages(messages, bad_text, errs, keys),
+                                args.model, args.temperature)
+                    patch = parse_json(text)
+                    if not isinstance(patch, dict):
+                        raise ValueError("修补输出不是 JSON 对象")
+                    for k in keys:
+                        if k in patch:
+                            content[k] = patch[k]
+                else:
+                    text = chat(messages, args.model, args.temperature)
+                    content = parse_json(text)
+                fill_fixed(content, summary)
                 missing = [k for k in CONTENT_KEYS if k not in content]
-                if missing:
-                    raise ValueError("缺键: %s" % missing)
-                errs = content_errors(content)
-                if errs:
-                    raise ValueError("业务规则: %s" % errs)
-                episode = make_episode_record(ep, content, day, start_date, total_days)
-                break
+                errs = (["缺键 " + ",".join(missing)] if missing else []) + content_errors(content)
+                if not errs:
+                    episode = make_episode_record(ep, content, day, start_date, total_days)
+                    break
+                bad_text = text
+                print("  [%s] 第 %d 次不合规: %s" % (ep_id, attempt + 1, "；".join(errs)),
+                      flush=True)
             except Exception as e:  # noqa: BLE001
-                print("  [%s] 第 %d 次失败: %s" % (ep_id, attempt + 1, e), flush=True)
-                time.sleep(1)
+                print("  [%s] 第 %d 次失败: %s" % (ep_id, attempt + 1, str(e)[:120]), flush=True)
+                errs = []
+                bad_text = ""
+            time.sleep(1)
         if episode is None:
             failed.add(ep_id)
             save_failed(out_path, failed)
