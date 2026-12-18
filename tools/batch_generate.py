@@ -272,20 +272,23 @@ def main(argv=None):
     start_date = json.load(open(GOLD, encoding="utf-8"))["meta"]["start_date"]
     total_days = 446
 
-    # 筛选要处理的集
+    # 筛选要处理的集：day = 按“有摘要集”顺序的连续序号（1..N），与是否有摘要无关，
+    # 这样全量 341 集 day 连续 1-341，复习网络/30天滑窗才正确。
     candidates = []
+    day_no = 0
     for idx, (season, num, raw) in enumerate(eps, start=1):
+        summary = (raw.get("summary") or "").strip()
+        if args.skip_no_summary and not summary:
+            continue
+        day_no += 1
         if idx < args.start:
             continue
         if args.end and idx > args.end:
             break
-        summary = (raw.get("summary") or "").strip()
-        if args.skip_no_summary and not summary:
-            continue
         ep_id = "%d-%02d" % (season, num)
         if ep_id in existing:
             continue
-        candidates.append((idx, ep_id, raw, summary))
+        candidates.append((day_no, ep_id, raw, summary))
         if args.limit and len(candidates) >= args.limit:
             break
 
@@ -304,7 +307,7 @@ def main(argv=None):
         })
 
     done = 0
-    for idx, ep_id, raw, summary in candidates:
+    for day, ep_id, raw, summary in candidates:
         ep = {
             "ep": ep_id,
             "title": {"zh": raw.get("name", ""), "en": raw.get("name", "")},
@@ -321,7 +324,7 @@ def main(argv=None):
                 errs = content_errors(content)
                 if errs:
                     raise ValueError("业务规则: %s" % errs)
-                episode = make_episode_record(ep, content, idx, start_date, total_days)
+                episode = make_episode_record(ep, content, day, start_date, total_days)
                 break
             except Exception as e:  # noqa: BLE001
                 print("  [%s] 第 %d 次失败: %s" % (ep_id, attempt + 1, e), flush=True)
@@ -352,7 +355,7 @@ def main(argv=None):
         tmp = out_path.with_suffix(".tmp")
         tmp.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
         tmp.replace(out_path)
-        print("  [OK] %s (day %d)  已完成 %d 集" % (ep_id, idx, done), flush=True)
+        print("  [OK] %s (day %d)  已完成 %d 集" % (ep_id, day, done), flush=True)
 
     print("\n完成，输出: %s（共 %d 集）" % (out_path, len(generated)), flush=True)
     print("下一步: python tools/content_check.py %s" % out_path, flush=True)

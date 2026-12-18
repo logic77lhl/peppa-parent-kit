@@ -19,22 +19,26 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+import kid_motifs  # noqa: E402
 DEFAULT_INPUT = ROOT / "samples" / "content_gold.json"
 
-# 11 种日型 → (序号, 显示名)。卡片配色按序号取 .dt0..dt6 循环。
+# 11 种日型 → (序号, 显示名, 重点区块class, 重点名)。
+# 重点区块用 box-shadow inset 高亮，不占布局高度（避免打印溢出）。
 DAY_TYPES = {
-    "新剧日": (0, "📺 新剧日"),
-    "台词日": (1, "🗣 台词日"),
-    "单词日": (2, "🔤 单词日"),
-    "动手日": (3, "✋ 动手日"),
-    "创作日": (4, "🎨 创作日"),
-    "家庭日": (5, "👨‍👩‍👧 家庭日"),
-    "复习日": (6, "🔁 复习日"),
-    "主题周": (7, "🗓 主题周"),
-    "里程碑日": (8, "🏁 里程碑日"),
-    "反转日": (9, "🔄 反转日"),
-    "无屏幕日": (10, "🚫 无屏幕日"),
+    "新剧日": (0, "📺 新剧日", "plot", "剧情"),
+    "台词日": (1, "🗣 台词日", "lines", "跟读金句"),
+    "单词日": (2, "🔤 单词日", "words", "今日单词"),
+    "动手日": (3, "✋ 动手日", "play", "玩一玩"),
+    "创作日": (4, "🎨 创作日", "play", "玩一玩"),
+    "家庭日": (5, "👨‍👩‍👧 家庭日", "play", "玩一玩"),
+    "复习日": (6, "🔁 复习日", "review", "间隔复习"),
+    "主题周": (7, "🗓 主题周", "plot", "剧情"),
+    "里程碑日": (8, "🏁 里程碑日", "core", "核心道理"),
+    "反转日": (9, "🔄 反转日", "askbox", "问一问"),
+    "无屏幕日": (10, "🚫 无屏幕日", "play", "玩一玩"),
 }
+FOCUS_KEYS = ("plot", "core", "lines", "words", "play", "askbox", "review")
 
 TIP_KIND = {"发音": "🔊", "文化": "🌍", "育儿": "💡", "安全": "🛡"}
 WD = ["一", "二", "三", "四", "五", "六", "日"]
@@ -65,7 +69,11 @@ def render_episode(ep, start_date):
     title = ep.get("title", {})
     d = resolve_date(ep, start_date)
     wd = WD[d.weekday()] if d else ""
-    dti, dty = DAY_TYPES.get(ep.get("day_type"), (0, ep.get("day_type", "")))
+    dt = DAY_TYPES.get(ep.get("day_type"))
+    if dt is None:
+        dti, dty, focus, focus_name = 0, ep.get("day_type", ""), "plot", "剧情"
+    else:
+        dti, dty, focus, focus_name = dt
 
     plot = c.get("plot", {})
     core = c.get("core", {})
@@ -73,8 +81,9 @@ def render_episode(ep, start_date):
     review = c.get("review", {}) or {}
 
     beats_html = "".join(
-        '<li class="beat"><span class="bt">{t}</span><span class="bd">{d}</span></li>'.format(
-            t=esc(b.get("stage")), d=esc(b.get("desc")))
+        '<li class="beat"><span class="bt">{t}</span><span class="bd">{m} {d}</span></li>'.format(
+            t=esc(b.get("stage")), m=kid_motifs.motif(b.get("graphic")),
+            d=esc(b.get("desc")))
         for b in c.get("beats", []))
 
     roles_html = "".join(
@@ -85,10 +94,12 @@ def render_episode(ep, start_date):
         for r in c.get("roles", []))
 
     words_html = "".join(
-        '<div class="word L{lv}"><div class="w1"><span class="w-en">{en}</span>'
+        '<div class="word L{lv}"><div class="w1"><span class="wm">{m}</span>'
+        '<span class="w-en">{en}</span>'
         '<span class="w-ipa">{ipa}</span><span class="w-lv">L{lv}</span>'
         '<span class="w-pos">{pos}</span></div><span class="w-zh">{zh}</span>'
         '<span class="w-ex">{ex}</span></div>'.format(
+            m=kid_motifs.motif(w.get("graphic")),
             en=esc(w.get("en")), ipa=esc(w.get("ipa")), zh=esc(w.get("zh")),
             lv=esc(w.get("level", 2)), pos=esc(w.get("pos", "")),
             ex=esc(w.get("example")))
@@ -128,17 +139,19 @@ def render_episode(ep, start_date):
                        for x in c.get("concepts", []))
     keywords = "、".join(esc(x) for x in core.get("keywords", []))
     review_days = "、".join(str(x) for x in review.get("review_days", []))
+    links = review.get("links_to") or []
+    links_str = ("联动复习：" + "、".join(esc(x) for x in links)) if links else ""
 
     date_str = "{} 星期{}".format(d.isoformat(), wd) if d else "（未标日期）"
 
     return """
-<section class="card dt{dti}">
+<section class="card dt{dti} focus-{focus}">
   <header>
     <div class="date">第 {day} 天 · {date}</div>
     <div class="dtype">{dty}</div>
   </header>
   <h1><span class="epno">{ep}</span>{zh} <span class="en">{en}</span></h1>
-  <div class="chips">{concepts}</div>
+  <div class="chips">{concepts}<span class="focus-tag">★ 今日重点：{focus_name}</span></div>
   <div class="cols">
   <div class="col">
     <section class="blk plot"><h2>剧情</h2><p>{plot}</p>
@@ -158,12 +171,14 @@ def render_episode(ep, start_date):
     <section class="blk askbox"><h2>问一问</h2>{asks}</section>
     <section class="blk tips"><h2>家长提示</h2>{tips}</section>
     <section class="blk quiz"><h2>小测验</h2>{quiz}</section>
-    <section class="blk review"><h2>间隔复习</h2><p>第 {rd} 天回看 · {prompt}</p></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 {rd} 天回看 · {prompt}</p>
+      {links_str}</section>
   </div>
   </div>
   <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
 </section>""".format(
         dti=dti % 7, day=esc(ep.get("day")), date=esc(date_str), dty=esc(dty),
+        focus=focus, focus_name=esc(focus_name),
         ep=esc(ep.get("ep")), zh=esc(title.get("zh")), en=esc(title.get("en")),
         concepts=concepts, plot=esc(plot.get("summary")),
         emotion=esc(core.get("emotion", "")), core=esc(core.get("lesson")),
@@ -172,6 +187,7 @@ def render_episode(ep, start_date):
         lang_en=esc(play.get("lang_en")), mats=mats_html, words=words_html,
         lines=lines_html, asks=asks_html, tips=tips_html, quiz=quiz_html,
         rd=esc(review_days), prompt=esc(review.get("recall_prompt", "")),
+        links_str=('<p class="links">{ls}</p>'.format(ls=links_str) if links_str else ""),
     )
 
 
@@ -196,6 +212,19 @@ h1 .en{font-size:10pt;color:#9a8570;font-weight:normal;margin-left:2mm}
 .chips{display:flex;gap:1.4mm;flex-wrap:wrap;margin-top:-1mm}
 .chip{font-size:7.5pt;background:#f3e8d7;color:#7a6248;
   padding:.6mm 2mm;border-radius:3mm}
+.focus-tag{font-size:7.5pt;background:#c9564c;color:#fff;
+  padding:.6mm 2mm;border-radius:3mm;font-weight:bold}
+/* 日型重点区块：inset 描边高亮，不占布局高度 */
+.focus-plot .plot,.focus-core .core,.focus-lines .lines,.focus-words .words,
+.focus-play .play,.focus-askbox .askbox,.focus-review .review{
+  box-shadow:inset 0 0 0 0.8mm #e8843c;
+  outline:none}
+.focus-lines .lines,.focus-askbox .askbox{box-shadow:inset 0 0 0 .8mm #4a90d9}
+.focus-words .words{box-shadow:inset 0 0 0 .8mm #4c9f70}
+.focus-review .review{box-shadow:inset 0 0 0 .8mm #8e6cb8}
+.focus-play .play{box-shadow:inset 0 0 0 .8mm #c9564c}
+.focus-core .core{box-shadow:inset 0 0 0 .8mm #d98c3f}
+.focus-plot .plot{box-shadow:inset 0 0 0 .8mm #e8843c}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:5mm;align-items:start}
 .col{display:flex;flex-direction:column;gap:2.4mm;min-width:0}
 .blk h2{font-size:9.5pt;color:#c9564c;margin-bottom:.8mm;
@@ -222,7 +251,8 @@ h1 .en{font-size:10pt;color:#9a8570;font-weight:normal;margin-left:2mm}
 .rtable .mood{color:#7c6a55}.rtable .say{font-style:italic;color:#4a90d9;font-size:8pt}
 .word{display:flex;flex-wrap:wrap;align-items:baseline;gap:1.4mm;
   padding:.6mm 0;border-bottom:1px dashed #eee2cf}
-.w1{display:flex;align-items:baseline;gap:1.4mm;min-width:52mm}
+.w1{display:flex;align-items:baseline;gap:1.4mm;min-width:56mm}
+.wm{font-size:9pt;flex:0 0 auto}
 .w-en{font-weight:bold;color:#4a90d9;font-size:10pt}
 .w-ipa{color:#9a8570;font-size:7.5pt}
 .w-lv{font-size:6.5pt;color:#b09a7c;border:1px solid #e3d5bf;
@@ -260,6 +290,7 @@ h1 .en{font-size:10pt;color:#9a8570;font-weight:normal;margin-left:2mm}
 .review{background:#f7f7f2;border-radius:2.2mm;padding:1.2mm 2.2mm}
 .review h2{color:#7a9a6b;border-color:#9bbf8a}
 .review p{font-size:8.5pt!important;color:#7a6248}
+.review .links{font-size:7.5pt!important;color:#8e6cb8;margin-top:.4mm}
 footer{margin-top:auto;display:flex;justify-content:space-between;
   align-items:center;padding-top:1.4mm;border-top:2px dashed #e8d9c0}
 .chk{font-size:9pt;color:#7a6248}

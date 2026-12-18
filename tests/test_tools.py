@@ -15,6 +15,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 import content_check  # noqa: E402
 import render_daily_cards  # noqa: E402
+import kid_motifs  # noqa: E402
+import build_review_links  # noqa: E402
 
 GOLD = ROOT / "samples" / "content_gold.json"
 
@@ -94,3 +96,66 @@ def test_renderer_escapes_html(gold):
     doc, _ = render_daily_cards.build_html(gold)
     assert "<script>" not in doc
     assert "&lt;script&gt;" in doc
+
+
+# ---------- 图元库 kid_motifs ----------
+
+def test_motif_known_key():
+    assert kid_motifs.motif("puddle") == "💧"
+    assert kid_motifs.motif("rain") == "🌧️"
+    assert kid_motifs.motif("dinosaur") == "🦕"
+
+
+def test_motif_fallback_never_empty():
+    """任何 key（含空/未知）都必须返回一个可打印图元。"""
+    for k in ("", None, "完全没见过的抽象词xyz", "PLURALs"):
+        out = kid_motifs.motif(k)
+        assert isinstance(out, str) and len(out) >= 1
+
+
+def test_renderer_shows_motif(gold):
+    doc, _ = render_daily_cards.build_html(gold)
+    # 黄金样例 beats 带 graphic=rain/sun/boots 等，应渲染出图元图标 span
+    assert 'class="wm"' in doc
+
+
+# ---------- 日型视觉重心 ----------
+
+def test_all_day_types_have_focus(gold):
+    """11 种日型都能解析出重点区块，且重点 key 合法。"""
+    for dt in render_daily_cards.DAY_TYPES:
+        focus = render_daily_cards.DAY_TYPES[dt][2]
+        assert focus in render_daily_cards.FOCUS_KEYS, (dt, focus)
+
+
+def test_renderer_focus_class_and_badge(gold):
+    gold["episodes"][0]["day_type"] = "台词日"
+    doc, _ = render_daily_cards.build_html(gold)
+    assert "focus-lines" in doc
+    assert "今日重点" in doc
+
+
+# ---------- 复习网络 links_to ----------
+
+def test_build_review_links():
+    data = {"episodes": [
+        {"ep": "1-%02d" % d, "day": d, "content": {"review": {"review_days": [1, 3, 7, 21]}}}
+        for d in range(1, 30)
+    ]}
+    n = build_review_links.build(data)
+    assert n == 28  # 仅 day1 无往期可链（day2 可链 day1）
+    by_ep = {e["ep"]: e for e in data["episodes"]}
+    assert by_ep["1-04"]["content"]["review"]["links_to"] == ["1-03", "1-01"]
+    assert by_ep["1-01"]["content"]["review"]["links_to"] == []
+
+
+def test_build_review_links_is_idempotent():
+    data = {"episodes": [
+        {"ep": "1-01", "day": 1, "content": {"review": {"review_days": [1, 3]}}},
+        {"ep": "1-02", "day": 2, "content": {"review": {"review_days": [1, 3]}}},
+    ]}
+    build_review_links.build(data)
+    first = [e["content"]["review"]["links_to"] for e in data["episodes"]]
+    build_review_links.build(data)
+    second = [e["content"]["review"]["links_to"] for e in data["episodes"]]
+    assert first == second  # 重复运行不累加
