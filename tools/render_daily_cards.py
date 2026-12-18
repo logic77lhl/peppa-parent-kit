@@ -73,9 +73,8 @@ def render_episode(ep, start_date):
     review = c.get("review", {}) or {}
 
     beats_html = "".join(
-        '<li class="beat"><span class="bt">{t}</span><span class="bd">{d}</span>'
-        '<span class="be">{en}</span></li>'.format(
-            t=esc(b.get("stage")), d=esc(b.get("desc")), en=esc(b.get("en")))
+        '<li class="beat"><span class="bt">{t}</span><span class="bd">{d}</span></li>'.format(
+            t=esc(b.get("stage")), d=esc(b.get("desc")))
         for b in c.get("beats", []))
 
     roles_html = "".join(
@@ -143,7 +142,7 @@ def render_episode(ep, start_date):
   <div class="cols">
   <div class="col">
     <section class="blk plot"><h2>剧情</h2><p>{plot}</p>
-      {source_en}</section>
+      </section>
     <section class="blk core"><h2>核心 · {emotion}</h2><p>{core}</p>
       <p class="kw">关键词：{keywords}</p></section>
     <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline">{beats}</ol></section>
@@ -167,8 +166,6 @@ def render_episode(ep, start_date):
         dti=dti % 7, day=esc(ep.get("day")), date=esc(date_str), dty=esc(dty),
         ep=esc(ep.get("ep")), zh=esc(title.get("zh")), en=esc(title.get("en")),
         concepts=concepts, plot=esc(plot.get("summary")),
-        source_en=('<p class="src-en">{}</p>'.format(esc(plot.get("source_en")))
-                   if plot.get("source_en") else ""),
         emotion=esc(core.get("emotion", "")), core=esc(core.get("lesson")),
         keywords=keywords, beats=beats_html, roles=roles_html,
         dur=esc(play.get("duration_min", "?")), play=esc(play.get("activity")),
@@ -267,9 +264,29 @@ footer{margin-top:auto;display:flex;justify-content:space-between;
   align-items:center;padding-top:1.4mm;border-top:2px dashed #e8d9c0}
 .chk{font-size:9pt;color:#7a6248}
 .stamp{font-size:9.5pt;color:#c9564c;font-weight:bold}
-@media print{body{background:#fff;padding:0}
-  .card{box-shadow:none;margin:0 auto;border-radius:0;min-height:auto;
-    width:auto;padding:0;gap:2.4mm}}
+@media print{
+  @page{size:A4 portrait;margin:6mm}
+  html,body{margin:0;padding:0;width:auto;background:#fff}
+  body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  /* 保持双栏；小幅缩字号让每集完整落在一页（不裁切，靠自然流验证） */
+  .cols{grid-template-columns:1fr 1fr;gap:3mm}
+  .card header{font-size:8pt}
+  .blk h2{font-size:8pt;margin-bottom:.6mm}
+  .blk p{font-size:7.5pt!important;line-height:1.2}
+  .col{gap:.8mm}
+  .beat{padding:.2mm 0}.bd{font-size:7.5pt!important;line-height:1.15}
+  .word{padding:.2mm 0}.w-en{font-size:8pt!important}.w-zh{font-size:7.5pt!important}
+  .w-ex{font-size:7pt!important}
+  .askbox .ask{padding:.2mm 0}.aq{font-size:8pt!important;line-height:1.2}
+  .tip{padding:.15mm 0}.tip p{font-size:7.5pt!important;line-height:1.15}
+  .qitem{padding:.2mm 0;font-size:7.5pt!important;line-height:1.15}
+  .le{font-size:8pt!important}.lz{font-size:7.5pt!important}.lw{font-size:6.5pt!important}
+  .rtable{font-size:6.5pt}.rtable td{padding:.3mm .8mm;line-height:1.1}
+  .rtable .say{font-size:6pt!important}
+  .core p{font-size:7.5pt!important}
+  h1{font-size:10.5pt}
+  footer{margin-top:1mm}
+}
 """
 
 
