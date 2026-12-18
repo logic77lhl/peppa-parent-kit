@@ -5,7 +5,7 @@
     "total_days": 446,
     "start_date": "2026-09-21",
     "generator": "batch_generate.py",
-    "model": "global:minimax-m3.1-flash"
+    "model": "global:deepseek-v4.1-flash"
   },
   "episodes": [
     {
@@ -24877,6 +24877,709 @@
         "review": {
           "recall_prompt": "佩奇一家遇到什么困难，谁来帮助他们？",
           "review_prompt": "佩奇一家遇到什么困难，谁来帮助他们？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "2-43",
+      "day": 95,
+      "date": "2026-12-24",
+      "title": {
+        "zh": "The Quarrel",
+        "en": "The Quarrel"
+      },
+      "day_type": "动手日",
+      "difficulty": "中等",
+      "airdate": "2007-06-07",
+      "content": {
+        "plot": {
+          "summary": "佩奇和苏西是最好的朋友，可玩纸牌时为谁赢了吵起来，两人赌气说不再做朋友。分开后她们都很想念对方，却谁也不肯先开口。最后佩奇主动开口，两人和好，还是最好的朋友。",
+          "source": "llm",
+          "source_en": "Peppa and Suzy Sheep are best friends. But one day they have a quarrel over a game of cards and decide they are not best friends anymore. As time goes by they really miss each other but still they refuse to make up. When they finally do, they realise that they will always be best friends."
+        },
+        "core": {
+          "lesson": "好朋友吵架也会想念对方，先开口道歉就能和好。",
+          "keywords": [
+            "吵架",
+            "和好",
+            "想念"
+          ],
+          "emotion": "感动"
+        },
+        "concepts": [
+          "友谊",
+          "道歉",
+          "情绪"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇和苏西是最好的朋友，一起玩纸牌",
+            "en": "Peppa and Suzy are best friends."
+          },
+          {
+            "stage": "转折",
+            "desc": "玩牌时争谁赢了，互相说不再做好朋友",
+            "en": "I'm not going to be your best friend anymore."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "两人各玩各的，谁也不肯先开口和好",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "分开后都很想念对方，心里难过又别扭",
+            "en": ""
+          },
+          {
+            "stage": "解决",
+            "desc": "佩奇先开口问苏西愿不愿再做朋友",
+            "en": "Would you like to be my best friend again?"
+          },
+          {
+            "stage": "结尾",
+            "desc": "苏西答应，两人重新成为最好的朋友",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "快乐→生气→难过→快乐",
+            "learned": "生气时说的话会伤朋友的心",
+            "say": "Would you like to be my best friend again?"
+          },
+          {
+            "who": "苏西",
+            "emotion_path": "快乐→生气→难过→快乐",
+            "learned": "吵架后主动和好不丢面子",
+            "say": "You're a cheat!"
+          }
+        ],
+        "words": [
+          {
+            "en": "quarrel",
+            "ipa": "/ˈkwɒrəl/",
+            "zh": "吵架",
+            "level": 2,
+            "pos": "n",
+            "example": "Peppa and Suzy have had a quarrel."
+          },
+          {
+            "en": "snap",
+            "ipa": "/snæp/",
+            "zh": "（纸牌游戏）拍牌",
+            "level": 2,
+            "pos": "n",
+            "example": "Peppa and Suzy are playing snap."
+          },
+          {
+            "en": "cheat",
+            "ipa": "/tʃiːt/",
+            "zh": "耍赖的人；作弊",
+            "level": 2,
+            "pos": "n",
+            "example": "You're a cheat!"
+          },
+          {
+            "en": "anymore",
+            "ipa": "/ˌeniˈmɔː/",
+            "zh": "再也不",
+            "level": 2,
+            "pos": "adv",
+            "example": "I'm not going to be your best friend anymore."
+          },
+          {
+            "en": "cards",
+            "ipa": "/kɑːdz/",
+            "zh": "纸牌",
+            "level": 1,
+            "pos": "n",
+            "example": "Peppa and Suzy are playing a game of cards."
+          }
+        ],
+        "lines": [
+          {
+            "en": "I'm not going to be your best friend anymore.",
+            "zh": "我再也不跟你做好朋友了。",
+            "why": "赌气时最常说的气话，提醒孩子气话会伤人",
+            "grammar": "be going to+动词原形表决定；not...anymore表示“不再”",
+            "repeat": true
+          },
+          {
+            "en": "You're a cheat!",
+            "zh": "你耍赖！",
+            "why": "吵架时指责对方，简短有力，便于模仿",
+            "grammar": "You're=You are，名词作表语",
+            "repeat": true
+          },
+          {
+            "en": "Would you like to be my best friend again?",
+            "zh": "你愿意再跟我做好朋友吗？",
+            "why": "主动和好的关键句，礼貌又真诚",
+            "grammar": "Would you like to+动词原形，委婉的邀请或请求",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇和苏西为什么吵架了？",
+            "expect": "玩纸牌时争谁赢了，互相说不再做朋友"
+          },
+          {
+            "type": "判断",
+            "q": "好朋友吵一次架，就真的不再是朋友了吗？",
+            "expect": "不是，冷静后还可以道歉和好"
+          },
+          {
+            "type": "想象",
+            "q": "如果两人一直不肯先开口，会怎么样？",
+            "expect": "会一直难过，错过和好的机会"
+          },
+          {
+            "type": "预测",
+            "q": "下次一起玩牌，她们会怎么做才不吵架？",
+            "expect": "先说好规则，输赢都握手说好话"
+          }
+        ],
+        "play": {
+          "activity": "拿一副卡片玩“配对”：玩前一起定三条规则写在纸上，谁输谁赢都握手说“Good game!”；再演一遍吵架，练习说“I'm sorry.”和“Be my best friend again?”，然后抱一下和好。",
+          "duration_min": 10,
+          "materials": [
+            "纸牌或卡片一副",
+            "纸",
+            "彩笔"
+          ],
+          "indoor": true,
+          "lang_en": "Would you like to be my best friend again? / I'm sorry. Let's be friends."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "quarrel 重音在前，读 /ˈkwɒrəl/，qu 发 /kw/，末尾 l 轻收。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子吵架别急着评理，先帮他说出感受，再教一句主动和好的话。"
+          },
+          {
+            "kind": "文化",
+            "text": "snap 是英国常见的拍牌游戏，喊“Snap!”抢牌，可用来玩亲子游戏。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "佩奇和苏西为什么吵架？",
+            "options": [
+              "抢玩具",
+              "玩纸牌争输赢",
+              "谁跑得快"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          },
+          {
+            "q": "“cheat”是什么意思？",
+            "options": [
+              "耍赖作弊的人",
+              "好朋友",
+              "纸牌"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          },
+          {
+            "q": "吵架后她们心里其实怎么样？",
+            "options": [
+              "很开心",
+              "很想念对方",
+              "完全不在意"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇和苏西最后是怎么和好的？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "2-47",
+      "day": 99,
+      "date": "2026-12-28",
+      "title": {
+        "zh": "The Powercut",
+        "en": "The Powercut"
+      },
+      "day_type": "新剧日",
+      "difficulty": "中等",
+      "airdate": "2007-06-13",
+      "content": {
+        "plot": {
+          "summary": "佩奇和乔治在家时灯突然灭了，整间屋子一片漆黑，原来是停电了。等电来的这段时间里，爸爸妈妈陪着孩子们想各种黑暗中的游戏，佩奇还做了一台想象中的电视机，玩得特别开心，连电来了都还想继续玩她的假电视。",
+          "source": "llm",
+          "source_en": "Peppa and her family are at home when suddenly go out and Peppa's house is in darkness. There has been a power cut. While the family waits for the electricity to come on again, Peppa and George have fun thinking of games to play in the dark. Peppa makes a pretend television, and enjoys playing with it so much she carries on after the power is restored."
+        },
+        "core": {
+          "lesson": "没有电也能靠想象力玩得开心",
+          "keywords": [
+            "power cut",
+            "pretend",
+            "electricity"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "停电",
+          "黑暗",
+          "假想游戏",
+          "家人陪伴"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇和乔治在家玩，灯突然全灭了",
+            "en": "The electricity has gone off."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "爸爸猪说这是停电，大家要等电回来",
+            "en": "There has been a power cut."
+          },
+          {
+            "stage": "转折",
+            "desc": "佩奇不懂什么是停电，妈妈来解释",
+            "en": "What's a power cut?"
+          },
+          {
+            "stage": "小冲突",
+            "desc": "佩奇想看真正的电视，可是没有电",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "佩奇做了一台假电视机，玩得停不下来",
+            "en": "This is a pretend television."
+          },
+          {
+            "stage": "结尾",
+            "desc": "电来了，佩奇却还想继续看假电视",
+            "en": "I'm watching my pretend television."
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "好奇→开心→舍不得",
+            "learned": "没有电也能靠想象玩得开心",
+            "say": "This is a pretend television."
+          },
+          {
+            "who": "乔治",
+            "emotion_path": "害怕→平静→快乐",
+            "learned": "黑黑的屋子里也能玩游戏",
+            "say": "Oh."
+          },
+          {
+            "who": "爸爸猪",
+            "emotion_path": "平静→安慰→好笑",
+            "learned": "停电时陪孩子玩就够了",
+            "say": "There has been a power cut."
+          }
+        ],
+        "words": [
+          {
+            "en": "electricity",
+            "ipa": "/ɪˌlekˈtrɪsəti/",
+            "zh": "电",
+            "level": 2,
+            "pos": "n",
+            "example": "The electricity has gone off."
+          },
+          {
+            "en": "power cut",
+            "ipa": "/ˈpaʊə kʌt/",
+            "zh": "停电",
+            "level": 2,
+            "pos": "phrase",
+            "example": "There has been a power cut."
+          },
+          {
+            "en": "pretend",
+            "ipa": "/prɪˈtend/",
+            "zh": "假装的",
+            "level": 2,
+            "pos": "adj",
+            "example": "This is a pretend television."
+          },
+          {
+            "en": "television",
+            "ipa": "/ˈtelɪvɪʒn/",
+            "zh": "电视",
+            "level": 1,
+            "pos": "n",
+            "example": "I'm watching my pretend television."
+          }
+        ],
+        "lines": [
+          {
+            "en": "The electricity has gone off.",
+            "zh": "停电了。",
+            "why": "用现在完成时讲刚刚发生的变化。",
+            "grammar": "Present perfect: has gone off",
+            "repeat": true
+          },
+          {
+            "en": "What's a power cut?",
+            "zh": "什么是停电？",
+            "why": "孩子用简单的特殊疑问句问一个新词。",
+            "grammar": "特殊疑问句 What's...?",
+            "repeat": false
+          },
+          {
+            "en": "This is a pretend television.",
+            "zh": "这是一台假装的电视机。",
+            "why": "This is... 用来介绍自己做的假想物品。",
+            "grammar": "This is + 名词短语",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇家的灯为什么突然灭了？",
+            "expect": "因为停电了，电突然停了。"
+          },
+          {
+            "type": "想象",
+            "q": "如果停电了，你会玩什么黑暗游戏？",
+            "expect": "比如手影、讲故事、拿手电筒照影子。"
+          },
+          {
+            "type": "预测",
+            "q": "来电以后佩奇会马上去看真电视吗？",
+            "expect": "不会，她还想继续玩她的假电视。"
+          },
+          {
+            "type": "情绪",
+            "q": "黑黑的屋子会让乔治觉得怎么样？",
+            "expect": "可能先有点害怕，后来就放松了。"
+          }
+        ],
+        "play": {
+          "activity": "关灯玩“黑暗剧场”：家长和孩子轮流当“假电视”，一人用手比画或讲故事当节目，另一人拿纸做的遥控器“换台”。最后开灯，说说停电时最想玩的游戏。",
+          "duration_min": 10,
+          "materials": [
+            "手电筒",
+            "纸盒",
+            "纸和笔"
+          ],
+          "indoor": true,
+          "lang_en": "This is my pretend television. What's on?"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "power cut 中 power 读 /ˈpaʊə/，cut 短促，两词要连起来说。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国人停电常说 power cut，美国人更多说 power outage。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子怕黑时，可以先留一盏小灯，再慢慢玩黑暗游戏。"
+          },
+          {
+            "kind": "安全",
+            "text": "停电时点蜡烛要远离窗帘和纸张，最好改用手电筒。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "佩奇家为什么一片漆黑？",
+            "options": [
+              "停电了",
+              "天黑了",
+              "灯坏了"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "power cut 是什么意思？",
+            "options": [
+              "停电",
+              "剪电线",
+              "开关"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          },
+          {
+            "q": "佩奇用什么当电视？",
+            "options": [
+              "真电视",
+              "想象中的假电视",
+              "纸盒"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇家停电时，佩奇想出了什么好玩的游戏？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "2-48",
+      "day": 100,
+      "date": "2026-12-29",
+      "title": {
+        "zh": "Bouncy Ball",
+        "en": "Bouncy Ball"
+      },
+      "day_type": "台词日",
+      "difficulty": "中等",
+      "airdate": "2007-06-14",
+      "content": {
+        "plot": {
+          "summary": "Peppa和George在花园玩弹力球，Suzy带着两把网球拍来，提议用弹力球打网球。George一时插不上手，后来被安排当球童负责捡出界球，又开心地参与了游戏。",
+          "source": "llm",
+          "source_en": "Peppa and George are playing in the garden with their bouncy ball when Suzy Sheep turns up with two tennis rackets. Suzy uses the bouncy ball to play a game of tennis with Peppa, leaving George feeling a bit left out until he is given the job of \"ball boy\"."
+        },
+        "core": {
+          "lesson": "被冷落时，换个角色也能参与游戏。",
+          "keywords": [
+            "弹力球",
+            "网球拍",
+            "球童"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "运动",
+          "合作",
+          "参与"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "Peppa和George在花园玩弹力球。",
+            "en": ""
+          },
+          {
+            "stage": "铺垫",
+            "desc": "Suzy带两把网球拍来，提议用弹力球打网球。",
+            "en": "I've got two tennis rackets."
+          },
+          {
+            "stage": "转折",
+            "desc": "Suzy和Peppa打网球，George一时插不上手。",
+            "en": ""
+          },
+          {
+            "stage": "小冲突",
+            "desc": "George想一起玩，Suzy安排他当球童捡球。",
+            "en": "You can be the ball boy."
+          },
+          {
+            "stage": "高潮",
+            "desc": "George认真追捡出界球，比赛继续进行。",
+            "en": ""
+          },
+          {
+            "stage": "解决",
+            "desc": "George当好球童，大家都能参与游戏。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "快乐→专注→快乐",
+            "learned": "和朋友打球时要照顾小弟弟。",
+            "say": "We've got a bouncy ball."
+          },
+          {
+            "who": "George",
+            "emotion_path": "快乐→失落→快乐",
+            "learned": "当球童也能参与并帮上忙。",
+            "say": "Here's the ball."
+          },
+          {
+            "who": "Suzy",
+            "emotion_path": "快乐→投入→快乐",
+            "learned": "用现有道具也能组织游戏。",
+            "say": "I've got two tennis rackets."
+          }
+        ],
+        "words": [
+          {
+            "en": "bouncy",
+            "ipa": "/ˈbaʊnsi/",
+            "zh": "弹跳的",
+            "level": 1,
+            "pos": "adj",
+            "example": "We've got a bouncy ball."
+          },
+          {
+            "en": "ball",
+            "ipa": "/bɔːl/",
+            "zh": "球",
+            "level": 1,
+            "pos": "n",
+            "example": "We've got a bouncy ball."
+          },
+          {
+            "en": "tennis",
+            "ipa": "/ˈtenɪs/",
+            "zh": "网球",
+            "level": 1,
+            "pos": "n",
+            "example": "I've got two tennis rackets."
+          },
+          {
+            "en": "racket",
+            "ipa": "/ˈrækɪt/",
+            "zh": "球拍",
+            "level": 2,
+            "pos": "n",
+            "example": "I've got two tennis rackets."
+          },
+          {
+            "en": "ball boy",
+            "ipa": "/ˈbɔːl bɔɪ/",
+            "zh": "球童",
+            "level": 2,
+            "pos": "phrase",
+            "example": "You can be the ball boy."
+          }
+        ],
+        "lines": [
+          {
+            "en": "I've got two tennis rackets.",
+            "zh": "我有两把网球拍。",
+            "why": "Suzy带来球拍，游戏从弹球变成网球。",
+            "grammar": "have got表示拥有",
+            "repeat": true
+          },
+          {
+            "en": "We've got a bouncy ball.",
+            "zh": "我们有一个弹力球。",
+            "why": "Peppa说明现有道具，能一起打网球。",
+            "grammar": "have got的复数形式",
+            "repeat": true
+          },
+          {
+            "en": "You can be the ball boy.",
+            "zh": "你可以当球童。",
+            "why": "给George一个角色，让他参与进来。",
+            "grammar": "can be表示可以成为",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "Suzy带来了什么来玩？",
+            "expect": "两把网球拍。"
+          },
+          {
+            "type": "判断",
+            "q": "George当球童算不算参与游戏？",
+            "expect": "算，他负责捡球，让比赛继续。"
+          },
+          {
+            "type": "预测",
+            "q": "如果球滚进花丛，George会怎么做？",
+            "expect": "他会跑去找回来。"
+          }
+        ],
+        "play": {
+          "activity": "在客厅用软球和两把球拍玩“迷你网球”：先贴界线，孩子当球童捡出界球；每捡一球喊“Ball boy!”并交换角色，让每人当一次球员和球童。",
+          "duration_min": 10,
+          "materials": [
+            "软球",
+            "两把球拍",
+            "胶带"
+          ],
+          "indoor": true,
+          "lang_en": "I've got the ball. / You can be the ball boy."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "bouncy 的 /aʊ/ 要饱满，ball boy 连读时 ball 的 /l/ 轻收。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子被冷落时，像球童一样给一个具体任务，能让他重新加入。"
+          },
+          {
+            "kind": "安全",
+            "text": "室内打球先收好易碎物，球拍挥动时保持距离。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Suzy带了几把网球拍？",
+            "options": [
+              "一把",
+              "两把",
+              "三把"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          },
+          {
+            "q": "George在游戏里当什么？",
+            "options": [
+              "球员",
+              "球童",
+              "裁判"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          },
+          {
+            "q": "球童主要做什么？",
+            "options": [
+              "捡出界球",
+              "发球",
+              "记分"
+            ],
+            "answer": 0,
+            "kind": "常识"
+          }
+        ],
+        "review": {
+          "recall_prompt": "Suzy用什么把弹力球变成网球游戏？George当了什么？",
           "review_days": [
             1,
             3,
