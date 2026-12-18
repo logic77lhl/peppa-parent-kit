@@ -73,7 +73,7 @@ def health_check(model, timeout=15):
 
 
 def chat(messages, model, temperature=0.7, max_tokens=12000,
-         retries=2, timeout=40, timeout_total=100):
+         retries=6, timeout=120, timeout_total=900):
     """调用 OpenAI 兼容 chat/completions，剥离思考内容，返回 message.content 文本。
 
     超时保护：单次 socket 超时 timeout 秒，重试 retries 次，总预算 timeout_total 秒。
@@ -117,11 +117,27 @@ def chat(messages, model, temperature=0.7, max_tokens=12000,
             if not content.strip():
                 raise RuntimeError("模型返回空内容（可能思考预算耗尽）")
             return content.strip()
+        except urllib.error.HTTPError as e:
+            last = e
+            # 429/503 是上游风控，不是内容问题：必须按 Retry-After 退避，
+            # 硬顶 sleep(1) 只会把账号推进更长的软冷却（soft_rate 指数退避）。
+            retry_after = 0
+            try:
+                retry_after = int(e.headers.get("Retry-After") or 0)
+            except (TypeError, ValueError):
+                retry_after = 0
+            wait = max(retry_after, min(600, 30 * (2 ** attempt)))
+            print("    [重试 %d/%d] HTTP %s 限流，退避 %ds" %
+                  (attempt + 1, retries, e.code, wait), flush=True)
+            if attempt + 1 < retries:
+                time.sleep(wait)
         except Exception as e:  # noqa: BLE001
             last = e
-            print("    [重试 %d/%d] %s" % (attempt + 1, retries,
-                                           str(e)[:80]), flush=True)
-            time.sleep(1)
+            wait = min(300, 15 * (2 ** attempt))
+            print("    [重试 %d/%d] %s，退避 %ds" %
+                  (attempt + 1, retries, str(e)[:80], wait), flush=True)
+            if attempt + 1 < retries:
+                time.sleep(wait)
     raise RuntimeError("模型调用失败: %s" % last)
 
 
@@ -395,6 +411,10 @@ def main(argv=None):
     ap.add_argument("--end", type=int, default=0, help="到稳定序号第几集结束（0=全部）")
     ap.add_argument("--limit", type=int, default=0, help="本轮最多生成多少集")
     ap.add_argument("--temperature", type=float, default=0.7)
+    ap.add_argument("--pace", type=float, default=20.0,
+                    help="每集之间的固定间隔秒数（降低上游风控概率，0=不间隔）")
+    ap.add_argument("--attempts", type=int, default=6,
+                    help="单集最大尝试轮数（默认 6，宁慢勿漏）")
     ap.add_argument("--retry-failed", action="store_true", help="只补跑上次失败的集")
     ap.add_argument("--no-health", action="store_true", help="跳过启动探活")
     args = ap.parse_args(argv)
@@ -467,7 +487,7 @@ def main(argv=None):
         bad_text = ""
         errs = []
         messages = build_prompt(ep, summary, hist)
-        for attempt in range(3):
+        for attempt in range(args.attempts):
             try:
                 if attempt == 1 and content is not None and errs:
                     # 优化#5：只让模型重出错的字段，成本约为整集重生成的 1/10
@@ -496,7 +516,8 @@ def main(argv=None):
                 print("  [%s] 第 %d 次失败: %s" % (ep_id, attempt + 1, str(e)[:120]), flush=True)
                 errs = []
                 bad_text = ""
-            time.sleep(1)
+            if attempt + 1 < args.attempts:
+                time.sleep(min(300, 20 * (2 ** attempt)))
         if episode is None:
             failed.add(ep_id)
             save_failed(out_path, failed)
@@ -528,6 +549,8 @@ def main(argv=None):
         if done % 5 == 0 or done == len(candidates):
             save_failed(out_path, failed)
         print("  [OK] %s (day %d)  已完成 %d 集" % (ep_id, day, done), flush=True)
+        if args.pace > 0:
+            time.sleep(args.pace)
 
     save_failed(out_path, failed)
     print("\n完成，输出: %s（共 %d 集，本轮 %d 集，失败待补 %d）" %

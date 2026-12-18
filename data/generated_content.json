@@ -29697,6 +29697,1392 @@
           "links_to": []
         }
       }
+    },
+    {
+      "ep": "3-11",
+      "day": 115,
+      "date": "2027-01-13",
+      "title": {
+        "zh": "Polly's Boat Trip",
+        "en": "Polly's Boat Trip"
+      },
+      "day_type": "单词日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "猪爷爷带佩奇和乔治乘船出游，波莉鹦鹉也同行。船不小心搁浅在沙上，猪爷爷让波莉飞去叫猪奶奶。猪奶奶通知狗爷爷，狗爷爷开船赶来，用绳子把船拉离沙地，大家顺利脱困。",
+          "source": "llm",
+          "source_en": "Peppa and George go on a boat trip with Grandpa Pig, but they must send Polly Parrot for help when their boat runs aground. Polly fetches Granny Pig and Grandad Dog, who rescues them in his boat."
+        },
+        "core": {
+          "lesson": "遇到困难要冷静求助，朋友会来帮忙。",
+          "keywords": [
+            "搁浅",
+            "求救",
+            "救援"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "航海安全",
+          "求助",
+          "友谊"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "猪爷爷欢迎佩奇和乔治上船，波莉鹦鹉也在。",
+            "en": "Welcome aboard!"
+          },
+          {
+            "stage": "铺垫",
+            "desc": "船驶向小岛，大家准备野餐。",
+            "en": ""
+          },
+          {
+            "stage": "转折",
+            "desc": "船突然搁浅，猪爷爷说船卡住了。",
+            "en": "The boat has run aground."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "佩奇不明白“搁浅”，大家需要帮助。",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "猪爷爷让波莉鹦鹉飞去叫猪奶奶。",
+            "en": "Polly, go and fetch Granny Pig."
+          },
+          {
+            "stage": "解决",
+            "desc": "猪奶奶叫来狗爷爷，狗爷爷开船把船拉走。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "快乐→紧张→快乐",
+            "learned": "遇到困难要问清楚并求助",
+            "say": "What does run aground mean?"
+          },
+          {
+            "who": "猪爷爷",
+            "emotion_path": "快乐→紧张→平静",
+            "learned": "船搁浅要立刻想办法求救",
+            "say": "The boat has run aground."
+          },
+          {
+            "who": "波莉鹦鹉",
+            "emotion_path": "平静→紧张→骄傲",
+            "learned": "能飞去送信帮大家脱困",
+            "say": "Polly, go and fetch Granny Pig."
+          },
+          {
+            "who": "狗爷爷",
+            "emotion_path": "平静→快乐",
+            "learned": "开船帮朋友把船拉走",
+            "say": "I'll pull you off."
+          }
+        ],
+        "words": [
+          {
+            "en": "boat",
+            "ipa": "/bəʊt/",
+            "zh": "船",
+            "level": 1,
+            "pos": "n",
+            "example": "This is my boat."
+          },
+          {
+            "en": "trip",
+            "ipa": "/trɪp/",
+            "zh": "旅行",
+            "level": 1,
+            "pos": "n",
+            "example": "Grandpa Pig is taking Peppa and George on a boat trip."
+          },
+          {
+            "en": "parrot",
+            "ipa": "/ˈpærət/",
+            "zh": "鹦鹉",
+            "level": 2,
+            "pos": "n",
+            "example": "And this is Polly Parrot."
+          },
+          {
+            "en": "aground",
+            "ipa": "/əˈɡraʊnd/",
+            "zh": "搁浅",
+            "level": 3,
+            "pos": "adv",
+            "example": "The boat has run aground."
+          },
+          {
+            "en": "fetch",
+            "ipa": "/fetʃ/",
+            "zh": "去叫来",
+            "level": 2,
+            "pos": "v",
+            "example": "Polly, go and fetch Granny Pig."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Welcome aboard!",
+            "zh": "欢迎上船！",
+            "why": "猪爷爷招呼佩奇和乔治上船，开启旅程。",
+            "grammar": "祈使句，welcome表示欢迎",
+            "repeat": true
+          },
+          {
+            "en": "The boat has run aground.",
+            "zh": "船搁浅了。",
+            "why": "关键转折句，说明船卡在沙上。",
+            "grammar": "现在完成时has+过去分词",
+            "repeat": true
+          },
+          {
+            "en": "Polly, go and fetch Granny Pig.",
+            "zh": "波莉，去叫猪奶奶来。",
+            "why": "求救指令，推动剧情解决。",
+            "grammar": "祈使句go and fetch",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "船搁浅后，猪爷爷派谁去求救？",
+            "expect": "波莉鹦鹉。"
+          },
+          {
+            "type": "预测",
+            "q": "如果波莉不去叫猪奶奶，会怎样？",
+            "expect": "佩奇一家可能一直困在沙上。"
+          },
+          {
+            "type": "想象",
+            "q": "如果你是狗爷爷，会怎样把船拉出来？",
+            "expect": "用绳子拖船，或开大船拉。"
+          },
+          {
+            "type": "判断",
+            "q": "遇到困难时，请别人帮忙是好办法吗？",
+            "expect": "是，要及时求助。"
+          }
+        ],
+        "play": {
+          "activity": "用纸箱当船、绳子当拖绳：孩子当波莉鹦鹉去叫家长，家长当狗爷爷把“船”拉到沙发边，模拟搁浅救援。",
+          "duration_min": 8,
+          "materials": [
+            "纸箱",
+            "绳子",
+            "沙发"
+          ],
+          "indoor": true,
+          "lang_en": "The boat has run aground. Polly, go and fetch Granny Pig. I'll pull you off."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "aground读/əˈɡraʊnd/，重音在后，别漏掉/ɡ/。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国孩子常用纸箱玩船和救援角色扮演。"
+          },
+          {
+            "kind": "育儿",
+            "text": "鼓励孩子像波莉一样，清楚说出“请帮忙”。"
+          },
+          {
+            "kind": "安全",
+            "text": "玩绳子和纸箱时家长全程看护，避免绕颈。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "谁飞去叫猪奶奶？",
+            "options": [
+              "波莉鹦鹉",
+              "乔治",
+              "狗爷爷"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "run aground是什么意思？",
+            "options": [
+              "搁浅",
+              "起飞",
+              "沉没"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          },
+          {
+            "q": "狗爷爷用什么把船拉走？",
+            "options": [
+              "绳子",
+              "梯子",
+              "雨伞"
+            ],
+            "answer": 0,
+            "kind": "常识"
+          }
+        ],
+        "review": {
+          "recall_prompt": "波莉鹦鹉飞去叫谁？狗爷爷怎样帮忙？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-13",
+      "day": 117,
+      "date": "2027-01-15",
+      "title": {
+        "zh": "The Fire Engine",
+        "en": "The Fire Engine"
+      },
+      "day_type": "创作日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "Peppa和George跟Mummy Pig去Miss Rabbit的消防站，参观消防车。Miss Rabbit接到电话说山顶有火，大家开消防车赶去，发现是烧烤，喷水把火扑灭。",
+          "source": "llm",
+          "source_en": "Peppa and George go with Mummy Pig to Miss Rabbit's Mummies Fire Engine Service."
+        },
+        "core": {
+          "lesson": "遇到火警要冷静，消防员会及时帮忙。",
+          "keywords": [
+            "消防车",
+            "消防员",
+            "火警",
+            "烧烤"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "消防",
+          "安全",
+          "职业",
+          "互助"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "Peppa和George跟Mummy Pig去Miss Rabbit的消防站。",
+            "en": ""
+          },
+          {
+            "stage": "铺垫",
+            "desc": "Miss Rabbit展示消防车、梯子、水管和铃。",
+            "en": "This is my fire engine."
+          },
+          {
+            "stage": "转折",
+            "desc": "电话响起，山顶有火，大家马上出发。",
+            "en": "There's a fire at the top of the hill!"
+          },
+          {
+            "stage": "高潮",
+            "desc": "到山顶发现是烧烤，Miss Rabbit喷水灭火。",
+            "en": "It's a barbecue!"
+          },
+          {
+            "stage": "解决",
+            "desc": "火被扑灭，大家安全，Peppa和George很开心。",
+            "en": "The fire is out."
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "好奇→紧张→快乐",
+            "learned": "消防车可以灭火",
+            "say": "It's very big."
+          },
+          {
+            "who": "George",
+            "emotion_path": "好奇→快乐",
+            "learned": "消防车很厉害",
+            "say": "Fire engine!"
+          },
+          {
+            "who": "Mummy Pig",
+            "emotion_path": "平静→担心→快乐",
+            "learned": "遇到火警要冷静",
+            "say": "Hello, Miss Rabbit."
+          },
+          {
+            "who": "Miss Rabbit",
+            "emotion_path": "平静→专注→快乐",
+            "learned": "接警后要马上出发",
+            "say": "This is my fire engine."
+          }
+        ],
+        "words": [
+          {
+            "en": "fire engine",
+            "ipa": "/ˈfaɪər ˌendʒɪn/",
+            "zh": "消防车",
+            "level": 1,
+            "pos": "phrase",
+            "example": "This is my fire engine."
+          },
+          {
+            "en": "ladder",
+            "ipa": "/ˈlædə/",
+            "zh": "梯子",
+            "level": 2,
+            "pos": "n",
+            "example": "This is the ladder."
+          },
+          {
+            "en": "hose",
+            "ipa": "/həʊz/",
+            "zh": "水管",
+            "level": 2,
+            "pos": "n",
+            "example": "This is the hose."
+          },
+          {
+            "en": "bell",
+            "ipa": "/bel/",
+            "zh": "铃",
+            "level": 1,
+            "pos": "n",
+            "example": "This is the bell."
+          },
+          {
+            "en": "hill",
+            "ipa": "/hɪl/",
+            "zh": "小山",
+            "level": 1,
+            "pos": "n",
+            "example": "There's a fire at the top of the hill!"
+          },
+          {
+            "en": "barbecue",
+            "ipa": "/ˈbɑːbɪkjuː/",
+            "zh": "烧烤",
+            "level": 3,
+            "pos": "n",
+            "example": "It's a barbecue!"
+          }
+        ],
+        "lines": [
+          {
+            "en": "This is my fire engine.",
+            "zh": "这是我的消防车。",
+            "why": "介绍消防车，适合跟读。",
+            "grammar": "This is + 名词",
+            "repeat": true
+          },
+          {
+            "en": "There's a fire at the top of the hill!",
+            "zh": "山顶着火了！",
+            "why": "火警电话里的关键句。",
+            "grammar": "There be 句型",
+            "repeat": false
+          },
+          {
+            "en": "The fire is out.",
+            "zh": "火灭了。",
+            "why": "救援结束，简短有力。",
+            "grammar": "主系表结构",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "Miss Rabbit带Peppa和George参观了什么？",
+            "expect": "消防车"
+          },
+          {
+            "type": "想象",
+            "q": "如果你在消防车上，最想用梯子还是水管？",
+            "expect": "自由回答，说出理由"
+          },
+          {
+            "type": "判断",
+            "q": "山顶的‘火’其实是烧烤，对吗？",
+            "expect": "对"
+          },
+          {
+            "type": "预测",
+            "q": "接到火警电话后，Miss Rabbit会怎么做？",
+            "expect": "立刻开消防车出发"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「消防车出警」：纸箱当消防车，孩子当Miss Rabbit接电话，家长说“There's a fire at the top of the hill!”，孩子用空喷壶灭玩具篝火，最后说“The fire is out.”",
+          "duration_min": 10,
+          "materials": [
+            "纸箱",
+            "空喷壶",
+            "玩具篝火或红色纸团",
+            "玩具电话"
+          ],
+          "indoor": true,
+          "lang_en": "There's a fire at the top of the hill! / The fire is out."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "fire engine 中 fire 的 /r/ 轻带，engine 重音在前。"
+          },
+          {
+            "kind": "安全",
+            "text": "灭火游戏只用空喷壶，远离插座和真火。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子答错时先肯定想象，再一起回看剧情。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Miss Rabbit的工作是什么？",
+            "options": [
+              "消防员",
+              "医生",
+              "老师"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "山顶的‘火’其实是什么？",
+            "options": [
+              "烧烤",
+              "篝火",
+              "烟花"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "hose 是什么？",
+            "options": [
+              "水管",
+              "梯子",
+              "铃"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "Miss Rabbit接到电话后开车去哪里？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-15",
+      "day": 119,
+      "date": "2027-01-17",
+      "title": {
+        "zh": "Teddy Playgroup",
+        "en": "Teddy Playgroup"
+      },
+      "day_type": "复习日",
+      "difficulty": "中等",
+      "airdate": "2009-11-03",
+      "content": {
+        "plot": {
+          "summary": "兔小姐让泰迪周末去一位小朋友家，佩奇把泰迪从游戏组带回家照顾。她担心泰迪不会玩得兴奋，于是带他参观家里、努力让他经历有趣的事，最后泰迪在佩奇家度过了周末。",
+          "source": "llm",
+          "source_en": "Peppa brings home a Teddy from Playgroup to look after, but she is worried that he won't have a very exciting time."
+        },
+        "core": {
+          "lesson": "照顾别人时要用心，也要接纳自己的担心。",
+          "keywords": [
+            "泰迪",
+            "周末",
+            "担心"
+          ],
+          "emotion": "紧张"
+        },
+        "concepts": [
+          "照顾",
+          "担心",
+          "责任"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "兔小姐安排泰迪周末去一位小朋友家。",
+            "en": "Teddy is going to stay with one of you for the weekend."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "佩奇把泰迪从游戏组带回家。",
+            "en": "I've got Teddy from playgroup."
+          },
+          {
+            "stage": "转折",
+            "desc": "佩奇担心泰迪不会有兴奋的经历。",
+            "en": "But I'm worried he won't have a very exciting time."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "乔治也想玩泰迪，佩奇护着泰迪。",
+            "en": ""
+          },
+          {
+            "stage": "结尾",
+            "desc": "泰迪在佩奇家度过周末。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "紧张→快乐",
+            "learned": "照顾泰迪要用心，也要想办法。",
+            "say": "But I'm worried he won't have a very exciting time."
+          },
+          {
+            "who": "乔治",
+            "emotion_path": "好奇→失落",
+            "learned": "想玩别人的玩具要先问。",
+            "say": "Teddy!"
+          },
+          {
+            "who": "猪妈妈",
+            "emotion_path": "平静→平静",
+            "learned": "先安慰孩子，再一起想办法。",
+            "say": "Don't worry, Peppa."
+          }
+        ],
+        "words": [
+          {
+            "en": "worried",
+            "ipa": "/ˈwʌrid/",
+            "zh": "担心的",
+            "level": 2,
+            "pos": "adj",
+            "example": "But I'm worried he won't have a very exciting time."
+          },
+          {
+            "en": "exciting",
+            "ipa": "/ɪkˈsaɪtɪŋ/",
+            "zh": "令人兴奋的",
+            "level": 2,
+            "pos": "adj",
+            "example": "But I'm worried he won't have a very exciting time."
+          },
+          {
+            "en": "weekend",
+            "ipa": "/ˌwiːkˈend/",
+            "zh": "周末",
+            "level": 1,
+            "pos": "n",
+            "example": "Teddy is going to stay with one of you for the weekend."
+          },
+          {
+            "en": "stay",
+            "ipa": "/steɪ/",
+            "zh": "暂住",
+            "level": 1,
+            "pos": "v",
+            "example": "Teddy is going to stay with one of you for the weekend."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Teddy is going to stay with one of you for the weekend.",
+            "zh": "泰迪这个周末要住到你们其中一人家。",
+            "why": "交代泰迪的周末安排。",
+            "grammar": "be going to 表将来；one of you 你们中的一个",
+            "repeat": true
+          },
+          {
+            "en": "But I'm worried he won't have a very exciting time.",
+            "zh": "但我担心他不会玩得很兴奋。",
+            "why": "表达担心，引出故事问题。",
+            "grammar": "be worried + 从句；won't 表将来否定",
+            "repeat": true
+          },
+          {
+            "en": "I've got Teddy from playgroup.",
+            "zh": "我从游戏组把泰迪带回来了。",
+            "why": "说明泰迪来自游戏组。",
+            "grammar": "have got 表拥有；from 表来源",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇从游戏组带回了什么？",
+            "expect": "泰迪（Teddy）"
+          },
+          {
+            "type": "联系生活",
+            "q": "你照顾过别人的玩具吗？",
+            "expect": "孩子自由回答"
+          },
+          {
+            "type": "想象",
+            "q": "如果你是佩奇，会带泰迪去哪里玩？",
+            "expect": "孩子说出一个地点和玩法"
+          },
+          {
+            "type": "预测",
+            "q": "泰迪在佩奇家会经历什么？",
+            "expect": "孩子预测泰迪会参观家里或玩游戏"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「泰迪一日游」：孩子抱玩偶当泰迪，家长当佩奇，按客厅—厨房—卧室路线介绍，每站说一句 This is...，最后给泰迪盖被子说 Goodnight.",
+          "duration_min": 10,
+          "materials": [
+            "玩偶",
+            "小毯子",
+            "纸笔"
+          ],
+          "indoor": true,
+          "lang_en": "This is... / Goodnight, Teddy."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "worried 的 /w/ 要圆唇，exciting 重音在第二音节。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子担心玩偶无聊时，先接纳情绪，再一起想办法。"
+          },
+          {
+            "kind": "安全",
+            "text": "给玩偶盖被子时别遮住孩子口鼻。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "佩奇担心泰迪没有什么？",
+            "options": [
+              "兴奋的经历",
+              "新衣服",
+              "大蛋糕"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "泰迪周末要跟谁在一起？",
+            "options": [
+              "佩奇",
+              "乔治",
+              "兔小姐"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "worried 是什么意思？",
+            "options": [
+              "担心的",
+              "骄傲的",
+              "平静的"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇为什么担心泰迪？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-17",
+      "day": 121,
+      "date": "2027-01-19",
+      "title": {
+        "zh": "Mr. Potato Comes to Town",
+        "en": "Mr. Potato Comes to Town"
+      },
+      "day_type": "台词日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "小镇上的人们听说土豆先生要来开放新的运动中心，纷纷聚到运动中心迎接他。土豆先生到场向大家问好，并宣布运动中心开放，现场一片欢呼。",
+          "source": "llm",
+          "source_en": "All of the people in Peppa's town are excited to meet Mr Potato when he comes to open a new sports centre in town."
+        },
+        "core": {
+          "lesson": "见到喜欢的名人要热情问好，也要遵守秩序。",
+          "keywords": [
+            "土豆先生",
+            "运动中心",
+            "见面"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "名人来访",
+          "运动中心",
+          "小镇热闹"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "小镇居民兴奋地谈论土豆先生要来。",
+            "en": "Mr Potato is coming to town."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "大家赶到新的运动中心等候。",
+            "en": ""
+          },
+          {
+            "stage": "转折",
+            "desc": "土豆先生到场，大家欢呼。",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "土豆先生向大家问好。",
+            "en": "Hello, everyone."
+          },
+          {
+            "stage": "解决",
+            "desc": "运动中心开放，大家一起庆祝。",
+            "en": "Hooray!"
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "兴奋→快乐→快乐",
+            "learned": "见到名人要热情问好",
+            "say": "Hooray!"
+          },
+          {
+            "who": "土豆先生",
+            "emotion_path": "平静→快乐",
+            "learned": "用问好让大家开心",
+            "say": "Hello, everyone."
+          },
+          {
+            "who": "小镇居民",
+            "emotion_path": "兴奋→快乐",
+            "learned": "一起迎接客人",
+            "say": "Hooray!"
+          }
+        ],
+        "words": [
+          {
+            "en": "town",
+            "ipa": "/taʊn/",
+            "zh": "小镇",
+            "level": 1,
+            "pos": "n",
+            "example": "Mr Potato is coming to town."
+          },
+          {
+            "en": "potato",
+            "ipa": "/pəˈteɪtəʊ/",
+            "zh": "土豆",
+            "level": 1,
+            "pos": "n",
+            "example": "I am Mr Potato."
+          },
+          {
+            "en": "sports centre",
+            "ipa": "/spɔːts ˈsentə/",
+            "zh": "运动中心",
+            "level": 2,
+            "pos": "phrase",
+            "example": "Mr Potato is opening a new sports centre."
+          },
+          {
+            "en": "open",
+            "ipa": "/ˈəʊpən/",
+            "zh": "开放；打开",
+            "level": 1,
+            "pos": "v",
+            "example": "Mr Potato is opening a new sports centre."
+          },
+          {
+            "en": "hello",
+            "ipa": "/həˈləʊ/",
+            "zh": "你好",
+            "level": 1,
+            "pos": "phrase",
+            "example": "Hello, everyone."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Mr Potato is coming to town.",
+            "zh": "土豆先生要来小镇了。",
+            "why": "点明本集主要事件，适合跟读。",
+            "grammar": "现在进行时表即将发生",
+            "repeat": true
+          },
+          {
+            "en": "Hello, everyone.",
+            "zh": "大家好。",
+            "why": "日常问候，适合亲子互动。",
+            "grammar": "日常问候句",
+            "repeat": true
+          },
+          {
+            "en": "Hooray!",
+            "zh": "好耶！",
+            "why": "表达欢呼，情绪饱满。",
+            "grammar": "感叹词",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "土豆先生来小镇做什么？",
+            "expect": "开放新的运动中心"
+          },
+          {
+            "type": "判断",
+            "q": "大家见到土豆先生时为什么欢呼？",
+            "expect": "见到喜欢的名人很兴奋"
+          },
+          {
+            "type": "想象",
+            "q": "如果你是小镇居民，你会怎样欢迎土豆先生？",
+            "expect": "挥手、问好、做欢迎牌等"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「运动中心开放日」：孩子当土豆先生，家长当小镇居民。用沙发当运动中心，孩子说Hello, everyone!，家长欢呼Hooray!，一起做伸展动作，再轮流当名人。",
+          "duration_min": 8,
+          "materials": [
+            "沙发",
+            "纸牌",
+            "彩笔"
+          ],
+          "indoor": true,
+          "lang_en": "Hello, everyone! / Hooray! / Welcome!"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "town 的 /aʊ/ 要张口滑动，别读成“痛”。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国小镇常请名人开放新场所，孩子可了解社区活动。"
+          },
+          {
+            "kind": "育儿",
+            "text": "人多场合提醒孩子先问好再欢呼，学习轮流表达。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "土豆先生来小镇开放什么？",
+            "options": [
+              "图书馆",
+              "运动中心",
+              "超市"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          },
+          {
+            "q": "大家见到土豆先生时心情怎样？",
+            "options": [
+              "兴奋快乐",
+              "生气",
+              "害怕"
+            ],
+            "answer": 0,
+            "kind": "判断"
+          },
+          {
+            "q": "Hello, everyone. 是什么意思？",
+            "options": [
+              "大家好",
+              "再见",
+              "谢谢"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "土豆先生来小镇做了什么？大家怎么迎接他？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-18",
+      "day": 122,
+      "date": "2027-01-20",
+      "title": {
+        "zh": "The Train Ride",
+        "en": "The Train Ride"
+      },
+      "day_type": "单词日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "Madame Gazelle带Peppa和朋友们坐火车，大家拿活动清单寻找沿途事物并打勾；Pedro却一次次把车票弄丢，最后在大家帮助下找回车票继续旅程。",
+          "source": "llm",
+          "source_en": "Madame Gazelle takes Peppa and her friends on a train ride, where they must tick off what they see on their activity sheets. Meanwhile Pedro keeps losing his ticket."
+        },
+        "core": {
+          "lesson": "保管好自己的物品，丢了别慌，可以请人帮忙。",
+          "keywords": [
+            "火车",
+            "车票",
+            "清单",
+            "打勾"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "观察",
+          "责任",
+          "互助"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "Madame Gazelle带全班去坐火车，孩子们很兴奋。",
+            "en": ""
+          },
+          {
+            "stage": "铺垫",
+            "desc": "大家拿活动清单，要找出沿途看到的东西并打勾。",
+            "en": ""
+          },
+          {
+            "stage": "小冲突",
+            "desc": "Pedro发现车票不见了，大家帮他找。",
+            "en": "I've lost my ticket."
+          },
+          {
+            "stage": "转折",
+            "desc": "列车员来查票，Pedro又找不到票。",
+            "en": "Tickets, please."
+          },
+          {
+            "stage": "解决",
+            "desc": "Pedro找回票，大家继续看风景完成清单。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "兴奋→专注→快乐",
+            "learned": "和同伴一起观察、互相帮忙",
+            "say": "Hurray!"
+          },
+          {
+            "who": "Madame Gazelle",
+            "emotion_path": "平静→耐心→欣慰",
+            "learned": "组织活动并照顾孩子",
+            "say": "Children, please hold hands."
+          },
+          {
+            "who": "Pedro",
+            "emotion_path": "快乐→着急→快乐",
+            "learned": "要保管好自己的车票",
+            "say": "I've lost my ticket."
+          }
+        ],
+        "words": [
+          {
+            "en": "ticket",
+            "ipa": "/ˈtɪkɪt/",
+            "zh": "票",
+            "level": 1,
+            "pos": "n",
+            "example": "Tickets, please."
+          },
+          {
+            "en": "lost",
+            "ipa": "/lɒst/",
+            "zh": "弄丢（lose的过去分词）",
+            "level": 1,
+            "pos": "v",
+            "example": "I've lost my ticket."
+          },
+          {
+            "en": "please",
+            "ipa": "/pliːz/",
+            "zh": "请",
+            "level": 1,
+            "pos": "adv",
+            "example": "Tickets, please."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Tickets, please.",
+            "zh": "请出示车票。",
+            "why": "列车员查票的常用礼貌表达。",
+            "grammar": "省略句；复数名词+please",
+            "repeat": true
+          },
+          {
+            "en": "I've lost my ticket.",
+            "zh": "我把车票弄丢了。",
+            "why": "Pedro反复丢票的关键句。",
+            "grammar": "现在完成时 have lost",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "Madame Gazelle带大家坐什么去？",
+            "expect": "火车"
+          },
+          {
+            "type": "想象",
+            "q": "如果清单能加一项，你想在火车上找什么？",
+            "expect": "自由回答，如隧道、小河、风车"
+          },
+          {
+            "type": "联系生活",
+            "q": "Pedro总丢票，你会怎么帮他保管？",
+            "expect": "如放固定口袋、交给老师"
+          },
+          {
+            "type": "判断",
+            "q": "Pedro丢票时大家应不应该笑他？",
+            "expect": "不应该，应帮忙"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「火车寻物清单」：椅子排成火车，家长报站，孩子拿画有树、隧道、信号灯的清单，看到客厅对应物品就打勾；Pedro玩偶丢票时，孩子帮它找回。",
+          "duration_min": 15,
+          "materials": [
+            "纸",
+            "彩笔",
+            "椅子",
+            "小玩偶"
+          ],
+          "indoor": true,
+          "lang_en": "Can you see a ...? Yes, I can. / I've lost my ticket."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "ticket /ˈtɪkɪt/ 重音在前，/ɪ/ 短促，不要读成“提凯特”。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国火车查票时，列车员常说 Tickets, please."
+          },
+          {
+            "kind": "安全",
+            "text": "用椅子排火车时要放稳，不推挤。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "谁带大家去坐火车？",
+            "options": [
+              "Madame Gazelle",
+              "Pedro",
+              "Peppa"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "Pedro反复弄丢的是什么？",
+            "options": [
+              "车票",
+              "清单",
+              "帽子"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "活动清单用来做什么？",
+            "options": [
+              "打勾看到的东西",
+              "当车票",
+              "折纸"
+            ],
+            "answer": 0,
+            "kind": "常识"
+          }
+        ],
+        "review": {
+          "recall_prompt": "Pedro在火车上反复弄丢了什么？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-19",
+      "day": 123,
+      "date": "2027-01-21",
+      "title": {
+        "zh": "Granny Pig's Chickens",
+        "en": "Granny Pig's Chickens"
+      },
+      "day_type": "动手日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "Peppa和George去爷爷奶奶家，Granny Pig带他们参观鸡舍，介绍并喂她的鸡。Grandpa Pig发现菜园里的莴苣被吃掉，怀疑是鸡干的，奶奶说鸡不吃莴苣。大家一起查找原因，最后鸡还下了蛋。",
+          "source": "llm",
+          "source_en": "Granny Pig shows Peppa and George her chickens, whilst something has been eating Grandpa Pig's lettuces."
+        },
+        "core": {
+          "lesson": "观察和提问能帮我们找到答案。",
+          "keywords": [
+            "鸡",
+            "莴苣",
+            "蛋"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "农场动物",
+          "观察探究",
+          "家庭"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "Peppa和George到爷爷奶奶家，奶奶带他们看鸡。",
+            "en": "These are my chickens."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "奶奶介绍鸡并喂食，孩子们在旁边观察。",
+            "en": ""
+          },
+          {
+            "stage": "转折",
+            "desc": "爷爷发现菜园里的莴苣被吃掉了。",
+            "en": "Something has been eating my lettuces."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "爷爷怀疑鸡，奶奶说鸡不吃莴苣。",
+            "en": ""
+          },
+          {
+            "stage": "解决",
+            "desc": "大家一起查找莴苣被吃的原因。",
+            "en": ""
+          },
+          {
+            "stage": "结尾",
+            "desc": "奶奶的鸡下了蛋，一家人开心收蛋。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "好奇→快乐→快乐",
+            "learned": "观察鸡和蛋，学会提问。",
+            "say": "这些是你的鸡吗？"
+          },
+          {
+            "who": "George",
+            "emotion_path": "好奇→快乐",
+            "learned": "跟着姐姐看鸡。",
+            "say": "哇！"
+          },
+          {
+            "who": "Granny Pig",
+            "emotion_path": "快乐→平静→快乐",
+            "learned": "耐心介绍鸡的习性。",
+            "say": "这些是我的鸡。"
+          },
+          {
+            "who": "Grandpa Pig",
+            "emotion_path": "生气→平静→快乐",
+            "learned": "遇到问题先找原因。",
+            "say": "有东西在吃我的莴苣。"
+          }
+        ],
+        "words": [
+          {
+            "en": "chicken",
+            "ipa": "/ˈtʃɪkɪn/",
+            "zh": "鸡",
+            "level": 1,
+            "pos": "n",
+            "example": "These are my chickens."
+          },
+          {
+            "en": "lettuce",
+            "ipa": "/ˈletɪs/",
+            "zh": "莴苣",
+            "level": 2,
+            "pos": "n",
+            "example": "Something has been eating my lettuces."
+          },
+          {
+            "en": "eating",
+            "ipa": "/ˈiːtɪŋ/",
+            "zh": "吃（现在分词）",
+            "level": 1,
+            "pos": "v",
+            "example": "Something has been eating my lettuces."
+          }
+        ],
+        "lines": [
+          {
+            "en": "These are my chickens.",
+            "zh": "这些是我的鸡。",
+            "why": "奶奶向孩子们介绍她的鸡。",
+            "grammar": "These are + 复数名词",
+            "repeat": true
+          },
+          {
+            "en": "Something has been eating my lettuces.",
+            "zh": "有东西一直在吃我的莴苣。",
+            "why": "爷爷说明莴苣一直被吃。",
+            "grammar": "现在完成进行时：has been + 动词-ing",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "奶奶的鸡最爱吃什么？",
+            "expect": "玉米。"
+          },
+          {
+            "type": "想象",
+            "q": "如果你来喂鸡，会准备什么食物？",
+            "expect": "玉米、菜叶等，并说出理由。"
+          },
+          {
+            "type": "判断",
+            "q": "爷爷的莴苣被吃，你觉得是鸡干的吗？",
+            "expect": "说出是或不是，并给理由。"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「喂鸡找蛋」：孩子当Granny Pig，用纸球当玉米喂玩偶鸡；家长当Peppa和George提问。再把纸蛋藏客厅，孩子找蛋并说「Look, an egg!」。",
+          "duration_min": 10,
+          "materials": [
+            "纸球",
+            "玩偶鸡",
+            "纸蛋",
+            "小篮子"
+          ],
+          "indoor": true,
+          "lang_en": "These are my chickens. / What do chickens eat? / Look, an egg!"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "chicken重音在前，ch读/tʃ/，不要读成“奇肯”。"
+          },
+          {
+            "kind": "文化",
+            "text": "农场里鸡舍和菜园通常隔开，防止鸡啄食蔬菜。"
+          },
+          {
+            "kind": "安全",
+            "text": "摸完鸡和鸡蛋后要洗手，不把生鸡蛋当玩具。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "奶奶的鸡吃什么？",
+            "options": [
+              "玉米",
+              "莴苣",
+              "石头"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "爷爷发现什么被吃了？",
+            "options": [
+              "莴苣",
+              "苹果",
+              "玉米"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "谁带Peppa和George看鸡？",
+            "options": [
+              "Granny Pig",
+              "Miss Rabbit",
+              "Daddy Pig"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          }
+        ],
+        "review": {
+          "recall_prompt": "奶奶的鸡吃什么？爷爷的莴苣怎么了？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
     }
   ]
 }
