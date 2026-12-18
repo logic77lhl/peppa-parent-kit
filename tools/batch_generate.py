@@ -44,9 +44,40 @@ WINDOW = 30
 CONTENT_KEYS = ["plot", "core", "concepts", "beats", "roles", "words",
                 "lines", "ask", "play", "tips", "quiz", "review"]
 
+# 优化#1：schema 骨架在模块加载时构建一次，不再每集读盘 + 传 5KB 真实样例。
+# 只保留结构/类型/枚举/字数约束，去掉黄金样例的真实内容，体积从 ~5KB 降到 ~1.5KB。
+SCHEMA_HINT = """plot={summary(中文30-160字,只写发生了什么),source,source_en}
+core={lesson(<=40字),keywords(2-4个),emotion(快乐|难过|生气|害怕|骄傲|感动|平静|紧张|失落)}
+concepts=[1-4个2-4字标签]
+beats=[3-6个{stage(开场|铺垫|转折|小冲突|高潮|解决|结尾),desc(<=40字),en(英文原句或空)}]
+roles=[{who,emotion_path(如 开心→难过→开心),learned(<=30字),say}]
+words=[3-6个{en,ipa,zh,level(1-3),pos(n|v|adj|adv|num|phrase),example(本集原句)}]
+lines=[1-3个{en,zh,why(<=50字),grammar,repeat(true/false布尔值)}]
+ask=[2-4个{type(回忆|联系生活|想象|情绪|判断|预测),q(<=40字),expect}]
+play={activity(<=120字),duration_min(1-20整数),materials(字符串数组),indoor(true/false),lang_en(英文句型字符串)}
+tips=[{kind(发音|文化|育儿|安全),text(<=80字)}]
+quiz=[2-3个{q(<=30字),options[2-3项],answer(正确下标),kind(词汇|剧情|常识|判断)}]
+review={review_days([1,3,7,21]),recall_prompt,links_to([])}"""
 
-def chat(messages, model, temperature=0.7, max_tokens=20000, retries=3):
-    """调用 OpenAI 兼容 chat/completions，剥离思考内容，返回 message.content 文本。"""
+
+def health_check(model, timeout=15):
+    """优化#5：启动前极小请求探活。返回 (ok, 说明)。"""
+    try:
+        text = chat(
+            [{"role": "user", "content": "reply OK"}], model,
+            max_tokens=32, retries=1, timeout=timeout, timeout_total=timeout + 5)
+        return (True, "ok") if text.strip() else (False, "空响应")
+    except Exception as e:  # noqa: BLE001
+        return (False, str(e)[:80])
+
+
+def chat(messages, model, temperature=0.7, max_tokens=20000,
+         retries=2, timeout=40, timeout_total=100):
+    """调用 OpenAI 兼容 chat/completions，剥离思考内容，返回 message.content 文本。
+
+    超时保护：单次 socket 超时 timeout 秒，重试 retries 次，总预算 timeout_total 秒。
+    任一请求挂起都不会拖垮整批——超时抛异常，由上层跳过该集继续。
+    """
     base = os.environ.get("WB2API_BASE", "").rstrip("/")
     key = (os.environ.get("WB2API_KEY") or os.environ.get("WORKBUDDY_API_KEY") or "")
     if not base or not key:
@@ -66,19 +97,26 @@ def chat(messages, model, temperature=0.7, max_tokens=20000, retries=3):
         method="POST",
     )
     last = None
+    started = time.monotonic()
     for attempt in range(retries):
+        if time.monotonic() - started > timeout_total:
+            raise RuntimeError("模型调用总超时（%.0fs）" % timeout_total)
         try:
-            with urllib.request.urlopen(req, timeout=180) as resp:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
                 obj = json.loads(resp.read().decode("utf-8"))
             msg = obj["choices"][0]["message"]
             content = msg.get("content") or ""
             # 部分模型把正文塞在 reasoning_content 之外的字段；content 为空时兜底
             if not content.strip():
                 content = msg.get("reasoning_content") or ""
+            if not content.strip():
+                raise RuntimeError("模型返回空内容（可能思考预算耗尽）")
             return content.strip()
         except Exception as e:  # noqa: BLE001
             last = e
-            time.sleep(1.5 * (attempt + 1))
+            print("    [重试 %d/%d] %s" % (attempt + 1, retries,
+                                           str(e)[:80]), flush=True)
+            time.sleep(1)
     raise RuntimeError("模型调用失败: %s" % last)
 
 
@@ -124,47 +162,37 @@ def parse_json(text):
 
 
 def build_prompt(ep, summary_en, hist):
-    """单集 prompt：schema 锚点 + 本集素材 + 滑窗防重复约束。"""
-    gold_ep = json.load(open(GOLD, encoding="utf-8"))["episodes"][0]["content"]
-    schema_hint = json.dumps({k: gold_ep[k] for k in CONTENT_KEYS},
-                             ensure_ascii=False, indent=1)
-    recent_words = sorted({w.lower() for h in hist for w in h["words"]})
-    recent_q = [q for h in hist for q in h["asks"]]
-    recent_play = [h["play"] for h in hist]
+    """单集 prompt：紧凑 schema 骨架 + 本集素材 + 精简的防重复约束。
+
+    优化#1：用 SCHEMA_HINT 骨架替代 5KB 真实样例。
+    优化#2：防重复历史限量——单词去重取最近40、提问取最近12、玩法取最近6，
+            并对每条截断，避免线性膨胀拖慢模型。
+    """
+    recent_words = sorted({w.lower() for h in hist[-15:] for w in h["words"]})[:40]
+    recent_q = [q[:30] for h in hist[-12:] for q in h["asks"]][:12]
+    recent_play = [p[:40] for p in (h["play"] for h in hist[-6:]) if p][:6]
 
     return [
         {"role": "system", "content": (
-            "你是儿童英语启蒙内容编辑。严格输出一个 JSON 对象，不要输出任何解释文字、"
-            "不要 markdown 围栏。对象必须恰好包含这些键：" + ",".join(CONTENT_KEYS) + "。"
-            "结构、字段类型、取值枚举、字数约束严格参照下面的黄金样例结构。")},
+            "你是儿童英语启蒙内容编辑。严格只输出一个 JSON 对象，不要解释文字、不要 markdown 围栏。"
+            "对象必须恰好包含这些键：" + ",".join(CONTENT_KEYS) + "。"
+            "字段结构/类型/枚举/字数严格参照下面的骨架。")},
         {"role": "user", "content": (
-            "【黄金样例结构（仅学结构与字段，不要照抄内容）】\n" + schema_hint +
-            "\n\n【本集信息】\n"
-            "ep: %s\n中文剧名: %s\n英文剧名: %s\n英文剧情摘要: %s\n\n"
+            "【字段骨架】\n" + SCHEMA_HINT +
+            "\n【本集】ep=%s | 中文名=%s | 英文名=%s\n英文剧情摘要：%s\n\n"
             "【硬性要求】\n"
-            "1. plot.summary 用中文 30-160 字，只写发生了什么，不写评价；"
-            "source 填 llm（除非你确认来自 tvmaze）；source_en 原样填入上面的英文摘要。\n"
-            "2. beats 3-6 拍，stage 取值仅限 开场/铺垫/转折/小冲突/高潮/解决/结尾，"
-            "每拍 desc 中文、en 英文原句（无则留空）。\n"
-            "3. words 3-6 个，每个 en/ipa/zh/level(1-3)/example 必填，"
-            "example 必须是本集原句；concepts 1-4 个。\n"
-            "4. ask 2-4 条，必须含 1 条「回忆」类且至少 1 条发散类"
-            "（想象/判断/预测/联系生活/情绪），type 取值仅限 回忆/联系生活/想象/情绪/判断/预测。\n"
-            "5. tips 每项 kind 取值仅限 发音/文化/育儿/安全，text 不超过 80 字；"
-            "quiz 2-3 题，options 2-3 项，answer 为正确项下标。\n"
-            "6. review.review_days 默认 [1,3,7,21]。\n"
-            "7. core.emotion 取值仅限 快乐/难过/生气/害怕/骄傲/感动/平静/紧张/失落（注意是「快乐」不是「开心」）。\n"
-            "8. words 的 pos 若填，仅限 n/v/adj/adv/num/phrase；quiz.kind 若填，仅限 词汇/剧情/常识/判断。\n"
-            "9. ask 必须同时含「回忆」和至少一条发散类（想象/判断/预测）；play.activity 不超过 120 字。\n\n"
-            "【防重复：最近 %d 天已经用过的内容，严禁再用】\n"
-            "- 已用单词(英文): %s\n"
-            "- 已用提问: %s\n"
-            "- 已用玩法: %s\n"
-            "本集提问/玩法/金句必须咬合本集剧情，且与上面历史明显不同。"
+            "1. plot.summary 30-160字只写发生了什么；source=llm；source_en 原样填上面英文摘要。\n"
+            "2. words 的 example、beats 的 en、lines 的 en 必须是本集原句，不得杜撰剧情。\n"
+            "3. ask 必须含1条「回忆」+至少1条发散类（想象/判断/预测）；play.activity<=120字。\n"
+            "4. core.emotion 注意是「快乐」不是「开心」。review_days=[1,3,7,21]。\n"
+            "5. 严格输出 JSON，不要任何多余文字。\n\n"
+            "【防重复·最近%d天已用，严禁再用】\n"
+            "单词: %s\n提问: %s\n玩法: %s\n"
+            "本集提问/玩法/金句须咬合本集剧情且与上面明显不同。"
             % (ep["ep"], ep["title"]["zh"], ep["title"]["en"], summary_en,
-               len(hist), "、".join(recent_words[:60]) or "（无）",
-               " / ".join(recent_q[:20]) or "（无）",
-               " / ".join(recent_play[:10]) or "（无）"))}]
+               len(hist), "、".join(recent_words) or "无",
+               " / ".join(recent_q) or "无",
+               " / ".join(recent_play) or "无"))}]
 
 
 DAY_TYPES = ["新剧日", "台词日", "单词日", "动手日", "创作日", "家庭日", "复习日"]
@@ -232,6 +260,26 @@ def content_errors(content):
     for tp in content.get("tips", []):
         if len(tp.get("text", "")) > 80:
             errs.append("tips.text 超长")
+    for l in content.get("lines", []):
+        if len(l.get("why", "")) > 50:
+            errs.append("lines.why 超长")
+        if "repeat" in l and not isinstance(l["repeat"], bool):
+            errs.append("lines.repeat 非布尔")
+    play = content.get("play", {})
+    if "indoor" in play and not isinstance(play["indoor"], bool):
+        errs.append("play.indoor 非布尔")
+    if "lang_en" in play and not isinstance(play["lang_en"], str):
+        errs.append("play.lang_en 非字符串")
+    if "materials" in play and not isinstance(play["materials"], list):
+        errs.append("play.materials 非数组")
+    for a in asks:
+        if len(a.get("q", "")) > 40:
+            errs.append("ask.q 超长")
+    for b in beats:
+        if len(b.get("desc", "")) > 40:
+            errs.append("beat.desc 超长")
+    if len(content.get("core", {}).get("lesson", "")) > 40:
+        errs.append("core.lesson 超长")
     for w in words:
         if w.get("pos") and w["pos"] not in {"n", "v", "adj", "adv", "num", "phrase"}:
             errs.append("words.pos 枚举")
@@ -245,23 +293,69 @@ def load_flat_episodes():
     for s in data["seasons"]:
         for x in s["episodes"]:
             out.append((x["season"], x["number"], x))
+    out.sort(key=lambda t: (t[0] if isinstance(t[0], int) else 0,
+                            t[1] if isinstance(t[1], int) else 0))
     return out
+
+
+def all_summary_episodes():
+    """全部有摘要的集，带稳定序号（按 ep 排序的连续序号 1..N）。
+    优化#4：day 用稳定序号，不受中断/跳过/无摘要集影响。"""
+    out = []
+    for season, num, raw in load_flat_episodes():
+        summary = (raw.get("summary") or "").strip()
+        if not summary:
+            continue
+        # 少数集 number=None（TVMaze 脏数据），用 id 兜底保证 ep 号合法唯一
+        ep_num = num if isinstance(num, int) else raw.get("id", 0)
+        out.append({
+            "ep": "%d-%02d" % (season or 0, ep_num),
+            "season": season or 0, "num": num, "raw": raw,
+            "summary": summary,
+        })
+    for i, e in enumerate(out, start=1):
+        e["day"] = i
+    return out
+
+
+def load_failed(path):
+    p = Path(str(path) + ".failed.json")
+    if p.exists():
+        return set(json.load(open(p, encoding="utf-8")))
+    return set()
+
+
+def save_failed(path, failed):
+    p = Path(str(path) + ".failed.json")
+    p.write_text(json.dumps(sorted(failed), ensure_ascii=False), encoding="utf-8")
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default=DEFAULT_MODEL)
     ap.add_argument("--out", default=str(DEFAULT_OUT))
-    ap.add_argument("--start", type=int, default=1, help="从第几集开始（全局序号）")
-    ap.add_argument("--end", type=int, default=0, help="到第几集结束（0=全部有摘要的）")
-    ap.add_argument("--limit", type=int, default=0, help="本轮最多生成多少集（试点用）")
+    ap.add_argument("--start", type=int, default=1, help="从稳定序号第几集开始")
+    ap.add_argument("--end", type=int, default=0, help="到稳定序号第几集结束（0=全部）")
+    ap.add_argument("--limit", type=int, default=0, help="本轮最多生成多少集")
     ap.add_argument("--temperature", type=float, default=0.7)
-    ap.add_argument("--skip-no-summary", action="store_true", default=True)
+    ap.add_argument("--retry-failed", action="store_true", help="只补跑上次失败的集")
+    ap.add_argument("--no-health", action="store_true", help="跳过启动探活")
     args = ap.parse_args(argv)
 
-    eps = load_flat_episodes()
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
+
+    # 优化#5：启动探活，接口不通就早退，不空跑几十集全超时。
+    if not args.no_health:
+        ok, why = health_check(args.model)
+        if not ok:
+            print("[FATAL] 模型 %s 探活失败：%s\n请检查 WB2API_BASE / 模型名 / 接口状态。" %
+                  (args.model, why), flush=True)
+            return 3
+        print("[health] %s 探活正常" % args.model, flush=True)
+
+    # 优化#4：用稳定序号选集，不再依赖“有摘要集顺序”这种脆弱逻辑。
+    pool = all_summary_episodes()
 
     # 断点续跑：已生成的 ep 集合
     existing = {}
@@ -269,34 +363,31 @@ def main(argv=None):
         existing = {e["ep"]: e for e in json.load(open(out_path, encoding="utf-8"))["episodes"]}
     generated = list(existing.values())
 
+    # 优化#3：失败队列
+    failed = load_failed(out_path)
+
+    if args.retry_failed:
+        candidates = [e for e in pool if e["ep"] in failed]
+    else:
+        candidates = []
+        for e in pool:
+            if e["day"] < args.start:
+                continue
+            if args.end and e["day"] > args.end:
+                continue
+            if e["ep"] in existing:
+                continue
+            candidates.append(e)
+            if args.limit and len(candidates) >= args.limit:
+                break
+
+    print("待生成: %d 集 | 已有: %d 集 | 失败待补: %d | 模型: %s" %
+          (len(candidates), len(existing), len(failed), args.model), flush=True)
+
     start_date = json.load(open(GOLD, encoding="utf-8"))["meta"]["start_date"]
     total_days = 446
 
-    # 筛选要处理的集：day = 按“有摘要集”顺序的连续序号（1..N），与是否有摘要无关，
-    # 这样全量 341 集 day 连续 1-341，复习网络/30天滑窗才正确。
-    candidates = []
-    day_no = 0
-    for idx, (season, num, raw) in enumerate(eps, start=1):
-        summary = (raw.get("summary") or "").strip()
-        if args.skip_no_summary and not summary:
-            continue
-        day_no += 1
-        if idx < args.start:
-            continue
-        if args.end and idx > args.end:
-            break
-        ep_id = "%d-%02d" % (season, num)
-        if ep_id in existing:
-            continue
-        candidates.append((day_no, ep_id, raw, summary))
-        if args.limit and len(candidates) >= args.limit:
-            break
-
-    print("待生成: %d 集 | 已有: %d 集 | 模型: %s" %
-          (len(candidates), len(existing), args.model), flush=True)
-
-    hist = []  # 滑窗历史（仅本次会话；跨会话续跑时应从 generated 重建，见下）
-    # 从已有结果重建历史，保证断点续跑后防重复仍有效
+    hist = []  # 30 天滑窗
     for e in generated[-WINDOW:]:
         c = e["content"]
         hist.append({
@@ -307,14 +398,15 @@ def main(argv=None):
         })
 
     done = 0
-    for day, ep_id, raw, summary in candidates:
+    for item in candidates:
+        day, ep_id, summary, raw = item["day"], item["ep"], item["summary"], item["raw"]
         ep = {
             "ep": ep_id,
             "title": {"zh": raw.get("name", ""), "en": raw.get("name", "")},
-            "day_type": "新剧日", "difficulty": "简单", "airdate": raw.get("airdate"),
+            "airdate": raw.get("airdate"),
         }
         episode = None
-        for attempt in range(2):  # 错误重试一次
+        for attempt in range(2):
             try:
                 text = chat(build_prompt(ep, summary, hist), args.model, args.temperature)
                 content = parse_json(text)
@@ -330,9 +422,12 @@ def main(argv=None):
                 print("  [%s] 第 %d 次失败: %s" % (ep_id, attempt + 1, e), flush=True)
                 time.sleep(1)
         if episode is None:
-            print("  [跳过] %s 两次均失败" % ep_id, flush=True)
+            failed.add(ep_id)
+            save_failed(out_path, failed)
+            print("  [跳过·已记入失败队列] %s" % ep_id, flush=True)
             continue
 
+        failed.discard(ep_id)
         generated.append(episode)
         existing[ep_id] = episode
         hist.append({
@@ -344,7 +439,6 @@ def main(argv=None):
         if len(hist) > WINDOW:
             hist.pop(0)
         done += 1
-        # 边写边存，断点安全
         out = {
             "version": "1.0.0",
             "meta": {"title": "小猪佩奇 · 每日亲子内容（批量生成）",
@@ -355,10 +449,16 @@ def main(argv=None):
         tmp = out_path.with_suffix(".tmp")
         tmp.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
         tmp.replace(out_path)
+        if done % 5 == 0 or done == len(candidates):
+            save_failed(out_path, failed)
         print("  [OK] %s (day %d)  已完成 %d 集" % (ep_id, day, done), flush=True)
 
-    print("\n完成，输出: %s（共 %d 集）" % (out_path, len(generated)), flush=True)
-    print("下一步: python tools/content_check.py %s" % out_path, flush=True)
+    save_failed(out_path, failed)
+    print("\n完成，输出: %s（共 %d 集，本轮 %d 集，失败待补 %d）" %
+          (out_path, len(generated), done, len(failed)), flush=True)
+    if failed:
+        print("补跑失败集: python tools/batch_generate.py --retry-failed --model %s" % args.model,
+              flush=True)
     return 0
 
 
