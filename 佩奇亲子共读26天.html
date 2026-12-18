@@ -1,0 +1,919 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><title>小猪佩奇 · 每日亲子内容（批量生成）</title><style>
+@page{size:A4 portrait;margin:6mm}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:#efe7da;
+  padding:10px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.card{width:190mm;min-height:272mm;margin:0 auto 8mm;background:#fffdf8;
+  border-radius:5mm;padding:8mm 9mm 7mm;box-shadow:0 2px 9px rgba(0,0,0,.16);
+  page-break-after:always;display:flex;flex-direction:column;gap:2.6mm}
+.card header{display:flex;justify-content:space-between;align-items:center}
+.date{font-size:9pt;color:#8a7a63}
+.dtype{font-size:10pt;font-weight:bold;color:#fff;background:#e8843c;
+  padding:1mm 3mm;border-radius:4mm}
+.dt1 .dtype{background:#4c9f70}.dt2 .dtype{background:#4a90d9}
+.dt3 .dtype{background:#c9564c}.dt4 .dtype{background:#8e6cb8}
+.dt5 .dtype{background:#d98c3f}.dt6 .dtype{background:#4c9f70}
+h1{font-size:14pt;color:#4a3728;line-height:1.25}
+.epno{font-size:9.5pt;color:#b09a7c;margin-right:2mm}
+h1 .en{font-size:10pt;color:#9a8570;font-weight:normal;margin-left:2mm}
+.chips{display:flex;gap:1.4mm;flex-wrap:wrap;margin-top:-1mm}
+.chip{font-size:7.5pt;background:#f3e8d7;color:#7a6248;
+  padding:.6mm 2mm;border-radius:3mm}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:5mm;align-items:start}
+.col{display:flex;flex-direction:column;gap:2.4mm;min-width:0}
+.blk h2{font-size:9.5pt;color:#c9564c;margin-bottom:.8mm;
+  border-left:2.2mm solid #e8843c;padding-left:1.6mm}
+.blk p{font-size:10.5pt;line-height:1.5;color:#4a3728}
+.plot p{font-size:11pt}.src-en{font-size:8pt!important;color:#9a8570;
+  font-style:italic;margin-top:.8mm}
+.core{background:#eff6f0;border-radius:2.2mm;padding:1.4mm 2.2mm}
+.core h2{color:#4c9f70;border-color:#4c9f70}
+.core p{font-size:9pt;font-weight:bold;color:#3d7a52}
+.core .kw{font-size:8pt!important;font-weight:normal;color:#7a6248;margin-top:.5mm}
+.timeline{list-style:none}
+.beat{display:grid;grid-template-columns:13mm 1fr;gap:.6mm 1.6mm;
+  padding:.7mm 0;border-bottom:1px dashed #eee2cf}
+.bt{font-size:8pt;font-weight:bold;color:#e8843c}
+.bd{font-size:9.5pt;color:#4a3728;line-height:1.32}
+.be{grid-column:2;font-size:8.5pt;color:#7c6a55;font-style:italic}
+.rtable{width:100%;border-collapse:collapse;font-size:8.5pt}
+.rtable th{background:#f3e8d7;color:#7a6248;font-size:7pt;
+  text-align:left;padding:.7mm 1.2mm}
+.rtable td{border-bottom:1px dashed #eee2cf;padding:.8mm 1.2mm;
+  color:#4a3728;line-height:1.3}
+.rtable .who{font-weight:bold;color:#b0682f;white-space:nowrap}
+.rtable .mood{color:#7c6a55}.rtable .say{font-style:italic;color:#4a90d9;font-size:8pt}
+.word{display:flex;flex-wrap:wrap;align-items:baseline;gap:1.4mm;
+  padding:.6mm 0;border-bottom:1px dashed #eee2cf}
+.w1{display:flex;align-items:baseline;gap:1.4mm;min-width:52mm}
+.w-en{font-weight:bold;color:#4a90d9;font-size:10pt}
+.w-ipa{color:#9a8570;font-size:7.5pt}
+.w-lv{font-size:6.5pt;color:#b09a7c;border:1px solid #e3d5bf;
+  border-radius:1.4mm;padding:0 1mm}
+.w-pos{font-size:7pt;color:#a08050}
+.w-zh{font-size:9.5pt;color:#4a3728;min-width:26mm}
+.w-ex{font-size:9pt;color:#4c9f70;font-style:italic;flex:1}
+.lines .line{background:#f0f5f0;border-radius:2.2mm;padding:1.3mm 2mm;margin-bottom:.8mm}
+.le{font-size:10pt!important;font-weight:bold;color:#2f6b45}
+.lz{font-size:9.5pt!important;color:#556;margin-top:.3mm}
+.lw{font-size:8.3pt!important;color:#a08050;margin-top:.4mm}
+.askbox .ask{display:flex;gap:1.6mm;align-items:baseline;padding:.6mm 0}
+.atag{flex:0 0 auto;font-size:7pt;color:#fff;background:#4a90d9;
+  border-radius:1.8mm;padding:.3mm 1.6mm}
+.a1 .atag{background:#4c9f70}.a2 .atag{background:#8e6cb8}
+.aq{font-size:10.2pt;color:#4a3728;line-height:1.38}
+.ae{font-size:8pt;color:#9a8570}
+.play{background:#fdf3e3;border-radius:2.2mm;padding:1.4mm 2.2mm}
+.play h2{color:#b0682f;border-color:#e8a34c}
+.lang{font-size:8.5pt!important;color:#4a90d9;margin-top:.6mm}
+.mats{margin-top:1.2mm;font-size:8.8pt;color:#8a7a63}
+.mats b{color:#b0682f;font-weight:bold}
+.mat{display:inline-block;background:#fff;border:1px solid #ecd9bd;
+  border-radius:2mm;padding:.2mm 1.6mm;margin:0 1mm .6mm 0}
+.tip{display:flex;gap:1.6mm;align-items:baseline;padding:.5mm 0}
+.th{flex:0 0 auto;font-size:7.5pt;font-weight:bold;color:#fff;
+  background:#8e6cb8;border-radius:2mm;padding:.3mm 1.6mm}
+.tip p{font-size:9.5pt;line-height:1.38}
+.qitem{display:flex;align-items:baseline;gap:1.4mm;padding:.7mm 0;
+  font-size:9.5pt;line-height:1.38}
+.qn{font-size:7pt;font-weight:bold;color:#fff;background:#e8843c;
+  border-radius:50%;padding:.2mm 1.2mm;flex:0 0 auto}
+.qq{color:#4a3728;font-weight:bold;flex:0 0 auto}
+.qopts{color:#7c6a55;font-size:9pt}
+.review{background:#f7f7f2;border-radius:2.2mm;padding:1.2mm 2.2mm}
+.review h2{color:#7a9a6b;border-color:#9bbf8a}
+.review p{font-size:8.5pt!important;color:#7a6248}
+footer{margin-top:auto;display:flex;justify-content:space-between;
+  align-items:center;padding-top:1.4mm;border-top:2px dashed #e8d9c0}
+.chk{font-size:9pt;color:#7a6248}
+.stamp{font-size:9.5pt;color:#c9564c;font-weight:bold}
+@media print{
+  @page{size:A4 portrait;margin:6mm}
+  html,body{margin:0;padding:0;width:auto;background:#fff}
+  body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  /* 保持双栏；小幅缩字号让每集完整落在一页（不裁切，靠自然流验证） */
+  .cols{grid-template-columns:1fr 1fr;gap:3mm}
+  .card header{font-size:8pt}
+  .blk h2{font-size:8pt;margin-bottom:.6mm}
+  .blk p{font-size:7.5pt!important;line-height:1.2}
+  .col{gap:.8mm}
+  .beat{padding:.2mm 0}.bd{font-size:7.5pt!important;line-height:1.15}
+  .word{padding:.2mm 0}.w-en{font-size:8pt!important}.w-zh{font-size:7.5pt!important}
+  .w-ex{font-size:7pt!important}
+  .askbox .ask{padding:.2mm 0}.aq{font-size:8pt!important;line-height:1.2}
+  .tip{padding:.15mm 0}.tip p{font-size:7.5pt!important;line-height:1.15}
+  .qitem{padding:.2mm 0;font-size:7.5pt!important;line-height:1.15}
+  .le{font-size:8pt!important}.lz{font-size:7.5pt!important}.lw{font-size:6.5pt!important}
+  .rtable{font-size:6.5pt}.rtable td{padding:.3mm .8mm;line-height:1.1}
+  .rtable .say{font-size:6pt!important}
+  .core p{font-size:7.5pt!important}
+  h1{font-size:10.5pt}
+  footer{margin-top:1mm}
+}
+</style></head><body>
+<section class="card dt0">
+  <header>
+    <div class="date">第 1 天 · 2026-09-21 星期一</div>
+    <div class="dtype">📺 新剧日</div>
+  </header>
+  <h1><span class="epno">1-01</span>Muddy Puddles <span class="en">Muddy Puddles</span></h1>
+  <div class="chips"><span class="chip">天气变化</span><span class="chip">雨后花园</span><span class="chip">家庭游戏</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>下雨时，佩奇不能到外面玩。雨停后，她和乔治去花园跳泥坑。妈妈和爸爸也加入进来，大家一起跳，身上沾满泥。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>雨停以后，雨后也能变成好玩的时间</p>
+      <p class="kw">关键词：下雨、泥坑、陪伴</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">窗外下着雨，佩奇只能在屋里看外面。</span></li><li class="beat"><span class="bt">转折</span><span class="bd">雨停后，佩奇和乔治发现泥坑，开始跳来跳去。</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">猪妈妈和猪爸爸也加入，泥水溅得到处都是。</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">雨后的花园里，全家一起玩跳泥坑。</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">难过 → 好奇 → 兴奋 → 满足</td><td class="learn">发现雨停后也能找到新玩法</td><td class="say">I love muddy puddles!</td></tr><tr><td class="who">乔治</td><td class="mood">期待 → 模仿 → 快乐</td><td class="learn">跟着姐姐一起试新游戏</td><td class="say">Puddle! Puddle!</td></tr><tr><td class="who">猪妈妈</td><td class="mood">平静 → 惊讶 → 快乐</td><td class="learn">愿意加入孩子的游戏</td><td class="say">Look at all this mud!</td></tr><tr><td class="who">猪爸爸</td><td class="mood">期待 → 加入 → 快乐</td><td class="learn">用参与带动全家一起玩</td><td class="say">Let&#x27;s jump together!</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 8 分钟</h2><p>把蓝纸贴成雨滴，棕纸盘摆成 puddle。家长说 Rain, stop! 孩子拿雨靴玩偶跳进 puddle，再数一、二、三，边跳边说 Jump!</p>
+      <p class="lang">英文句型：Rain, stop! Jump in the puddle!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">蓝色纸片</span><span class="mat">棕色纸盘</span><span class="mat">小玩偶或雨靴</span><span class="mat">胶棒</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">raining</span><span class="w-ipa">/ˈreɪnɪŋ/</span><span class="w-lv">L1</span><span class="w-pos">v</span></div><span class="w-zh">下雨；正在下雨</span><span class="w-ex">It&#x27;s raining and Peppa is sad because she can&#x27;t play outside.</span></div><div class="word L1"><div class="w1"><span class="w-en">outside</span><span class="w-ipa">/ˌaʊtˈsaɪd/</span><span class="w-lv">L1</span><span class="w-pos">adv</span></div><span class="w-zh">在外面；外面</span><span class="w-ex">It&#x27;s raining and Peppa is sad because she can&#x27;t play outside.</span></div><div class="word L1"><div class="w1"><span class="w-en">puddle</span><span class="w-ipa">/ˈpʌdl/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">水坑；泥坑</span><span class="w-ex">When the rain stops, Peppa and George get to play one of their favourite games - jumping in muddy puddles!</span></div><div class="word L2"><div class="w1"><span class="w-en">muddy</span><span class="w-ipa">/ˈmʌdi/</span><span class="w-lv">L2</span><span class="w-pos">adj</span></div><span class="w-zh">泥泞的；沾满泥的</span><span class="w-ex">When Mummy and Daddy Pig join in, things get very muddy indeed.</span></div><div class="word L2"><div class="w1"><span class="w-en">join</span><span class="w-ipa">/dʒɔɪn/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">加入</span><span class="w-ex">When Mummy and Daddy Pig join in, things get very muddy indeed.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">It&#x27;s raining and Peppa is sad because she can&#x27;t play outside.</p><p class="lz">下雨了，佩奇因为不能去外面玩而难过。</p><p class="lw">💡 because 说明原因，孩子能学会说出感受的原因。</p></div><div class="line"><p class="le">When the rain stops, Peppa and George get to play one of their favourite games - jumping in muddy puddles!</p><p class="lz">雨停后，佩奇和乔治能玩他们最喜欢的游戏之一——跳泥坑！</p><p class="lw">💡 when 表示时间变化，get to play 表示终于可以玩。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">雨停以后，佩奇和乔治玩了什么游戏？</span><span class="ae">（跳泥坑）</span></div><div class="ask a-1"><span class="atag">判断</span><span class="aq">猪爸爸和猪妈妈加入以后，花园变得怎么样？</span><span class="ae">（很泥泞，满是泥水）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你穿着雨靴，你最想在雨后踩哪一种坑？</span><span class="ae">（自由回答，如水坑、泥坑）</span></div><div class="ask a-2"><span class="atag">情绪</span><span class="aq">刚开始下雨不能出去时，佩奇感觉怎样？</span><span class="ae">（难过）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>outside 重音在 OUT，先读 OUT-side，再连成 outside。</p></div><div class="tip"><span class="th">🛡 安全</span><p>真水坑要先看深浅和尖石；跳完洗手、换袜，别把泥水碰到眼睛。</p></div><div class="tip"><span class="th">💡 育儿</span><p>下雨不能出门时，先说出难过，再一起等雨停，孩子更容易接受等待。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">outside 的意思是什么？</span><span class="qopts">✓ 外面　□ 里面　□ 上面</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">雨停后，佩奇和乔治在玩什么？</span><span class="qopts">✓ 跳泥坑　□ 搭积木　□ 画画</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">如果水坑很深，孩子应该怎么做？</span><span class="qopts">✓ 请大人先看一看　□ 直接跳进去　□ 用手搅泥</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得雨停后佩奇和乔治玩什么？用英语说出 puddle 或 jump。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt1">
+  <header>
+    <div class="date">第 2 天 · 2026-09-22 星期二</div>
+    <div class="dtype">🗣 台词日</div>
+  </header>
+  <h1><span class="epno">1-02</span>Mr. Dinosaur is Lost <span class="en">Mr. Dinosaur is Lost</span></h1>
+  <div class="chips"><span class="chip">玩具依恋</span><span class="chip">寻找线索</span><span class="chip">情绪安抚</span><span class="chip">合作</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>恐龙先生是乔治最喜欢的玩具。一天，恐龙先生不见了，乔治非常难过。猪爸爸让佩奇当小侦探，带她一起找线索，最后找到恐龙先生，乔治又快乐起来。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>心爱的东西丢了，别慌，请家人一起当侦探找。</p>
+      <p class="kw">关键词：玩具、侦探、家人</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">恐龙先生是乔治最喜欢的玩具，乔治很爱它。</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">乔治喜欢和恐龙先生一起玩，走到哪儿都想带着它。</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">恐龙先生不见了，乔治觉得很难过。</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">猪爸爸帮助佩奇变成侦探，两人一起寻找恐龙先生。</span></li><li class="beat"><span class="bt">解决</span><span class="bd">佩奇和猪爸爸找到了恐龙先生，乔治重新快乐起来。</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">乔治找回最喜欢的玩具，全家都松了一口气。</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">乔治</td><td class="mood">喜欢 → 难过 → 快乐</td><td class="learn">表达丢了玩具后的难过</td><td class="say">Dinosaur!</td></tr><tr><td class="who">佩奇</td><td class="mood">关心 → 认真寻找 → 骄傲</td><td class="learn">学会像侦探一样找线索</td><td class="say">Let&#x27;s be detectives!</td></tr><tr><td class="who">猪爸爸</td><td class="mood">平静 → 引导 → 欣慰</td><td class="learn">用游戏帮孩子解决问题</td><td class="say">Peppa, you are a detective.</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 10 分钟</h2><p>把恐龙玩具藏进枕头下或玩具箱，家长给线索：It is near the bed. 孩子戴纸侦探帽去找，找到后说 I found Mr Dinosaur!</p>
+      <p class="lang">英文句型：I found Mr Dinosaur!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">恐龙玩具</span><span class="mat">纸侦探帽</span><span class="mat">玩具箱</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">toy</span><span class="w-ipa">/tɔɪ/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">玩具</span><span class="w-ex">Mr Dinosaur is George&#x27;s favourite toy.</span></div><div class="word L1"><div class="w1"><span class="w-en">favourite</span><span class="w-ipa">/ˈfeɪvərɪt/</span><span class="w-lv">L1</span><span class="w-pos">adj</span></div><span class="w-zh">最喜欢的</span><span class="w-ex">Mr Dinosaur is George&#x27;s favourite toy.</span></div><div class="word L2"><div class="w1"><span class="w-en">missing</span><span class="w-ipa">/ˈmɪsɪŋ/</span><span class="w-lv">L2</span><span class="w-pos">adj</span></div><span class="w-zh">不见了的</span><span class="w-ex">When Mr Dinosaur goes missing, George is distraught.</span></div><div class="word L3"><div class="w1"><span class="w-en">distraught</span><span class="w-ipa">/dɪˈstrɔːt/</span><span class="w-lv">L3</span><span class="w-pos">adj</span></div><span class="w-zh">非常难过的</span><span class="w-ex">When Mr Dinosaur goes missing, George is distraught.</span></div><div class="word L2"><div class="w1"><span class="w-en">detective</span><span class="w-ipa">/dɪˈtektɪv/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">侦探</span><span class="w-ex">Daddy Pig helps Peppa to become a detective and together they track down Mr Dinosaur, making George a very happy little piggy again.</span></div><div class="word L2"><div class="w1"><span class="w-en">track down</span><span class="w-ipa">/træk daʊn/</span><span class="w-lv">L2</span><span class="w-pos">phrase</span></div><span class="w-zh">找到，追踪到</span><span class="w-ex">Daddy Pig helps Peppa to become a detective and together they track down Mr Dinosaur, making George a very happy little piggy again.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Mr Dinosaur is George&#x27;s favourite toy.</p><p class="lz">恐龙先生是乔治最喜欢的玩具。</p><p class="lw">💡 favourite + 名词，用来表达最喜欢的东西。</p></div><div class="line"><p class="le">Let&#x27;s be detectives!</p><p class="lz">我们来当侦探吧！</p><p class="lw">💡 Let&#x27;s + 动词原形，邀请别人一起做一件事。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">乔治最喜欢的玩具是什么？</span><span class="ae">（恐龙先生）</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">恐龙先生不见以后，乔治感觉怎样？</span><span class="ae">（非常难过）</span></div><div class="ask a-2"><span class="atag">预测</span><span class="aq">如果你是佩奇小侦探，你会先去哪里找恐龙先生？</span><span class="ae">（床边、沙发或玩具箱）</span></div><div class="ask a-2"><span class="atag">联系生活</span><span class="aq">你有没有找不到玩具的时候？最后在哪里找到的？</span><span class="ae">（自由回答）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>missing 读作 /ˈmɪsɪŋ/，结尾是鼻音 -ing，不要读成“英格”。</p></div><div class="tip"><span class="th">🌍 文化</span><p>George 常把恐龙先生当作安抚玩具，丢了玩具会真的很难过。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子找不到玩具时，先说出“我很难过”，再一起想找的办法。</p></div><div class="tip"><span class="th">🛡 安全</span><p>藏玩具别放高处或硬箱里，避免孩子攀爬、夹手或被箱盖碰到。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">乔治最喜欢的玩具是什么？</span><span class="qopts">✓ 恐龙先生　□ 雨靴　□ 皮球</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">missing 是什么意思？</span><span class="qopts">✓ 不见了的　□ 很干净的　□ 很大的</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">是谁帮助佩奇找恐龙先生？</span><span class="qopts">✓ 猪爸爸　□ 乔治　□ 邻居</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得乔治最喜欢的玩具是什么？用英语说 Mr Dinosaur。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt2">
+  <header>
+    <div class="date">第 3 天 · 2026-09-23 星期三</div>
+    <div class="dtype">🔤 单词日</div>
+  </header>
+  <h1><span class="epno">1-03</span>Best Friend <span class="en">Best Friend</span></h1>
+  <div class="chips"><span class="chip">好朋友</span><span class="chip">角色扮演</span><span class="chip">轮流接纳</span><span class="chip">简单照顾</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>苏西羊来佩奇家玩。乔治也想一起玩，佩奇不让他加入，乔治很难过。后来佩奇和苏西玩医生和护士，发现需要一个病人，于是让乔治加入。乔治开心地当病人。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>给朋友一个合适的角色，大家一起玩得更顺</p>
+      <p class="kw">关键词：好朋友、角色、接纳</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">苏西羊来到佩奇家，两个好朋友开始玩。</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">乔治也想跟她们一起玩，但游戏暂时只有佩奇和苏西。</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">佩奇没有让乔治参加，乔治变得难过。</span></li><li class="beat"><span class="bt">转折</span><span class="bd">玩医生和护士时，佩奇和苏西发现少了一个病人。</span></li><li class="beat"><span class="bt">解决</span><span class="bd">乔治终于有了自己的角色，开心地当病人。</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">开心 → 想独占游戏 → 愿意分享角色</td><td class="learn">给乔治一个角色，大家一起玩</td><td class="say">George can be the patient.</td></tr><tr><td class="who">乔治</td><td class="mood">期待 → 难过 → 开心</td><td class="learn">等到合适角色也能参与</td><td class="say">I am the patient!</td></tr><tr><td class="who">苏西羊</td><td class="mood">开心来访 → 一起想办法 → 接受乔治</td><td class="learn">发现角色可以由朋友一起商量</td><td class="say">We need a patient.</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 10 分钟</h2><p>用毛巾当听诊器、积木当小药片：孩子扮医生，家长扮病人说 I need a doctor. 换人后说 You can be the patient!</p>
+      <p class="lang">英文句型：We need a patient! You can be the patient!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">毛巾</span><span class="mat">积木</span><span class="mat">纸杯</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">friend</span><span class="w-ipa">/ˈfrend/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">朋友</span><span class="w-ex">Peppa&#x27;s best friend, Suzy Sheep, comes to play.</span></div><div class="word L1"><div class="w1"><span class="w-en">sheep</span><span class="w-ipa">/ʃiːp/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">羊</span><span class="w-ex">Peppa&#x27;s best friend, Suzy Sheep, comes to play.</span></div><div class="word L1"><div class="w1"><span class="w-en">play</span><span class="w-ipa">/pleɪ/</span><span class="w-lv">L1</span><span class="w-pos">v</span></div><span class="w-zh">玩</span><span class="w-ex">Peppa&#x27;s best friend, Suzy Sheep, comes to play.</span></div><div class="word L2"><div class="w1"><span class="w-en">doctors</span><span class="w-ipa">/ˈdɒktəz/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">医生（复数）</span><span class="w-ex">Later, when Peppa and Suzy want to play doctors and nurses they discover they need a patient.</span></div><div class="word L2"><div class="w1"><span class="w-en">patient</span><span class="w-ipa">/ˈpeɪʃnt/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">病人</span><span class="w-ex">Later, when Peppa and Suzy want to play doctors and nurses they discover they need a patient.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">We need a patient.</p><p class="lz">我们需要一个病人。</p><p class="lw">💡 need + 名词，说出游戏里缺少的角色，适合孩子套用。</p></div><div class="line"><p class="le">Can George be the patient?</p><p class="lz">乔治可以当病人吗？</p><p class="lw">💡 用 can 提出角色安排，温和又自然。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">佩奇和苏西想玩医生和护士时，发现还需要谁？</span><span class="ae">（一个病人）</span></div><div class="ask a-1"><span class="atag">判断</span><span class="aq">乔治一开始没被带上，后来为什么开心了？</span><span class="ae">（因为可以当病人，有了自己的角色。）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你是小医生，你会怎样照顾病人乔治？</span><span class="ae">（自由回答，如量体温、盖被子。）</span></div><div class="ask a-2"><span class="atag">联系生活</span><span class="aq">和朋友玩游戏时，你愿意给别人安排什么角色？</span><span class="ae">（自由回答）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>patient 读 /ˈpeɪʃnt/，中间只有一个轻音，别读成「佩申特」四拍。</p></div><div class="tip"><span class="th">🌍 文化</span><p>英文里 best friend 常用来形容最亲近的朋友，语气比 good friend 更暖。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子不想让弟弟加入时，先给弟弟一个明确角色，比催促分享更容易接受。</p></div><div class="tip"><span class="th">🛡 安全</span><p>扮演医生只用软毛巾和空纸杯，不把小积木放进嘴里。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">friend 是什么意思？</span><span class="qopts">✓ 朋友　□ 医生　□ 病人</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">佩奇和苏西玩医生游戏时，发现少了什么？</span><span class="qopts">✓ 一个病人　□ 一辆车　□ 一顶帽子</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">乔治最后为什么开心？</span><span class="qopts">✓ 因为他当上了病人　□ 因为他回家了　□ 因为他睡着了</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得医生游戏里谁当了病人？试着用英语说：George is the patient.</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt3">
+  <header>
+    <div class="date">第 4 天 · 2026-09-24 星期四</div>
+    <div class="dtype">✋ 动手日</div>
+  </header>
+  <h1><span class="epno">1-04</span>Polly Parrot <span class="en">Polly Parrot</span></h1>
+  <div class="chips"><span class="chip">宠物</span><span class="chip">模仿与重复</span><span class="chip">祖孙互动</span><span class="chip">轮流说话</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>佩奇和乔治去猪爷爷猪奶奶家做客，见到新宠物鹦鹉波莉。波莉会重复大家说的每一句话，孩子们轮流对它说话，它也一遍遍跟着说。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>听清楚，再轮流说</p>
+      <p class="kw">关键词：宠物、模仿、轮流</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">佩奇和乔治去猪爷爷猪奶奶家拜访</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">爷爷奶奶介绍新宠物鹦鹉波莉</span></li><li class="beat"><span class="bt">转折</span><span class="bd">大家发现波莉会重复别人说的话</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">佩奇和波莉互相说短句，乔治也来试一试</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">波莉跟着大家说个不停，房间里很热闹</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">好奇 → 惊讶 → 乐于尝试 → 快乐</td><td class="learn">愿意跟新宠物打招呼</td><td class="say">Hello, Polly.</td></tr><tr><td class="who">乔治</td><td class="mood">好奇 → 兴奋 → 跟着说 → 快乐</td><td class="learn">用简单词参与交流</td><td class="say">Hello.</td></tr><tr><td class="who">波莉</td><td class="mood">安静 → 模仿 → 热闹</td><td class="learn">模仿让交流变有趣</td><td class="say">Her name is Polly.</td></tr><tr><td class="who">猪爷爷</td><td class="mood">平静 → 得意介绍 → 快乐</td><td class="learn">用简单句说明特点</td><td class="say">She repeats everything you say.</td></tr><tr><td class="who">猪奶奶</td><td class="mood">热情 → 温柔介绍 → 快乐</td><td class="learn">让孩子亲近新宠物</td><td class="say">It&#x27;s a parrot.</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 10 分钟</h2><p>家长扮波莉鹦鹉，孩子说一句简单英语，家长原样重复并拍翅；互换角色再说一遍。</p>
+      <p class="lang">英文句型：Hello, Polly! Say hello to Polly.</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">小椅子</span><span class="mat">手偶或纸鸟</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">parrot</span><span class="w-ipa">/ˈpærət/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">鹦鹉</span><span class="w-ex">It&#x27;s a parrot.</span></div><div class="word L2"><div class="w1"><span class="w-en">repeat</span><span class="w-ipa">/rɪˈpiːt/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">重复</span><span class="w-ex">She repeats everything you say.</span></div><div class="word L2"><div class="w1"><span class="w-en">clever</span><span class="w-ipa">/ˈklevə/</span><span class="w-lv">L2</span><span class="w-pos">adj</span></div><span class="w-zh">聪明的</span><span class="w-ex">Polly is a very clever parrot.</span></div><div class="word L1"><div class="w1"><span class="w-en">hello</span><span class="w-ipa">/həˈləʊ/</span><span class="w-lv">L1</span><span class="w-pos">phrase</span></div><span class="w-zh">你好</span><span class="w-ex">Hello, Polly.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">She repeats everything you say.</p><p class="lz">她会重复你说的每一句话。</p><p class="lw">💡 repeats 是第三人称单数加 -s；everything you say 表示「你说的每句话」</p></div><div class="line"><p class="le">Her name is Polly.</p><p class="lz">她的名字叫波莉。</p><p class="lw">💡 介绍名字的常用句，孩子可以直接套用到自己和宠物身上</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">波莉是谁的新宠物？</span><span class="ae">（猪爷爷和猪奶奶的鹦鹉波莉）</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">波莉最会做什么？</span><span class="ae">（重复别人说的话）</span></div><div class="ask a-2"><span class="atag">判断</span><span class="aq">如果佩奇说“Hello”，波莉会怎么做？</span><span class="ae">（跟着说 Hello）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你有一只会重复说话的小鸟，你想先教它说什么？</span><span class="ae">（自由回答，如 Hello, Polly）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>parrot 重音在前面：PAR-rot。先拍手读 PAR，再轻读 rot，别拖成「帕瑞特」。</p></div><div class="tip"><span class="th">🌍 文化</span><p>英语里 parrot 常和 repeat 一起出现，学鸟说话是练短句的好机会。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子模仿大人说话是在练语音；轮流说短句，比催他“快说”更有效。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">parrot 是什么意思？</span><span class="qopts">✓ 鹦鹉　□ 小狗　□ 小猫</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">波莉有什么本领？</span><span class="qopts">✓ 重复别人说的话　□ 会做饭　□ 会画画</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">佩奇说 Hello 后，波莉最可能怎么做？</span><span class="qopts">✓ 也说 Hello　□ 马上睡觉　□ 跑出房子</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得波莉会做什么？用英语说一句：She repeats everything you say.</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt4">
+  <header>
+    <div class="date">第 5 天 · 2026-09-25 星期五</div>
+    <div class="dtype">🎨 创作日</div>
+  </header>
+  <h1><span class="epno">1-05</span>Hide and Seek <span class="en">Hide and Seek</span></h1>
+  <div class="chips"><span class="chip">捉迷藏</span><span class="chip">空间方位</span><span class="chip">轮流游戏</span><span class="chip">互相帮助</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>佩奇和乔治玩捉迷藏。佩奇藏得很好，乔治却总是一下子被找到，佩奇不想再和他玩。猪爸爸决定帮乔治躲起来，让游戏继续。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>适当的帮助能让每个孩子都参与进来</p>
+      <p class="kw">关键词：捉迷藏、帮助、公平</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">佩奇和乔治一起玩捉迷藏。</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">佩奇很会藏，乔治太容易被找到，佩奇不想继续玩。</span></li><li class="beat"><span class="bt">解决</span><span class="bd">猪爸爸帮乔治躲起来，游戏有了新办法。</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">投入 → 失落 → 开心</td><td class="learn">愿意让爸爸帮忙，把游戏继续下去</td><td class="say">Hide and seek!</td></tr><tr><td class="who">乔治</td><td class="mood">兴奋 → 着急 → 开心</td><td class="learn">接受爸爸的帮助，重新参与游戏</td><td class="say">Find me!</td></tr><tr><td class="who">猪爸爸</td><td class="mood">旁观 → 想办法 → 成功</td><td class="learn">用简单帮助让两个孩子继续玩</td><td class="say">Let me help.</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 8 分钟</h2><p>孩子数到五，家长躲到门后或沙发旁；孩子边找边说 Where are you? 找到后说 I found you! 交换角色，再让小玩偶藏一次。</p>
+      <p class="lang">英文句型：Where are you? I found you!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">小玩偶</span><span class="mat">软垫</span><span class="mat">眼罩（可选）</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">hide</span><span class="w-ipa">/haɪd/</span><span class="w-lv">L1</span><span class="w-pos">v</span></div><span class="w-zh">躲藏</span><span class="w-ex">Peppa and George are playing hide and seek.</span></div><div class="word L2"><div class="w1"><span class="w-en">seek</span><span class="w-ipa">/siːk/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">寻找</span><span class="w-ex">Peppa and George are playing hide and seek.</span></div><div class="word L1"><div class="w1"><span class="w-en">easy</span><span class="w-ipa">/ˈiːzi/</span><span class="w-lv">L1</span><span class="w-pos">adj</span></div><span class="w-zh">容易的</span><span class="w-ex">Peppa is very good at hiding but George is too easy to find so she doesn&#x27;t want to play with him any more.</span></div><div class="word L1"><div class="w1"><span class="w-en">find</span><span class="w-ipa">/faɪnd/</span><span class="w-lv">L1</span><span class="w-pos">v</span></div><span class="w-zh">找到</span><span class="w-ex">Peppa is very good at hiding but George is too easy to find so she doesn&#x27;t want to play with him any more.</span></div><div class="word L1"><div class="w1"><span class="w-en">helps</span><span class="w-ipa">/helps/</span><span class="w-lv">L1</span><span class="w-pos">v</span></div><span class="w-zh">帮助</span><span class="w-ex">So Daddy Pig helps hide.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Peppa and George are playing hide and seek.</p><p class="lz">佩奇和乔治正在玩捉迷藏。</p><p class="lw">💡 hide and seek 是游戏名，适合孩子整句记住。</p></div><div class="line"><p class="le">So Daddy Pig helps hide.</p><p class="lz">所以猪爸爸帮忙躲起来。</p><p class="lw">💡 help + 动词原形，表示帮忙做某事。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">佩奇一开始为什么不想和乔治继续玩？</span><span class="ae">（因为乔治太容易被找到。）</span></div><div class="ask a-1"><span class="atag">判断</span><span class="aq">猪爸爸帮乔治，是想让游戏停下来吗？</span><span class="ae">（不是，是想帮乔治继续玩。）</span></div><div class="ask a-2"><span class="atag">预测</span><span class="aq">如果乔治躲到沙发旁，佩奇可能会先去哪里找？</span><span class="ae">（沙发旁或房间里的安全角落。）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你和家人玩捉迷藏，你想躲在门后还是软垫旁？</span><span class="ae">（自由回答。）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>hide 的 /aɪ/ 要滑动，从 /a/ 滑到 /ɪ/；seek 里 ee 读长音 /iː/。</p></div><div class="tip"><span class="th">🌍 文化</span><p>Hide and seek 是欧美孩子常见游戏，找的人常先闭眼数到十。</p></div><div class="tip"><span class="th">🛡 安全</span><p>先约定只躲在自己房间的安全位置，不进衣柜、厨房和阳台。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">hide and seek 是什么意思？</span><span class="qopts">✓ 捉迷藏　□ 踢球　□ 画画</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">乔治为什么总被很快找到？</span><span class="qopts">✓ 他太容易被找到　□ 他藏到学校去了　□ 他一直睡觉</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">谁帮助乔治藏起来？</span><span class="qopts">✓ 猪爸爸　□ 猪妈妈　□ 乔治自己</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还会说 hide and seek 吗？想一想猪爸爸是怎样帮乔治的。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt5">
+  <header>
+    <div class="date">第 6 天 · 2026-09-26 星期六</div>
+    <div class="dtype">👨‍👩‍👧 家庭日</div>
+  </header>
+  <h1><span class="epno">1-06</span>The Playgroup <span class="en">The Playgroup</span></h1>
+  <div class="chips"><span class="chip">分享空间</span><span class="chip">同伴接纳</span><span class="chip">家庭关系</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>乔治要去佩奇的游戏小组，佩奇不想带他，觉得那是自己的地方。乔治到来后，她的朋友们都很喜欢他，还夸他很棒。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>自己的小天地，也可以欢迎家人加入</p>
+      <p class="kw">关键词：分享、接纳、弟弟</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">乔治要去佩奇的游戏小组，佩奇不想带他</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">佩奇觉得那是她自己的游戏小组</span></li><li class="beat"><span class="bt">转折</span><span class="bd">乔治到了以后，很快受到大家欢迎</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">大家都觉得乔治很棒</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">游戏小组里多了一个被欢迎的新成员</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">占有 → 紧张 → 惊讶 → 接纳</td><td class="learn">愿意让弟弟加入自己的小圈子</td><td class="say">It&#x27;s my playgroup after all.</td></tr><tr><td class="who">乔治</td><td class="mood">被带着去 → 有点陌生 → 被欢迎 → 开心</td><td class="learn">在新环境里自在表现</td><td class="say">Hi!</td></tr><tr><td class="who">佩奇的朋友们</td><td class="mood">好奇 → 惊喜 → 喜欢</td><td class="learn">发现新伙伴的优点</td><td class="say">He&#x27;s brilliant!</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 8 分钟</h2><p>摆三把小椅子当游戏小组。孩子拿佩奇玩偶说 It&#x27;s my playgroup.，再让乔治玩偶进门，全家说 He&#x27;s brilliant!，最后轮流介绍新成员。</p>
+      <p class="lang">英文句型：Welcome to the playgroup!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">小椅子</span><span class="mat">佩奇玩偶</span><span class="mat">乔治玩偶</span><span class="mat">其他小朋友玩偶</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">playgroup</span><span class="w-ipa">/ˈpleɪɡruːp/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">游戏小组；幼儿活动小组</span><span class="w-ex">George is going to Peppa&#x27;s playgroup but Peppa doesn&#x27;t want him to.</span></div><div class="word L2"><div class="w1"><span class="w-en">brilliant</span><span class="w-ipa">/ˈbrɪliənt/</span><span class="w-lv">L2</span><span class="w-pos">adj</span></div><span class="w-zh">很棒的；出色的</span><span class="w-ex">They think he&#x27;s &#x27;brilliant!&#x27;</span></div><div class="word L2"><div class="w1"><span class="w-en">arrives</span><span class="w-ipa">/əˈraɪvz/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">到达</span><span class="w-ex">When George arrives he&#x27;s a hit with all her friends.</span></div><div class="word L2"><div class="w1"><span class="w-en">after all</span><span class="w-ipa">/ˈɑːftər ɔːl/</span><span class="w-lv">L2</span><span class="w-pos">phrase</span></div><span class="w-zh">毕竟；终究</span><span class="w-ex">It&#x27;s her playgroup after all.</span></div><div class="word L3"><div class="w1"><span class="w-en">hit</span><span class="w-ipa">/hɪt/</span><span class="w-lv">L3</span><span class="w-pos">n</span></div><span class="w-zh">大受欢迎的人或事</span><span class="w-ex">When George arrives he&#x27;s a hit with all her friends.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">It&#x27;s my playgroup after all.</p><p class="lz">毕竟这是我的游戏小组。</p><p class="lw">💡 after all 放在句末，说明原因；正好对应佩奇一开始的想法</p></div><div class="line"><p class="le">They think he&#x27;s brilliant!</p><p class="lz">他们觉得他很棒！</p><p class="lw">💡 think 后面接完整句子，用来表达大家的看法</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">佩奇一开始为什么不想让乔治去游戏小组？</span><span class="ae">（她觉得那是自己的游戏小组）</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">乔治到来后，朋友们用什么词夸他？</span><span class="ae">（brilliant，很棒）</span></div><div class="ask a-2"><span class="atag">判断</span><span class="aq">如果弟弟或妹妹来到你的班级，你会怎样让他感觉受欢迎？</span><span class="ae">（介绍大家、递玩具、邀请加入）</span></div><div class="ask a-2"><span class="atag">情绪</span><span class="aq">看到大家都夸乔治，猜猜佩奇心里会怎样变化？</span><span class="ae">（从不高兴到慢慢接受）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>playgroup 重音在前面，先清楚读 PLAY，再轻读 group，别把两个音黏住。</p></div><div class="tip"><span class="th">🌍 文化</span><p>英国的 playgroup 常是小朋友固定聚会、一起活动的时段。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子不愿分享时，先说“这是你的”，再示范怎样欢迎新成员。</p></div><div class="tip"><span class="th">🛡 安全</span><p>小玩偶不要放进嘴里；摆椅子当教室时留出走路的地方。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">brilliant 在本集是什么意思？</span><span class="qopts">✓ 很棒的　□ 很困的　□ 很慢的</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">佩奇一开始想让乔治去她的游戏小组吗？</span><span class="qopts">□ 很想　✓ 不想　□ 不知道</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">朋友们见到乔治后是什么反应？</span><span class="qopts">□ 让他回家　□ 没有注意到他　✓ 觉得他很棒</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得佩奇一开始怎么说自己的游戏小组？试着说：It&#x27;s my playgroup.</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt6">
+  <header>
+    <div class="date">第 7 天 · 2026-09-27 星期日</div>
+    <div class="dtype">🔁 复习日</div>
+  </header>
+  <h1><span class="epno">1-07</span>Mummy Pig at Work <span class="en">Mummy Pig at Work</span></h1>
+  <div class="chips"><span class="chip">电脑与工作</span><span class="chip">规则边界</span><span class="chip">求助与修复</span><span class="chip">家庭分工</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>猪妈妈在电脑前工作，佩奇想帮忙。猪妈妈休息时让他们用电脑，但不允许玩游戏。佩奇和乔治试着玩 Happy Mrs. Chicken，电脑崩溃了，猪爸爸修好了电脑。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 紧张</h2><p>先问清规则，出错就找大人帮忙</p>
+      <p class="kw">关键词：规则、求助、家庭</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">猪妈妈忙着在电脑上工作，佩奇想帮忙</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">猪妈妈休息，让他们用电脑，但规定不能玩游戏</span></li><li class="beat"><span class="bt">转折</span><span class="bd">佩奇和乔治惦记着 Happy Mrs. Chicken 这个电脑游戏</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">他们试着玩电脑游戏，电脑突然崩溃了</span></li><li class="beat"><span class="bt">解决</span><span class="bd">猪爸爸来检查电脑，并把它修好了</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">电脑恢复使用，大家松了一口气</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">好奇 → 想帮忙 → 偷偷试玩 → 松了一口气</td><td class="learn">先问清电脑规则</td><td class="say">Peppa wants to help.</td></tr><tr><td class="who">乔治</td><td class="mood">跟着姐姐 → 想玩游戏 → 紧张 → 开心</td><td class="learn">电脑坏了要找大人</td><td class="say">Happy Mrs. Chicken!</td></tr><tr><td class="who">猪妈妈</td><td class="mood">忙碌 → 休息 → 立规矩 → 放心</td><td class="learn">让孩子参与但守住边界</td><td class="say">No games.</td></tr><tr><td class="who">猪爸爸</td><td class="mood">被求助 → 检查电脑 → 修好 → 轻松</td><td class="learn">用自己的本领帮家人</td><td class="say">Daddy can fix it.</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 8 分钟</h2><p>纸箱当电脑，孩子当小帮手。家长说 Mummy is working.，孩子摆纸键盘；说 No games.，孩子收起游戏卡。再假装电脑坏了，孩子喊 Daddy can fix it.</p>
+      <p class="lang">英文句型：Daddy can fix it.</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">纸箱</span><span class="mat">白纸</span><span class="mat">彩笔</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">computer</span><span class="w-ipa">/kəmˈpjuːtər/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">电脑</span><span class="w-ex">Mummy is busy working on her computer and Peppa wants to help.</span></div><div class="word L1"><div class="w1"><span class="w-en">help</span><span class="w-ipa">/help/</span><span class="w-lv">L1</span><span class="w-pos">v</span></div><span class="w-zh">帮忙</span><span class="w-ex">Mummy is busy working on her computer and Peppa wants to help.</span></div><div class="word L1"><div class="w1"><span class="w-en">games</span><span class="w-ipa">/ɡeɪmz/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">游戏（复数）</span><span class="w-ex">Mummy Pig takes a break and lets Peppa and George play on the computer, but they are not allowed to play games.</span></div><div class="word L2"><div class="w1"><span class="w-en">crashes</span><span class="w-ipa">/ˈkræʃɪz/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">崩溃；坏掉（第三人称单数）</span><span class="w-ex">Peppa and George try to play their computer game &quot;Happy Mrs. Chicken&quot; and the computer crashes.</span></div><div class="word L1"><div class="w1"><span class="w-en">fix</span><span class="w-ipa">/fɪks/</span><span class="w-lv">L1</span><span class="w-pos">v</span></div><span class="w-zh">修理</span><span class="w-ex">Luckily, Daddy can fix it.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Mummy is busy working on her computer and Peppa wants to help.</p><p class="lz">猪妈妈正忙着在电脑上工作，佩奇想帮忙。</p><p class="lw">💡 be busy + doing 表示“正在忙着做某事”，适合描述大人工作。</p></div><div class="line"><p class="le">No games.</p><p class="lz">不玩游戏。</p><p class="lw">💡 No + 名词复数，是孩子容易跟读的简短规则句。</p></div><div class="line"><p class="le">Luckily, Daddy can fix it.</p><p class="lz">幸运的是，猪爸爸能修好它。</p><p class="lw">💡 can + 动词原形，表示“能做某事”，结尾很有安全感。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">猪妈妈让他们用电脑时，规定不能做什么？</span><span class="ae">（不能玩游戏）</span></div><div class="ask a-1"><span class="atag">判断</span><span class="aq">电脑突然不动了，继续乱按还是请大人来看？为什么？</span><span class="ae">（请大人来看；乱按可能让电脑更坏）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果 Happy Mrs. Chicken 从屏幕里跳出来，你想请它先做什么？</span><span class="ae">（自由回答，如排队、唱一首歌）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>computer 重音在第二个音节：com-PU-ter。可拍三下，帮助孩子别漏掉 /pjuː/。</p></div><div class="tip"><span class="th">💡 育儿</span><p>先说清 can use 和 no games，再允许孩子试一试；规则比临场吼叫更有效。</p></div><div class="tip"><span class="th">🛡 安全</span><p>真电脑坏了要马上停手，找大人来看；不要让孩子自己拆机器。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">computer 是什么意思？</span><span class="qopts">✓ 电脑　□ 雨伞　□ 小鸡</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">猪妈妈让佩奇和乔治用电脑时，哪件事不可以做？</span><span class="qopts">□ 写完作业　✓ 玩游戏　□ 关掉电脑</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">电脑崩溃后，谁把它修好了？</span><span class="qopts">✓ 猪爸爸　□ 佩奇　□ 乔治</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得电脑坏掉后谁帮忙修好？用英语说出来。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt0">
+  <header>
+    <div class="date">第 8 天 · 2026-09-28 星期一</div>
+    <div class="dtype">📺 新剧日</div>
+  </header>
+  <h1><span class="epno">1-08</span>Piggy in the Middle <span class="en">Piggy in the Middle</span></h1>
+  <div class="chips"><span class="chip">接球练习</span><span class="chip">适度帮助</span><span class="chip">轮流参与</span><span class="chip">家庭游戏</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>乔治接不到球，猪妈妈提议玩“中间的小猪”帮他练习。猪爸爸把乔治举起来，让他更容易接球。佩奇觉得自己成了最小的小猪，猪妈妈也伸手帮她，大家一起把游戏玩下去。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 失落</h2><p>轮流得到合适的帮助，游戏才更好玩</p>
+      <p class="kw">关键词：接球、帮助、轮流</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">乔治接不到球，大家想让游戏继续</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">妈妈提议玩“中间的小猪”，爸爸把乔治举高帮助他</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">佩奇看着乔治被帮忙，觉得自己像最小的小猪</span></li><li class="beat"><span class="bt">解决</span><span class="bd">妈妈也给佩奇帮忙，让她有机会接球</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">全家继续玩接球，轮流站在中间</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">想参与 → 有点失落 → 开心</td><td class="learn">知道自己也需要被照顾</td><td class="say">I want to catch the ball!</td></tr><tr><td class="who">乔治</td><td class="mood">接不到球 → 被举高 → 开心</td><td class="learn">练习接球</td><td class="say">Ball!</td></tr><tr><td class="who">猪妈妈</td><td class="mood">耐心安排 → 观察孩子 → 继续陪伴</td><td class="learn">让每个孩子都有机会</td><td class="say">Try again, George.</td></tr><tr><td class="who">猪爸爸</td><td class="mood">帮忙举高 → 参与游戏 → 开心</td><td class="learn">用陪伴降低难度</td><td class="say">I can lift you up.</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 8 分钟</h2><p>把小猪玩偶放在中间，宝宝站中间接软球；接不到时，家长把球递近一点，说 Catch the ball! 再轮流换人。</p>
+      <p class="lang">英文句型：Catch the ball!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">软球</span><span class="mat">小猪玩偶</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">ball</span><span class="w-ipa">/bɔːl/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">球</span><span class="w-ex">George can&#x27;t catch the ball so Mummy suggests they play &#x27;Piggy in the Middle&#x27; to help him learn.</span></div><div class="word L1"><div class="w1"><span class="w-en">catch</span><span class="w-ipa">/kætʃ/</span><span class="w-lv">L1</span><span class="w-pos">v</span></div><span class="w-zh">接住；抓住</span><span class="w-ex">George can&#x27;t catch the ball so Mummy suggests they play &#x27;Piggy in the Middle&#x27; to help him learn.</span></div><div class="word L1"><div class="w1"><span class="w-en">middle</span><span class="w-ipa">/ˈmɪdl/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">中间</span><span class="w-ex">George can&#x27;t catch the ball so Mummy suggests they play &#x27;Piggy in the Middle&#x27; to help him learn.</span></div><div class="word L1"><div class="w1"><span class="w-en">piggy</span><span class="w-ipa">/ˈpɪɡi/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">小猪</span><span class="w-ex">When Daddy Pig lifts George up, Peppa feels like the littlest piggy, but Mummy soon gives her a helping hand.</span></div><div class="word L2"><div class="w1"><span class="w-en">littlest</span><span class="w-ipa">/ˈlɪtlɪst/</span><span class="w-lv">L2</span><span class="w-pos">adj</span></div><span class="w-zh">最小的</span><span class="w-ex">When Daddy Pig lifts George up, Peppa feels like the littlest piggy, but Mummy soon gives her a helping hand.</span></div><div class="word L2"><div class="w1"><span class="w-en">lifts</span><span class="w-ipa">/lɪfts/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">举起</span><span class="w-ex">When Daddy Pig lifts George up, Peppa feels like the littlest piggy, but Mummy soon gives her a helping hand.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">George can&#x27;t catch the ball.</p><p class="lz">乔治接不到球。</p><p class="lw">💡 can&#x27;t + 动词原形，说暂时做不到某事，正好对应乔治接不到球。</p></div><div class="line"><p class="le">Catch the ball!</p><p class="lz">接住球！</p><p class="lw">💡 祈使句直接发出游戏指令，接球时孩子最容易跟读。</p></div><div class="line"><p class="le">Peppa feels like the littlest piggy.</p><p class="lz">佩奇觉得自己像最小的小猪。</p><p class="lw">💡 feel like 用来表达“感觉自己像……”，适合说出小心思。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">谁站在中间接球时遇到了困难？</span><span class="ae">（乔治）</span></div><div class="ask a-1"><span class="atag">判断</span><span class="aq">乔治被举高以后，接球发生了什么变化？</span><span class="ae">（更容易接到球）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你是中间的小猪，你想让家人怎样帮你？</span><span class="ae">（自由回答，如站近一点、慢慢传球）</span></div><div class="ask a-2"><span class="atag">预测</span><span class="aq">妈妈也来帮佩奇以后，你预测游戏会怎样？</span><span class="ae">（大家继续玩接球）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>ball 的 /ɔː/ 要圆唇，别读成“包”；catch 结尾 /tʃ/ 像轻轻“吃”。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子接不到时，先把距离缩短、速度放慢，让他体验成功再增加难度。</p></div><div class="tip"><span class="th">🛡 安全</span><p>举高孩子或玩偶时要稳稳托住，软球游戏保持距离，别对着脸扔。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">catch 是什么意思？</span><span class="qopts">✓ 接住　□ 睡觉　□ 画画</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">乔治一开始接球遇到什么困难？</span><span class="qopts">□ 不想玩球　✓ 接不到球　□ 球不见了</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">佩奇觉得自己像谁？</span><span class="qopts">□ 猪爸爸　✓ 最小的小猪　□ 猪妈妈</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 看到球时，你会说哪句英语？试试说 Catch the ball!</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt1">
+  <header>
+    <div class="date">第 9 天 · 2026-09-29 星期二</div>
+    <div class="dtype">🗣 台词日</div>
+  </header>
+  <h1><span class="epno">1-09</span>Daddy Loses His Glasses <span class="en">Daddy Loses His Glasses</span></h1>
+  <div class="chips"><span class="chip">眼镜</span><span class="chip">寻找</span><span class="chip">家庭合作</span><span class="chip">观察</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>猪爸爸把眼镜弄丢了，没有眼镜他几乎什么也做不了。佩奇和乔治陪他一起找，找遍各处，可还是找不到。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 紧张</h2><p>东西丢了先别慌，家人一起想办法。</p>
+      <p class="kw">关键词：眼镜、寻找、家人</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">猪爸爸发现眼镜不见了，没眼镜很不方便。</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">佩奇和乔治一起帮爸爸找眼镜。</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">他们到处找，眼镜还是没找到。</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">眼镜还没找到，寻找继续。</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">猪爸爸</td><td class="mood">发现丢了 → 看不清 → 着急 → 感谢帮忙</td><td class="learn">把眼镜放回固定的地方</td><td class="say">Where are my glasses?</td></tr><tr><td class="who">佩奇</td><td class="mood">好奇 → 认真 → 鼓励爸爸</td><td class="learn">遇到问题可以一起解决</td><td class="say">Let&#x27;s look for them.</td></tr><tr><td class="who">乔治</td><td class="mood">跟着找 → 东看西看 → 开心参与</td><td class="learn">学会用眼睛找东西</td><td class="say">Glasses!</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 8 分钟</h2><p>家长用纸做一副眼镜，藏在桌子、椅子或书旁。孩子拿小纸筒当望远镜，边找边说 Where are my glasses? 找到后全家说 Here they are! 再换人藏。</p>
+      <p class="lang">英文句型：Where are my glasses? Here they are!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">纸眼镜</span><span class="mat">小纸筒</span><span class="mat">桌椅或书</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">glasses</span><span class="w-ipa">/ˈɡlɑːsɪz/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">眼镜</span><span class="w-ex">Daddy loses his glasses and is completely helpless without them.</span></div><div class="word L2"><div class="w1"><span class="w-en">loses</span><span class="w-ipa">/ˈluːzɪz/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">弄丢；失去（第三人称单数）</span><span class="w-ex">Daddy loses his glasses and is completely helpless without them.</span></div><div class="word L3"><div class="w1"><span class="w-en">helpless</span><span class="w-ipa">/ˈhelpləs/</span><span class="w-lv">L3</span><span class="w-pos">adj</span></div><span class="w-zh">无助的</span><span class="w-ex">Daddy loses his glasses and is completely helpless without them.</span></div><div class="word L1"><div class="w1"><span class="w-en">look for</span><span class="w-ipa">/lʊk fɔː(r)/</span><span class="w-lv">L1</span><span class="w-pos">phrase</span></div><span class="w-zh">寻找</span><span class="w-ex">Peppa and George help him to look for them.</span></div><div class="word L2"><div class="w1"><span class="w-en">search</span><span class="w-ipa">/sɜːtʃ/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">搜寻；搜索</span><span class="w-ex">They search everywhere but can&#x27;t find them.</span></div><div class="word L2"><div class="w1"><span class="w-en">everywhere</span><span class="w-ipa">/ˈevriweə(r)/</span><span class="w-lv">L2</span><span class="w-pos">adv</span></div><span class="w-zh">到处</span><span class="w-ex">They search everywhere but can&#x27;t find them.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Where are my glasses?</p><p class="lz">我的眼镜在哪里？</p><p class="lw">💡 找东西时先问在哪里，句子短又好用。</p></div><div class="line"><p class="le">Let&#x27;s look for them.</p><p class="lz">我们一起找找吧。</p><p class="lw">💡 Let&#x27;s + 动词原形，邀请家人一起行动。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">猪爸爸找不到的是什么？</span><span class="ae">（眼镜）</span></div><div class="ask a-1"><span class="atag">判断</span><span class="aq">没有眼镜，猪爸爸看东西会怎样？</span><span class="ae">（看不清，很不方便）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果眼镜会说话，它会对猪爸爸说什么？</span><span class="ae">（自由回答，如我在这里）</span></div><div class="ask a-2"><span class="atag">联系生活</span><span class="aq">你家里什么东西要固定放好，才不会找不到？</span><span class="ae">（钥匙、眼镜、水杯等）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>glasses 慢读成 glass-es，再连起来，注意结尾 /ɪz/ 别丢。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子找东西时，先给“桌上、椅下”这类小提示，别马上替他找。</p></div><div class="tip"><span class="th">🛡 安全</span><p>小纸筒只看不跑，找东西时慢慢走，别撞到桌角。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">glasses 是什么意思？</span><span class="qopts">✓ 眼镜　□ 靴子　□ 雨伞</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">猪爸爸找不到的是什么？</span><span class="qopts">✓ 眼镜　□ 帽子　□ 水杯</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">没有眼镜，猪爸爸会怎样？</span><span class="qopts">✓ 看不清　□ 更高兴　□ 跑得更快</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得猪爸爸丢了什么？用英语说一个词。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt2">
+  <header>
+    <div class="date">第 10 天 · 2026-09-30 星期三</div>
+    <div class="dtype">🔤 单词日</div>
+  </header>
+  <h1><span class="epno">1-10</span>Gardening <span class="en">Gardening</span></h1>
+  <div class="chips"><span class="chip">花园劳动</span><span class="chip">植物生长</span><span class="chip">耐心等待</span><span class="chip">好奇心</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>佩奇和乔治在花园帮猪爷爷做事。猪爷爷告诉他们，很多东西都从一颗小种子长出来。大家一起种下草莓树，但种子要很久才会长大。乔治听后，也想种一种更特别的东西。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>照顾小种子，需要耐心等待</p>
+      <p class="kw">关键词：种子、耐心、花园</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">佩奇和乔治来到花园，帮猪爷爷做事</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">猪爷爷说很多东西都从小种子长出来</span></li><li class="beat"><span class="bt">转折</span><span class="bd">大家一起种下一棵草莓树</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">种子不会马上长大，需要等很久</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">乔治想种一种更不一样的东西</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">好奇 → 惊讶 → 期待</td><td class="learn">明白了种子能长出植物</td><td class="say">Everything grew from a tiny seed.</td></tr><tr><td class="who">乔治</td><td class="mood">好奇 → 等待 → 更好奇</td><td class="learn">想试更特别的植物</td><td class="say">I want to grow something unusual!</td></tr><tr><td class="who">猪爷爷</td><td class="mood">耐心 → 温和讲解 → 鼓励尝试</td><td class="learn">用种子激发孩子的好奇心</td><td class="say">It takes a long time for the seed to grow.</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 10 分钟</h2><p>用透明杯装湿纸巾，孩子放一粒绿豆说 seed，喷水说 grow。每天看一次，画下小芽，说 It grew!</p>
+      <p class="lang">英文句型：Seed, water, grow!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">透明杯</span><span class="mat">湿纸巾</span><span class="mat">绿豆</span><span class="mat">小喷壶</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">garden</span><span class="w-ipa">/ˈɡɑːdn/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">花园</span><span class="w-ex">Peppa and George help Grandpa in the garden.</span></div><div class="word L1"><div class="w1"><span class="w-en">seed</span><span class="w-ipa">/siːd/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">种子</span><span class="w-ex">Peppa and George are fascinated when Grandpa Pig tells them that everything grew from a tiny seed.</span></div><div class="word L1"><div class="w1"><span class="w-en">grow</span><span class="w-ipa">/ɡrəʊ/</span><span class="w-lv">L1</span><span class="w-pos">v</span></div><span class="w-zh">生长；种植</span><span class="w-ex">George wants to grow something more unusual!</span></div><div class="word L1"><div class="w1"><span class="w-en">plant</span><span class="w-ipa">/plɑːnt/</span><span class="w-lv">L1</span><span class="w-pos">v</span></div><span class="w-zh">种下</span><span class="w-ex">Peppa and the others plant a strawberry tree, but it takes a long time for the seed to grow.</span></div><div class="word L2"><div class="w1"><span class="w-en">strawberry</span><span class="w-ipa">/ˈstrɔːbəri/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">草莓</span><span class="w-ex">Peppa and the others plant a strawberry tree, but it takes a long time for the seed to grow.</span></div><div class="word L3"><div class="w1"><span class="w-en">unusual</span><span class="w-ipa">/ʌnˈjuːʒuəl/</span><span class="w-lv">L3</span><span class="w-pos">adj</span></div><span class="w-zh">不寻常的；特别的</span><span class="w-ex">George wants to grow something more unusual!</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Everything grew from a tiny seed.</p><p class="lz">每样东西都是从一颗小种子长出来的。</p><p class="lw">💡  grow from 表示「从……长出来」，帮助孩子理解植物来源</p></div><div class="line"><p class="le">It takes a long time for the seed to grow.</p><p class="lz">种子要很久才会长大。</p><p class="lw">💡 It takes + 时间 + for ... to do，适合表达等待和过程</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">猪爷爷说，很多东西最早来自什么？</span><span class="ae">（一颗小种子）</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">佩奇和乔治一起种下了什么树？</span><span class="ae">（草莓树）</span></div><div class="ask a-2"><span class="atag">预测</span><span class="aq">如果今天种下种子，明天会马上变成大树吗？</span><span class="ae">（不会，要慢慢长）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你有一颗特别种子，你希望它长出什么？</span><span class="ae">（自由回答）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>seed 的 /iː/ 要拉长，和 sit 分开；grow 的 /ɡr/ 连在一起，别读成“glow”。</p></div><div class="tip"><span class="th">🌍 文化</span><p>英国孩子常在幼儿园种豆子或向日葵，再用观察日记记录变化。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子急着看结果时，可以说“先照顾，再等待”，把耐心变成每天的小任务。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">seed 是什么意思？</span><span class="qopts">✓ 种子　□ 树叶　□ 花盆</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">佩奇和乔治在花园里帮谁？</span><span class="qopts">✓ 猪爷爷　□ 猪爸爸的朋友　□ 老师</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">草莓树种下后会马上长出来吗？</span><span class="qopts">✓ 不会，要等很久　□ 会，马上长出来　□ 只要等一小时</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得猪爷爷说小种子能长成什么？用英语说 seed 或 grow。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt3">
+  <header>
+    <div class="date">第 11 天 · 2026-10-01 星期四</div>
+    <div class="dtype">✋ 动手日</div>
+  </header>
+  <h1><span class="epno">1-11</span>Hiccups <span class="en">Hiccups</span></h1>
+  <div class="chips"><span class="chip">吃饭习惯</span><span class="chip">身体反应</span><span class="chip">同伴帮助</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>乔治吃早餐太快，开始打嗝。佩奇一开始觉得好笑，后来打嗝影响了他们的游戏，于是佩奇决定用自己的特别办法帮乔治止嗝。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>吃得太急会不舒服，朋友有困难时要帮忙</p>
+      <p class="kw">关键词：早餐、打嗝、帮助</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">乔治吃早餐太快，开始打嗝。</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">佩奇起初觉得好笑，但打嗝开始影响游戏。</span></li><li class="beat"><span class="bt">解决</span><span class="bd">佩奇决定用自己的特别办法帮乔治止嗝。</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">乔治</td><td class="mood">吃得太急 → 不停打嗝 → 被帮助</td><td class="learn">吃饭要慢一点</td><td class="say">Hic! Hic!</td></tr><tr><td class="who">佩奇</td><td class="mood">觉得好笑 → 游戏被打扰 → 想办法帮忙</td><td class="learn">朋友不舒服时要关心和帮忙</td><td class="say">I can help you, George.</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 6 分钟</h2><p>用玩具小勺给小猪玩偶喂“早餐”，家长说 Eat slowly. 孩子让玩偶打嗝：Hic! Hic! 再拍玩偶的背说 Breathe, George. 互换角色。</p>
+      <p class="lang">英文句型：Eat slowly. Breathe, George.</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">玩具小勺</span><span class="mat">小猪玩偶</span><span class="mat">纸杯或积木</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">hiccups</span><span class="w-ipa">/ˈhɪkʌps/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">打嗝</span><span class="w-ex">George eats his breakfast too quickly and gets hiccups.</span></div><div class="word L1"><div class="w1"><span class="w-en">breakfast</span><span class="w-ipa">/ˈbrekfəst/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">早餐</span><span class="w-ex">George eats his breakfast too quickly and gets hiccups.</span></div><div class="word L2"><div class="w1"><span class="w-en">quickly</span><span class="w-ipa">/ˈkwɪkli/</span><span class="w-lv">L2</span><span class="w-pos">adv</span></div><span class="w-zh">快速地</span><span class="w-ex">George eats his breakfast too quickly and gets hiccups.</span></div><div class="word L1"><div class="w1"><span class="w-en">funny</span><span class="w-ipa">/ˈfʌni/</span><span class="w-lv">L1</span><span class="w-pos">adj</span></div><span class="w-zh">好笑的</span><span class="w-ex">Peppa thinks it&#x27;s very funny at first, but when George&#x27;s hiccups start to spoil their game, Peppa decides that she should cure him in her own special way.</span></div><div class="word L2"><div class="w1"><span class="w-en">cure</span><span class="w-ipa">/kjʊr/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">治好；使停止</span><span class="w-ex">Peppa thinks it&#x27;s very funny at first, but when George&#x27;s hiccups start to spoil their game, Peppa decides that she should cure him in her own special way.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">George gets hiccups.</p><p class="lz">乔治打嗝了。</p><p class="lw">💡 get + 名词，表示出现了某种身体状态，简单好模仿</p></div><div class="line"><p class="le">I can help you, George.</p><p class="lz">我可以帮你，乔治。</p><p class="lw">💡 can + 动词原形，表达自己愿意帮忙</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">乔治为什么会打嗝？</span><span class="ae">（他吃早餐太快了）</span></div><div class="ask a-1"><span class="atag">判断</span><span class="aq">打嗝影响游戏时，佩奇还觉得好笑吗？</span><span class="ae">（不觉得了，她开始想办法帮乔治）</span></div><div class="ask a-2"><span class="atag">联系生活</span><span class="aq">你打嗝或肚子不舒服时，会告诉谁？</span><span class="ae">（自由回答，如爸爸妈妈）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你是佩奇，你会用什么好玩的方法帮乔治？</span><span class="ae">（自由回答）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>hiccups 读 /ˈhɪkʌps/，两个音节很短，别拖成“嘿卡普斯”。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子吃得太急时，提醒 Eat slowly，比催 Eat up 更温柔。</p></div><div class="tip"><span class="th">🛡 安全</span><p>真打嗝时别让孩子边吃边笑，先停下、慢慢呼吸，不舒服就找大人。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">乔治为什么会打嗝？</span><span class="qopts">✓ 吃早餐太快　□ 睡得太晚　□ 跑得太慢</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">hiccups 是什么意思？</span><span class="qopts">✓ 打嗝　□ 打喷嚏　□ 咳嗽</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">佩奇一开始觉得乔治打嗝怎样？</span><span class="qopts">✓ 很好笑　□ 很可怕　□ 很无聊</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得乔治为什么打嗝？用英语说 breakfast 和 hiccups。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt4">
+  <header>
+    <div class="date">第 12 天 · 2026-10-02 星期五</div>
+    <div class="dtype">🎨 创作日</div>
+  </header>
+  <h1><span class="epno">1-12</span>Bicycles <span class="en">Bicycles</span></h1>
+  <div class="chips"><span class="chip">自行车与三轮车</span><span class="chip">辅助轮</span><span class="chip">安全骑行</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>佩奇和乔治在好天气里骑自行车，猪爸爸在院子里欣赏获奖南瓜。伙伴们都骑着自行车，佩奇笑乔治骑三轮车，别人指出她还需要辅助轮。佩奇决心不用辅助轮骑，结果撞上了南瓜。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 骄傲</h2><p>敢挑战，也要先练稳</p>
+      <p class="kw">关键词：骑车、挑战、安全</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">佩奇和乔治决定骑自行车，猪爸爸在看获奖南瓜</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">伙伴们都在骑自行车，大家玩得很热闹</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">佩奇笑乔治骑三轮车，别人提醒她还要辅助轮</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">佩奇想不用辅助轮骑，却不小心撞上了南瓜</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">骑车挑战停下，大家看向被撞坏的南瓜</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">得意 → 不服气 → 紧张 → 后悔</td><td class="learn">知道挑战需要练习</td><td class="say">I can ride my bicycle without stabilisers!</td></tr><tr><td class="who">乔治</td><td class="mood">开心 → 被笑 → 跟着看</td><td class="learn">三轮车也很好玩</td><td class="say">Tricycle!</td></tr><tr><td class="who">猪爸爸</td><td class="mood">欣赏 → 提醒 → 惊讶</td><td class="learn">南瓜也要放安全</td><td class="say">Be careful!</td></tr><tr><td class="who">伙伴们</td><td class="mood">一起骑 → 观察 → 提醒</td><td class="learn">提醒别人也要友善</td><td class="say">Peppa needs stabilisers!</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 10 分钟</h2><p>地上贴一条直线当车道。孩子推佩奇玩偶说 ride a bicycle，推乔治玩偶说 tricycle，再把纸圈辅助轮贴到佩奇车上；最后轻碰纸南瓜说 smash into the pumpkin，全家喊 Be careful!</p>
+      <p class="lang">英文句型：Be careful! I can ride my bicycle without stabilisers!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">小猪玩偶</span><span class="mat">纸圈</span><span class="mat">纸南瓜</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">bicycles</span><span class="w-ipa">/ˈbaɪsɪklz/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">自行车（复数）</span><span class="w-ex">Peppa&#x27;s friends are all riding bicycles.</span></div><div class="word L1"><div class="w1"><span class="w-en">ride</span><span class="w-ipa">/raɪd/</span><span class="w-lv">L1</span><span class="w-pos">v</span></div><span class="w-zh">骑；乘坐</span><span class="w-ex">Peppa Pig and George decide it is a great day to go and ride bicycles while Daddy Pig is admiring a prize-winning pumpkin he has.</span></div><div class="word L1"><div class="w1"><span class="w-en">pumpkin</span><span class="w-ipa">/ˈpʌmpkɪn/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">南瓜</span><span class="w-ex">Peppa is determined to learn to cycle without them, however, Peppa accidentally smashes into the pumpkin!</span></div><div class="word L2"><div class="w1"><span class="w-en">tricycle</span><span class="w-ipa">/ˈtraɪsɪkl/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">三轮车</span><span class="w-ex">When Peppa teases George about having a tricycle, the others point out that Peppa still needs stabilisers.</span></div><div class="word L3"><div class="w1"><span class="w-en">stabilisers</span><span class="w-ipa">/ˈsteɪbəlaɪzəz/</span><span class="w-lv">L3</span><span class="w-pos">n</span></div><span class="w-zh">辅助轮（英式）</span><span class="w-ex">When Peppa teases George about having a tricycle, the others point out that Peppa still needs stabilisers.</span></div><div class="word L3"><div class="w1"><span class="w-en">smashes</span><span class="w-ipa">/ˈsmæʃɪz/</span><span class="w-lv">L3</span><span class="w-pos">v</span></div><span class="w-zh">撞坏；砸碎</span><span class="w-ex">Peppa is determined to learn to cycle without them, however, Peppa accidentally smashes into the pumpkin!</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">I can ride my bicycle without stabilisers.</p><p class="lz">我不用辅助轮也能骑自行车。</p><p class="lw">💡 can + 动词原形，表示会做某件事；without 表示不用。</p></div><div class="line"><p class="le">Be careful!</p><p class="lz">小心！</p><p class="lw">💡 祈使句，骑行前最实用的提醒。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">猪爸爸在院子里欣赏什么？</span><span class="ae">（获奖南瓜）</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">朋友们提醒佩奇，她还需要什么？</span><span class="ae">（辅助轮）</span></div><div class="ask a-2"><span class="atag">判断</span><span class="aq">佩奇想马上不用辅助轮，这样做稳不稳？为什么？</span><span class="ae">（不太稳，要先练习并注意安全）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你会骑得更稳，你想骑去看看哪一处风景？</span><span class="ae">（自由回答）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>bicycle 重音在第一音节 BY-ci-cle，孩子可拍一下手读 BY。</p></div><div class="tip"><span class="th">🌍 文化</span><p>stabilisers 是英式说法，美式常说 training wheels，都是辅助轮。</p></div><div class="tip"><span class="th">🛡 安全</span><p>真实骑行要戴头盔，在空旷处慢练；辅助轮是保护，不是丢脸。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子想证明自己时，先肯定勇气，再约定练习场地和慢速规则。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">tricycle 是什么意思？</span><span class="qopts">✓ 三轮车　□ 南瓜　□ 辅助轮</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">佩奇撞到了什么？</span><span class="qopts">✓ 猪爸爸的南瓜　□ 乔治的三轮车　□ 朋友的自行车</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">骑自行车前，哪种做法更安全？</span><span class="qopts">✓ 戴头盔并在安全地方练习　□ 闭眼快骑　□ 贴着南瓜骑</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 佩奇为什么想不用辅助轮？试着说一句：I can ride my bicycle without stabilisers.</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt5">
+  <header>
+    <div class="date">第 13 天 · 2026-10-03 星期六</div>
+    <div class="dtype">👨‍👩‍👧 家庭日</div>
+  </header>
+  <h1><span class="epno">1-13</span>Secrets <span class="en">Secrets</span></h1>
+  <div class="chips"><span class="chip">秘密与隐私</span><span class="chip">尊重边界</span><span class="chip">好奇心</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>猪妈妈给佩奇做了一个可以放秘密东西的盒子。乔治想知道里面有什么，佩奇不说，乔治很难过。后来乔治也有了自己的盒子，佩奇猜不出来，就觉得秘密没那么有趣了。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 失落</h2><p>每个人都有小秘密，别人不说时要学会尊重</p>
+      <p class="kw">关键词：秘密、尊重、好奇心</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">猪妈妈给佩奇做了一个放秘密东西的盒子</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">乔治想知道盒子里有什么，佩奇不告诉他，乔治很难过</span></li><li class="beat"><span class="bt">转折</span><span class="bd">乔治也有了自己的盒子，轮到佩奇来猜</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">佩奇猜不出乔治的秘密，觉得秘密没那么有趣了</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">兴奋 → 保密 → 好奇 → 失落</td><td class="learn">猜不到时也要尊重别人的秘密</td><td class="say">It&#x27;s a secret!</td></tr><tr><td class="who">乔治</td><td class="mood">好奇 → 难过 → 满足</td><td class="learn">自己也可以有一个秘密盒子</td><td class="say">What&#x27;s in the box?</td></tr><tr><td class="who">猪妈妈</td><td class="mood">温柔 → 平静</td><td class="learn">用盒子帮孩子理解秘密</td><td class="say">A box for your secret things.</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 8 分钟</h2><p>准备两个小盒和两张纸。孩子把一张小贴纸放进盒子，家长猜；再互换。家长问 What&#x27;s in the box? 孩子答 It&#x27;s a secret!</p>
+      <p class="lang">英文句型：What&#x27;s in the box? It&#x27;s a secret!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">小盒子</span><span class="mat">小贴纸</span><span class="mat">小纸条</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L2"><div class="w1"><span class="w-en">secret</span><span class="w-ipa">/ˈsiːkrət/</span><span class="w-lv">L2</span><span class="w-pos">adj</span></div><span class="w-zh">秘密的；秘密</span><span class="w-ex">Mummy Pig makes Peppa box to put secret things in.</span></div><div class="word L1"><div class="w1"><span class="w-en">box</span><span class="w-ipa">/bɒks/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">盒子</span><span class="w-ex">Mummy Pig makes Peppa box to put secret things in.</span></div><div class="word L1"><div class="w1"><span class="w-en">sad</span><span class="w-ipa">/sæd/</span><span class="w-lv">L1</span><span class="w-pos">adj</span></div><span class="w-zh">难过的</span><span class="w-ex">George is sad because Peppa won&#x27;t tell him what&#x27;s in the box.</span></div><div class="word L1"><div class="w1"><span class="w-en">tell</span><span class="w-ipa">/tel/</span><span class="w-lv">L1</span><span class="w-pos">v</span></div><span class="w-zh">告诉</span><span class="w-ex">George is sad because Peppa won&#x27;t tell him what&#x27;s in the box.</span></div><div class="word L2"><div class="w1"><span class="w-en">guess</span><span class="w-ipa">/ges/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">猜</span><span class="w-ex">When George gets his own box, and Peppa can&#x27;t guess what&#x27;s inside, she decides she doesn&#x27;t like secrets much.</span></div><div class="word L2"><div class="w1"><span class="w-en">inside</span><span class="w-ipa">/ˌɪnˈsaɪd/</span><span class="w-lv">L2</span><span class="w-pos">adv</span></div><span class="w-zh">在里面</span><span class="w-ex">When George gets his own box, and Peppa can&#x27;t guess what&#x27;s inside, she decides she doesn&#x27;t like secrets much.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">What&#x27;s in the box?</p><p class="lz">盒子里有什么？</p><p class="lw">💡 问盒子里有什么，正好配合秘密盒子的故事</p></div><div class="line"><p class="le">Peppa can&#x27;t guess what&#x27;s inside.</p><p class="lz">佩奇猜不出里面是什么。</p><p class="lw">💡 can&#x27;t + 动词原形，表达「不能、猜不到」</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">猪妈妈给佩奇做了什么盒子？</span><span class="ae">（放秘密东西的盒子）</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">乔治一开始为什么难过？</span><span class="ae">（佩奇不告诉他盒子里有什么）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你也有一个秘密盒子，你想放哪三样小东西？</span><span class="ae">（自由回答）</span></div><div class="ask a-2"><span class="atag">判断</span><span class="aq">别人不愿意说秘密时，我们应该一直追问吗？</span><span class="ae">（不应该，要尊重别人）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>secret 重音在前面，可读成 SEE-krət；box 的 x 读 /ks/。</p></div><div class="tip"><span class="th">🌍 文化</span><p>英文里 It&#x27;s a secret! 常用来卖关子，不一定是真的拒绝你。</p></div><div class="tip"><span class="th">💡 育儿</span><p>别偷看孩子的盒子；先示范尊重边界，孩子才更容易学会不追问别人。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">secret 在这里最接近什么意思？</span><span class="qopts">✓ 秘密　□ 玩具　□ 雨伞</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">谁做了一个放秘密东西的盒子？</span><span class="qopts">□ 乔治　✓ 猪妈妈　□ 猪爸爸</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">佩奇猜不出乔治盒子里有什么后，她怎么想？</span><span class="qopts">□ 更想一直保密　✓ 觉得秘密不太有趣了　□ 想把盒子送人</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得佩奇为什么不告诉乔治盒子里有什么？用英语说 What&#x27;s in the box?</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt6">
+  <header>
+    <div class="date">第 14 天 · 2026-10-04 星期日</div>
+    <div class="dtype">🔁 复习日</div>
+  </header>
+  <h1><span class="epno">1-14</span>Flying a Kite <span class="en">Flying a Kite</span></h1>
+  <div class="chips"><span class="chip">放风筝</span><span class="chip">公园活动</span><span class="chip">家庭合作</span><span class="chip">安全边界</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>佩奇一家在公园放风筝。风筝缠在泥坑旁的大树上，猪妈妈不想让佩奇和乔治弄脏。猪爸爸去取风筝时掉进泥坑，泥水溅到大家身上。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>遇到问题别慌，家人一起想办法</p>
+      <p class="kw">关键词：风筝、合作、安全</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">佩奇、乔治、猪妈妈和猪爸爸在公园放风筝。</span></li><li class="beat"><span class="bt">转折</span><span class="bd">风筝缠在泥坑旁的大树上。</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">猪妈妈不想让佩奇和乔治弄脏。</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">猪爸爸掉进泥坑，泥水溅到大家身上。</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">好奇 → 兴奋 → 着急 → 快乐</td><td class="learn">学会等大人处理树上的风筝</td><td class="say">Let&#x27;s fly the kite!</td></tr><tr><td class="who">乔治</td><td class="mood">兴奋 → 好奇 → 快乐</td><td class="learn">学会看家人怎么处理问题</td><td class="say">Kite! Kite!</td></tr><tr><td class="who">猪妈妈</td><td class="mood">平静 → 担心 → 无奈又快乐</td><td class="learn">先提醒孩子注意安全</td><td class="say">Be careful near the tree.</td></tr><tr><td class="who">猪爸爸</td><td class="mood">有信心 → 滑稽 → 快乐</td><td class="learn">用行动帮忙取风筝</td><td class="say">I&#x27;ll get the kite down.</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 8 分钟</h2><p>围巾当风筝尾巴，椅子当大树。孩子把纸风筝抛到椅背上，说 The kite is in the tree. 家长取下风筝，再把软垫当泥坑，绕开走。</p>
+      <p class="lang">英文句型：The kite is in the tree.</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">纸风筝或手帕</span><span class="mat">围巾</span><span class="mat">小椅子</span><span class="mat">软垫</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">kite</span><span class="w-ipa">/kaɪt/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">风筝</span><span class="w-ex">Peppa, George, Mummy and Daddy are flying a kite in the park.</span></div><div class="word L1"><div class="w1"><span class="w-en">park</span><span class="w-ipa">/pɑːk/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">公园</span><span class="w-ex">Peppa, George, Mummy and Daddy are flying a kite in the park.</span></div><div class="word L2"><div class="w1"><span class="w-en">tangled</span><span class="w-ipa">/ˈtæŋɡld/</span><span class="w-lv">L2</span><span class="w-pos">adj</span></div><span class="w-zh">缠住的；打结的</span><span class="w-ex">It gets tangled in a tree beside a big muddy puddle.</span></div><div class="word L1"><div class="w1"><span class="w-en">tree</span><span class="w-ipa">/triː/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">树</span><span class="w-ex">It gets tangled in a tree beside a big muddy puddle.</span></div><div class="word L2"><div class="w1"><span class="w-en">splashed</span><span class="w-ipa">/splæʃt/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">溅到；溅湿</span><span class="w-ex">Mummy Pig doesn&#x27;t want George and Peppa to get muddy but when Daddy falls in, everyone gets splashed.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Let&#x27;s fly the kite!</p><p class="lz">我们来放风筝吧！</p><p class="lw">💡 Let&#x27;s + 动词原形，用来邀请一起做事</p></div><div class="line"><p class="le">The kite is in the tree.</p><p class="lz">风筝在树上。</p><p class="lw">💡 in the tree 表示东西挂在树上，适合描述本集问题</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">风筝缠在哪里？</span><span class="ae">（泥坑旁的大树上）</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">谁掉进了泥坑？</span><span class="ae">（猪爸爸）</span></div><div class="ask a-2"><span class="atag">判断</span><span class="aq">风筝挂在树上时，孩子该自己爬上去拿吗？</span><span class="ae">（不该，要找大人帮忙）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你的风筝也挂到树上，你想请谁一起想办法？</span><span class="ae">（自由回答，如爸爸、妈妈或老师）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>kite 的 /kaɪt/ 是双元音，先拉长 /aɪ/，再轻轻收住 /t/。</p></div><div class="tip"><span class="th">🛡 安全</span><p>风筝挂到高处别爬树，先找大人；经过泥坑要慢走或绕开。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子着急时，先说清问题，再一起想办法：The kite is in the tree.</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">kite 是什么意思？</span><span class="qopts">✓ 风筝　□ 大树　□ 公园</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">猪爸爸在这集里发生了什么？</span><span class="qopts">✓ 掉进泥坑　□ 跑到屋里　□ 找不到鞋子</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">看到风筝挂在树上，哪种做法更安全？</span><span class="qopts">✓ 找大人帮忙　□ 自己爬树　□ 用力拉线跑</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得风筝缠在哪里？用英语说：The kite is in the tree.</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt1">
+  <header>
+    <div class="date">第 16 天 · 2026-10-06 星期二</div>
+    <div class="dtype">🗣 台词日</div>
+  </header>
+  <h1><span class="epno">1-16</span>Musical Instruments <span class="en">Musical Instruments</span></h1>
+  <div class="chips"><span class="chip">音乐探索</span><span class="chip">乐器声音</span><span class="chip">家庭合奏</span><span class="chip">勇敢尝试</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>猪妈妈和猪爸爸找到一个装满乐器的旧箱子。猪妈妈拉小提琴，猪爸爸拉手风琴，佩奇敲鼓。大家一起演奏，可是没人会吹瑞士号角。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>先试会演奏的乐器，不会的也可以慢慢学</p>
+      <p class="kw">关键词：音乐、乐器、合作</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">猪妈妈和猪爸爸发现一箱旧乐器。</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">三个人分别拿起乐器开始演奏。</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">小提琴、手风琴和鼓一起发出热闹的声音。</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">瑞士号角没人会吹。</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">音乐停在瑞士号角这个小难题上。</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">猪妈妈</td><td class="mood">好奇 → 专注演奏 → 愉快</td><td class="learn">用小提琴加入合奏</td><td class="say">Mummy plays the violin</td></tr><tr><td class="who">猪爸爸</td><td class="mood">好奇 → 投入演奏 → 接受难题</td><td class="learn">用手风琴加入合奏</td><td class="say">Daddy plays the accordion</td></tr><tr><td class="who">佩奇</td><td class="mood">好奇 → 兴奋敲鼓 → 想知道号角</td><td class="learn">用鼓打出节奏</td><td class="say">Peppa bangs the drum</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 10 分钟</h2><p>用勺子敲小碗当鼓，纸筒当号角，橡皮筋纸盒当小提琴。孩子说 Bang the drum! 后敲三下，再举纸筒说 The horn!。</p>
+      <p class="lang">英文句型：Bang the drum! The horn!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">小碗</span><span class="mat">勺子</span><span class="mat">纸筒</span><span class="mat">橡皮筋纸盒</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L2"><div class="w1"><span class="w-en">violin</span><span class="w-ipa">/ˌvaɪəˈlɪn/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">小提琴</span><span class="w-ex">Mummy plays the violin, Daddy plays the accordion and Peppa bangs the drum.</span></div><div class="word L3"><div class="w1"><span class="w-en">accordion</span><span class="w-ipa">/əˈkɔːdiən/</span><span class="w-lv">L3</span><span class="w-pos">n</span></div><span class="w-zh">手风琴</span><span class="w-ex">Mummy plays the violin, Daddy plays the accordion and Peppa bangs the drum.</span></div><div class="word L1"><div class="w1"><span class="w-en">drum</span><span class="w-ipa">/drʌm/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">鼓</span><span class="w-ex">Mummy plays the violin, Daddy plays the accordion and Peppa bangs the drum.</span></div><div class="word L3"><div class="w1"><span class="w-en">Swiss horn</span><span class="w-ipa">/swɪs hɔːrn/</span><span class="w-lv">L3</span><span class="w-pos">phrase</span></div><span class="w-zh">瑞士号角</span><span class="w-ex">But no one can play the Swiss horn.</span></div><div class="word L2"><div class="w1"><span class="w-en">musical instruments</span><span class="w-ipa">/ˈmjuːzɪkl ˈɪnstrəmənts/</span><span class="w-lv">L2</span><span class="w-pos">phrase</span></div><span class="w-zh">乐器（总称）</span><span class="w-ex">Mummy Pig and Daddy Pig find an old box full of musical instruments.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Mummy plays the violin, Daddy plays the accordion and Peppa bangs the drum.</p><p class="lz">猪妈妈拉小提琴，猪爸爸拉手风琴，佩奇敲鼓。</p><p class="lw">💡 用「谁 + 做什么 + 乐器」说清楚每个人在演奏什么。</p></div><div class="line"><p class="le">But no one can play the Swiss horn.</p><p class="lz">但是没有人会吹瑞士号角。</p><p class="lw">💡 no one can + 动词原形，表示「没有人会做某事」。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">猪妈妈、猪爸爸和佩奇分别演奏了什么乐器？</span><span class="ae">（小提琴、手风琴、鼓）</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">哪一种乐器没有人会吹？</span><span class="ae">（瑞士号角）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你也加入他们的乐队，你想拿哪种乐器？</span><span class="ae">（自由回答，如 violin、drum、accordion）</span></div><div class="ask a-2"><span class="atag">预测</span><span class="aq">面对不会吹的瑞士号角，接下来大家可以怎么做？</span><span class="ae">（先听别人演奏，或以后慢慢学）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>accordion 重音在第二个音节：a-COR-di-on，孩子可拍四下跟读。</p></div><div class="tip"><span class="th">🌍 文化</span><p>瑞士号角是阿尔卑斯山区常见的长号角，声音低沉，常在山间演奏。</p></div><div class="tip"><span class="th">💡 育儿</span><p>不会也没关系。先展示会的乐器，再让孩子试着描述不会的那一个。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">violin 是什么意思？</span><span class="qopts">✓ 小提琴　□ 手风琴　□ 鼓</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">谁在敲鼓？</span><span class="qopts">✓ 佩奇　□ 猪妈妈　□ 猪爸爸</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">瑞士号角怎么了？</span><span class="qopts">✓ 没人会吹　□ 猪妈妈吹得最好　□ 佩奇天天吹</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得三种乐器怎么说？用英语说出 violin、accordion、drum。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt2">
+  <header>
+    <div class="date">第 17 天 · 2026-10-07 星期三</div>
+    <div class="dtype">🔤 单词日</div>
+  </header>
+  <h1><span class="epno">1-17</span>Frogs and Worms and Butterflies <span class="en">Frogs and Worms and Butterflies</span></h1>
+  <div class="chips"><span class="chip">动物模仿</span><span class="chip">自然探索</span><span class="chip">角色扮演</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>佩奇和乔治在猪爷爷的花园里玩。佩奇假装成蝴蝶，猪爷爷教乔治扭动身体扮演蚯蚓。后来大家一起跳进泥坑，假装自己是青蛙。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>用身体模仿小动物，让游戏更有想象力</p>
+      <p class="kw">关键词：模仿、动物、想象力</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">佩奇和乔治在猪爷爷的花园里玩</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">佩奇张开手臂，假装自己是一只蝴蝶</span></li><li class="beat"><span class="bt">转折</span><span class="bd">猪爷爷示范怎样扭来扭去扮演蚯蚓</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">大家一起跳进泥坑，假装自己是青蛙</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">兴奋 → 投入 → 得意</td><td class="learn">会用动作表现蝴蝶</td><td class="say">I am a butterfly!</td></tr><tr><td class="who">乔治</td><td class="mood">好奇 → 模仿 → 兴奋</td><td class="learn">学会扭动身体扮演蚯蚓</td><td class="say">Wriggly worm!</td></tr><tr><td class="who">猪爷爷</td><td class="mood">温和 → 示范 → 一起玩</td><td class="learn">用示范带孩子进入游戏</td><td class="say">Let&#x27;s be frogs!</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 8 分钟</h2><p>室内铺三条纸小路：蝴蝶路张开手臂轻轻飞，蚯蚓路趴地扭一扭，青蛙路蹲下向前跳。家长举动物卡，孩子边做边说 I am a butterfly/worm/frog! 再互换发令。</p>
+      <p class="lang">英文句型：I am a butterfly! I am a worm! I am a frog!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">动物卡片或画纸</span><span class="mat">地垫</span><span class="mat">胶带</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">butterfly</span><span class="w-ipa">/ˈbʌtərflaɪ/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">蝴蝶</span><span class="w-ex">Peppa pretends to be a butterfly.</span></div><div class="word L1"><div class="w1"><span class="w-en">worm</span><span class="w-ipa">/wɜːm/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">蚯蚓</span><span class="w-ex">Grandpa Pig shows George how to play at being a wriggly worm.</span></div><div class="word L2"><div class="w1"><span class="w-en">wriggly</span><span class="w-ipa">/ˈrɪɡli/</span><span class="w-lv">L2</span><span class="w-pos">adj</span></div><span class="w-zh">扭来扭去的</span><span class="w-ex">Grandpa Pig shows George how to play at being a wriggly worm.</span></div><div class="word L1"><div class="w1"><span class="w-en">frogs</span><span class="w-ipa">/frɒɡz/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">青蛙（复数）</span><span class="w-ex">Then they all have fun jumping in muddy puddles, pretending to be frogs.</span></div><div class="word L2"><div class="w1"><span class="w-en">pretends</span><span class="w-ipa">/prɪˈtendz/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">假装</span><span class="w-ex">Peppa pretends to be a butterfly.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Peppa pretends to be a butterfly.</p><p class="lz">佩奇假装自己是一只蝴蝶。</p><p class="lw">💡 pretend to be + 动物，适合做角色扮演启蒙</p></div><div class="line"><p class="le">Grandpa Pig shows George how to play at being a wriggly worm.</p><p class="lz">猪爷爷教乔治怎样扮演一条扭来扭去的蚯蚓。</p><p class="lw">💡 show + 人 + how to，适合家长一边说一边示范</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">佩奇在猪爷爷的花园里先假装成了什么动物？</span><span class="ae">（蝴蝶）</span></div><div class="ask a-1"><span class="atag">判断</span><span class="aq">乔治要扮成扭来扭去的动物，应该选蝴蝶还是蚯蚓？</span><span class="ae">（蚯蚓）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你也在花园里，你想先扮蝴蝶、蚯蚓还是青蛙？</span><span class="ae">（自由回答）</span></div><div class="ask a-2"><span class="atag">联系生活</span><span class="aq">你在草地上见过会飞或会跳的小动物吗？</span><span class="ae">（蝴蝶、青蛙等）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>butterfly 重音在前，先拍手读 but-ter-fly，再连起来读 /ˈbʌtərflaɪ/。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子不想跳时，先让他当蝴蝶飞过去，再加入蚯蚓和青蛙，不急着纠正动作。</p></div><div class="tip"><span class="th">🛡 安全</span><p>室内青蛙跳要清出空地，地垫别滑；扮蚯蚓趴地前先确认地面干净。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">butterfly 是什么意思？</span><span class="qopts">✓ 蝴蝶　□ 蚯蚓　□ 青蛙</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">猪爷爷教乔治扮演什么？</span><span class="qopts">✓ 扭来扭去的蚯蚓　□ 会飞的小鸟　□ 睡觉的小猫</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">最后大家假装青蛙时，在哪里跳？</span><span class="qopts">✓ 泥坑里　□ 书架顶上　□ 汽车里</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得佩奇先扮了什么？用英语说 butterfly，再试着说 worm 和 frog。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt0">
+  <header>
+    <div class="date">第 15 天 · 2026-10-05 星期一</div>
+    <div class="dtype">📺 新剧日</div>
+  </header>
+  <h1><span class="epno">1-15</span>Picnic <span class="en">Picnic</span></h1>
+  <div class="chips"><span class="chip">野餐</span><span class="chip">池塘与鸭子</span><span class="chip">黄蜂与户外安全</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>一家人去野餐。佩奇和乔治发现小池塘，喂面包给鸭子吃。猪妈妈的草莓蛋糕引来一只黄蜂，黄蜂追着猪爸爸在野餐地点到处跑。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 紧张</h2><p>遇到小意外先听大人安排，野餐才能更安全</p>
+      <p class="kw">关键词：野餐、动物、安全</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">一家人带着食物去野餐</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">佩奇和乔治在小池塘边喂鸭子</span></li><li class="beat"><span class="bt">转折</span><span class="bd">猪妈妈的草莓蛋糕引来黄蜂</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">黄蜂追着猪爸爸在野餐地点到处跑</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">好奇 → 开心 → 惊讶</td><td class="learn">知道喂鸭子要轻轻放食物</td><td class="say">Ducks! Bread for the ducks!</td></tr><tr><td class="who">乔治</td><td class="mood">兴奋 → 拍手 → 惊讶</td><td class="learn">跟着姐姐观察小动物</td><td class="say">Duck! Duck!</td></tr><tr><td class="who">猪妈妈</td><td class="mood">准备食物 → 发现黄蜂 → 提醒家人</td><td class="learn">甜点要盖好</td><td class="say">A wasp! Be careful!</td></tr><tr><td class="who">猪爸爸</td><td class="mood">放松 → 被追着跑 → 气喘</td><td class="learn">遇到黄蜂先躲开</td><td class="say">It is chasing me!</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 10 分钟</h2><p>铺一条毛巾当野餐布，放玩具鸭子、面包卡和纸蛋糕。孩子说 Feed the ducks，把面包卡送给鸭子；家长举黄蜂卡说 A wasp!，孩子把蛋糕盖好并退后一步。</p>
+      <p class="lang">英文句型：Feed the ducks! A wasp!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">小毛巾</span><span class="mat">玩具鸭子</span><span class="mat">面包卡</span><span class="mat">纸蛋糕</span><span class="mat">黄蜂卡</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">picnic</span><span class="w-ipa">/ˈpɪknɪk/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">野餐</span><span class="w-ex">The Family go on a picnic.</span></div><div class="word L1"><div class="w1"><span class="w-en">pond</span><span class="w-ipa">/pɒnd/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">池塘</span><span class="w-ex">Peppa and George find a little pond and feed bread to the ducks.</span></div><div class="word L1"><div class="w1"><span class="w-en">bread</span><span class="w-ipa">/bred/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">面包</span><span class="w-ex">Peppa and George find a little pond and feed bread to the ducks.</span></div><div class="word L1"><div class="w1"><span class="w-en">ducks</span><span class="w-ipa">/dʌks/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">鸭子（复数）</span><span class="w-ex">Peppa and George find a little pond and feed bread to the ducks.</span></div><div class="word L1"><div class="w1"><span class="w-en">cake</span><span class="w-ipa">/keɪk/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">蛋糕</span><span class="w-ex">Mummy Pig&#x27;s delicious strawberry cake attracts a wasp that chases Daddy Pig all around the picnic site.</span></div><div class="word L2"><div class="w1"><span class="w-en">wasp</span><span class="w-ipa">/wɒsp/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">黄蜂</span><span class="w-ex">Mummy Pig&#x27;s delicious strawberry cake attracts a wasp that chases Daddy Pig all around the picnic site.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Peppa and George feed bread to the ducks.</p><p class="lz">佩奇和乔治喂面包给鸭子。</p><p class="lw">💡 feed + 食物 + to + 动物，适合孩子描述喂小动物的动作</p></div><div class="line"><p class="le">A wasp chases Daddy Pig all around the picnic site.</p><p class="lz">一只黄蜂追着猪爸爸在野餐地点到处跑。</p><p class="lw">💡 chase + 人 + all around + 地点，能讲清本集最紧张的场面</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">佩奇和乔治在池塘边把面包喂给了谁？</span><span class="ae">（鸭子）</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">是谁追着猪爸爸到处跑？</span><span class="ae">（黄蜂）</span></div><div class="ask a-2"><span class="atag">判断</span><span class="aq">野餐时看到黄蜂，能用手去赶它吗？</span><span class="ae">（不能，先离开并告诉大人）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你带一个野餐篮，你最想放哪三样食物？</span><span class="ae">（自由回答）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>wasp 的 p 不发音，读 /wɒsp/；先慢读 wasp，再说 a wasp。</p></div><div class="tip"><span class="th">🛡 安全</span><p>看到黄蜂不要挥手追赶，也不要碰甜食残渣；先退开，再请大人处理。</p></div><div class="tip"><span class="th">💡 育儿</span><p>喂动物前先问大人能不能喂；用“先看、再问、再喂”建立边界感。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">他们在小池塘边喂谁？</span><span class="qopts">✓ 鸭子　□ 黄蜂　□ 小狗</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">是什么追着猪爸爸跑？</span><span class="qopts">✓ 黄蜂　□ 面包　□ 草莓</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">野餐时看到黄蜂，哪种做法更安全？</span><span class="qopts">✓ 慢慢离开并告诉大人　□ 用手去抓　□ 把蛋糕举起来</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得是谁追着猪爸爸跑？用英语说：A wasp!</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt3">
+  <header>
+    <div class="date">第 18 天 · 2026-10-08 星期四</div>
+    <div class="dtype">✋ 动手日</div>
+  </header>
+  <h1><span class="epno">1-18</span>Dressing Up <span class="en">Dressing Up</span></h1>
+  <div class="chips"><span class="chip">角色扮演</span><span class="chip">家庭模仿</span><span class="chip">探索游戏</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>佩奇和乔治喜欢装扮。一天，他们悄悄溜进爸爸妈妈的房间，穿上大人的衣服。佩奇假装用妈妈的电脑工作，乔治在爸爸的菜园里挖土。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>装扮游戏里，孩子也能练习想象和表达</p>
+      <p class="kw">关键词：装扮、模仿、探索</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">佩奇和乔治喜欢装扮</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">他们悄悄进入爸爸妈妈的房间，穿上大人的衣服</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">佩奇假装用电脑工作，乔治在菜园里挖土</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">喜欢 → 好奇 → 专注</td><td class="learn">学会用衣服和动作模仿大人</td><td class="say">I love dressing up.</td></tr><tr><td class="who">乔治</td><td class="mood">好奇 → 兴奋 → 投入</td><td class="learn">学会跟着姐姐一起参与装扮和挖土</td><td class="say">Dig, dig!</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 10 分钟</h2><p>用小毯子当秘密房间，孩子拿旧衬衫、帽子、围巾装扮；家长低声说 Creep, creep! 孩子悄悄走过去，穿好后说 I&#x27;m dressed up! 再换角色。</p>
+      <p class="lang">英文句型：Creep, creep! I&#x27;m dressed up!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">小毯子</span><span class="mat">旧衬衫</span><span class="mat">帽子</span><span class="mat">围巾</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">dressing up</span><span class="w-ipa">/ˈdresɪŋ ʌp/</span><span class="w-lv">L1</span><span class="w-pos">phrase</span></div><span class="w-zh">装扮</span><span class="w-ex">Peppa and George love dressing up.</span></div><div class="word L2"><div class="w1"><span class="w-en">creep</span><span class="w-ipa">/kriːp/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">悄悄走</span><span class="w-ex">One day they creep into Mummy and Daddy&#x27;s room and dress up in their clothes.</span></div><div class="word L1"><div class="w1"><span class="w-en">clothes</span><span class="w-ipa">/kləʊðz/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">衣服</span><span class="w-ex">One day they creep into Mummy and Daddy&#x27;s room and dress up in their clothes.</span></div><div class="word L2"><div class="w1"><span class="w-en">pretends</span><span class="w-ipa">/prɪˈtendz/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">假装</span><span class="w-ex">Peppa pretends to work at Mummy&#x27;s computer and George does some digging in Daddy&#x27;s vegetable garden.</span></div><div class="word L2"><div class="w1"><span class="w-en">digging</span><span class="w-ipa">/ˈdɪɡɪŋ/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">挖土；挖掘</span><span class="w-ex">Peppa pretends to work at Mummy&#x27;s computer and George does some digging in Daddy&#x27;s vegetable garden.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Peppa and George love dressing up.</p><p class="lz">佩奇和乔治喜欢装扮。</p><p class="lw">💡 love + V-ing 表示喜欢做某事，适合孩子表达自己的爱好。</p></div><div class="line"><p class="le">They creep into Mummy and Daddy&#x27;s room.</p><p class="lz">他们悄悄走进爸爸妈妈的房间。</p><p class="lw">💡 creep into + 地点，表示悄悄进入某个地方。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">佩奇和乔治悄悄走进了谁的房间？</span><span class="ae">（爸爸妈妈的房间）</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">乔治在爸爸的菜园里做什么？</span><span class="ae">（挖土；digging）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你也能装扮成大人，你想穿哪一件衣服，扮谁？</span><span class="ae">（自由回答）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>creep 的 ee 发长音 /iː/，孩子可先拉长读 cree-p，再接 into，不要读成短音。</p></div><div class="tip"><span class="th">💡 育儿</span><p>装扮时别急着纠正孩子像不像大人，先问他 What are you doing? 让他说出自己的角色。</p></div><div class="tip"><span class="th">🛡 安全</span><p>大人衣服可能绊脚，玩时选短袖旧衣和软帽，避开桌角、插座和热饮。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">dressing up 是什么意思？</span><span class="qopts">✓ 装扮　□ 睡觉　□ 画画</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">佩奇和乔治先去了哪里找衣服？</span><span class="qopts">✓ 爸爸妈妈的房间　□ 厨房　□ 浴室</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">乔治在菜园里做了什么？</span><span class="qopts">✓ 挖土　□ 唱歌　□ 睡觉</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得佩奇和乔治喜欢做什么？试试说：Peppa and George love dressing up.</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt4">
+  <header>
+    <div class="date">第 19 天 · 2026-10-09 星期五</div>
+    <div class="dtype">🎨 创作日</div>
+  </header>
+  <h1><span class="epno">1-19</span>New Shoes <span class="en">New Shoes</span></h1>
+  <div class="chips"><span class="chip">新鞋</span><span class="chip">物品保管</span><span class="chip">雨后安全</span><span class="chip">场合选择</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>佩奇把鞋子弄丢了，猪妈妈给她买了一双闪亮的红新鞋。佩奇太喜欢新鞋，一直不肯脱。下雨后，全家去找水坑跳，佩奇想加入，却还穿着新鞋。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>喜欢新东西，也要记得什么时候换鞋</p>
+      <p class="kw">关键词：新鞋、选择、雨后玩耍</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">佩奇丢了鞋，妈妈给她买了新的红鞋。</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">佩奇非常喜欢新鞋，一直不想脱下来。</span></li><li class="beat"><span class="bt">转折</span><span class="bd">下雨后，全家去找可以跳的水坑。</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">佩奇想一起跳，可她还穿着新鞋。</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">故事停在佩奇的选择上：新鞋和跳坑怎么兼顾。</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">失落 → 快乐 → 犹豫</td><td class="learn">新鞋要爱惜，玩耍时也要选对鞋</td><td class="say">My new, shiny shoes!</td></tr><tr><td class="who">猪妈妈</td><td class="mood">平静 → 温暖 → 耐心</td><td class="learn">先回应孩子的失落，再给她新选择</td><td class="say">Red shoes for Peppa!</td></tr><tr><td class="who">猪爸爸</td><td class="mood">轻松 → 期待 → 等佩奇决定</td><td class="learn">全家活动要考虑孩子脚上的鞋</td><td class="say">Puddles are here!</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 8 分钟</h2><p>画两只红色纸鞋放进小鞋盒。家长说 New shoes!，孩子把鞋放好；说 Rainy day!，孩子换旧鞋，再说 Keep them clean.</p>
+      <p class="lang">英文句型：New shoes stay clean. Old shoes can get wet!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">红纸鞋</span><span class="mat">旧鞋</span><span class="mat">小鞋盒</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">shoes</span><span class="w-ipa">/ʃuːz/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">鞋子</span><span class="w-ex">Peppa loses her shoes, so Mummy buys Peppa some new shiny, red shoes.</span></div><div class="word L2"><div class="w1"><span class="w-en">shiny</span><span class="w-ipa">/ˈʃaɪni/</span><span class="w-lv">L2</span><span class="w-pos">adj</span></div><span class="w-zh">闪亮的</span><span class="w-ex">Peppa loses her shoes, so Mummy buys Peppa some new shiny, red shoes.</span></div><div class="word L1"><div class="w1"><span class="w-en">red</span><span class="w-ipa">/red/</span><span class="w-lv">L1</span><span class="w-pos">adj</span></div><span class="w-zh">红色的</span><span class="w-ex">Peppa loses her shoes, so Mummy buys Peppa some new shiny, red shoes.</span></div><div class="word L1"><div class="w1"><span class="w-en">family</span><span class="w-ipa">/ˈfæməli/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">家庭；家人</span><span class="w-ex">After it rains, the family search for puddles to jump in.</span></div><div class="word L2"><div class="w1"><span class="w-en">take off</span><span class="w-ipa">/teɪk ɒf/</span><span class="w-lv">L2</span><span class="w-pos">phrase</span></div><span class="w-zh">脱下</span><span class="w-ex">Peppa loves her new shoes so much she never wants to take them off!</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Peppa loves her new shoes so much she never wants to take them off!</p><p class="lz">佩奇非常喜欢她的新鞋，一直不想脱下来。</p><p class="lw">💡 so much 放在句后，强调喜欢的程度很深。</p></div><div class="line"><p class="le">Peppa would love to join in but she is still wearing her new, shiny shoes.</p><p class="lz">佩奇很想加入，但她还穿着闪亮的新鞋。</p><p class="lw">💡 would love to 表示很想做，but 引出转折。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">佩奇的新鞋是什么颜色和样子？</span><span class="ae">（闪亮的红色新鞋）</span></div><div class="ask a-1"><span class="atag">判断</span><span class="aq">下雨后大家想跳坑，佩奇为什么没有马上加入？</span><span class="ae">（她还穿着新鞋，怕弄湿或弄脏）</span></div><div class="ask a-2"><span class="atag">情绪</span><span class="aq">丢鞋后又拿到新鞋，佩奇的心情发生了什么变化？</span><span class="ae">（从失落变成快乐）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你有一双最喜欢的鞋，下雨天会怎么保护它？</span><span class="ae">（自由回答）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>shiny 的 sh 像轻轻说“sh”，先拉长 /ʃ/，再读 /ˈʃaɪni/。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子舍不得脱新鞋很正常，可以约定：新鞋去干爽处，旧鞋去玩水处。</p></div><div class="tip"><span class="th">🛡 安全</span><p>雨后水坑深浅看不清，孩子不单独踩，家长要先试水深和地面。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">shiny 是什么意思？</span><span class="qopts">✓ 闪亮的　□ 困倦的　□ 酸酸的</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">佩奇没有马上加入跳坑，是因为什么？</span><span class="qopts">✓ 她还穿着新鞋　□ 鞋子又丢了　□ 她不想和家人玩</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">新红鞋最适合怎样？</span><span class="qopts">✓ 去干爽的地方穿　□ 去水深的地方踩　□ 光脚踩水坑</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得佩奇的新鞋是什么样的？用英语说出 red shoes。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt5">
+  <header>
+    <div class="date">第 20 天 · 2026-10-10 星期六</div>
+    <div class="dtype">👨‍👩‍👧 家庭日</div>
+  </header>
+  <h1><span class="epno">1-20</span>The School Fete <span class="en">The School Fete</span></h1>
+  <div class="chips"><span class="chip">学校游园会</span><span class="chip">脸绘</span><span class="chip">气球造型</span><span class="chip">欣赏与展示</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>佩奇一家去学校游园会。佩奇、乔治和朋友们把脸画成老虎，每个孩子都拿到气球。猪爸爸用气球做出恐龙形状，大家都围过来看。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>大胆展示小本领，能给大家带来惊喜</p>
+      <p class="kw">关键词：游园会、脸绘、气球造型</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">佩奇一家来到学校游园会</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">大家看到脸绘活动，准备把脸画成动物</span></li><li class="beat"><span class="bt">转折</span><span class="bd">佩奇、乔治和朋友们把脸画成老虎</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">孩子们都拿到气球，猪爸爸开始做气球造型</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">恐龙气球做好了，大家惊喜地围过来看</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">好奇 → 兴奋 → 骄傲</td><td class="learn">愿意展示自己的老虎脸</td><td class="say">Tiger face!</td></tr><tr><td class="who">乔治</td><td class="mood">期待 → 开心 → 惊喜</td><td class="learn">用简单词说出喜欢的恐龙</td><td class="say">Dinosaur!</td></tr><tr><td class="who">猪爸爸</td><td class="mood">轻松 → 专注 → 得意</td><td class="learn">用气球造型带来惊喜</td><td class="say">A dinosaur balloon!</td></tr><tr><td class="who">孩子们</td><td class="mood">期待 → 惊喜 → 开心</td><td class="learn">欣赏别人的作品</td><td class="say">Wow!</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 10 分钟</h2><p>用彩纸剪老虎耳朵和条纹，贴在脸形卡纸上，说 Tiger face! 再用长气球或纸条折出简单恐龙，说 Dinosaur balloon! 全家轮流介绍作品。</p>
+      <p class="lang">英文句型：Tiger face! Dinosaur balloon!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">彩纸</span><span class="mat">脸形卡纸</span><span class="mat">长气球或纸条</span><span class="mat">儿童安全蜡笔</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L2"><div class="w1"><span class="w-en">fete</span><span class="w-ipa">/feɪt/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">游园会，节庆活动</span><span class="w-ex">Peppa and her family go to the school fete.</span></div><div class="word L1"><div class="w1"><span class="w-en">school</span><span class="w-ipa">/skuːl/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">学校</span><span class="w-ex">Peppa and her family go to the school fete.</span></div><div class="word L2"><div class="w1"><span class="w-en">painted</span><span class="w-ipa">/ˈpeɪntɪd/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">画，涂画</span><span class="w-ex">Peppa, George and their friends have their faces painted as tigers.</span></div><div class="word L1"><div class="w1"><span class="w-en">tigers</span><span class="w-ipa">/ˈtaɪɡəz/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">老虎</span><span class="w-ex">Peppa, George and their friends have their faces painted as tigers.</span></div><div class="word L1"><div class="w1"><span class="w-en">balloon</span><span class="w-ipa">/bəˈluːn/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">气球</span><span class="w-ex">All the children get a balloon and clever Daddy Pig impresses everyone when he makes a dinosaur shaped balloon.</span></div><div class="word L1"><div class="w1"><span class="w-en">dinosaur</span><span class="w-ipa">/ˈdaɪnəsɔːr/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">恐龙</span><span class="w-ex">All the children get a balloon and clever Daddy Pig impresses everyone when he makes a dinosaur shaped balloon.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Peppa and her family go to the school fete.</p><p class="lz">佩奇一家去学校游园会。</p><p class="lw">💡 go to + 地点，是最常用的出行表达</p></div><div class="line"><p class="le">All the children get a balloon.</p><p class="lz">每个孩子都拿到一个气球。</p><p class="lw">💡 get + 名词，表示拿到某物</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">学校游园会上，佩奇和乔治把脸画成了什么？</span><span class="ae">（老虎）</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">每个孩子在游园会上拿到了什么？</span><span class="ae">（气球）</span></div><div class="ask a-2"><span class="atag">判断</span><span class="aq">大家为什么喜欢猪爸爸做的气球？</span><span class="ae">（因为气球被做成了恐龙形状）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你去学校游园会，你想把脸画成哪种动物？</span><span class="ae">（自由回答）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>fete 读 /feɪt/，和 fate 同音，孩子容易读成“费特”，可用拍手拉长元音。</p></div><div class="tip"><span class="th">🌍 文化</span><p>学校 fete 像小型游园会，常有脸绘、气球和摊位，是英国孩子熟悉的活动。</p></div><div class="tip"><span class="th">🛡 安全</span><p>脸绘要选儿童安全颜料，避开眼周；气球碎片及时收好。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">fete 是什么意思？</span><span class="qopts">✓ 学校游园会　□ 生日聚会　□ 医院检查</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">佩奇和乔治把脸画成了什么？</span><span class="qopts">✓ 老虎　□ 熊猫　□ 兔子</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">猪爸爸用气球做了什么形状？</span><span class="qopts">✓ 恐龙　□ 花朵　□ 汽车</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得猪爸爸把气球做成了什么形状？用英语说出来。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt0">
+  <header>
+    <div class="date">第 22 天 · 2026-10-12 星期一</div>
+    <div class="dtype">📺 新剧日</div>
+  </header>
+  <h1><span class="epno">1-22</span>The Tooth Fairy <span class="en">The Tooth Fairy</span></h1>
+  <div class="chips"><span class="chip">换牙</span><span class="chip">牙仙故事</span><span class="chip">睡前等待</span><span class="chip">小惊喜</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>佩奇的一颗牙齿掉了，猪妈妈告诉她牙仙会来拿走牙齿，并留下亮晶晶的硬币。佩奇决定不睡觉，想亲眼见到牙仙，可是保持清醒比她想象中难。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>换牙时，期待也需要耐心</p>
+      <p class="kw">关键词：换牙、牙仙、等待</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">佩奇的一颗牙齿掉了。</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">猪妈妈告诉她，牙仙会拿走牙齿并留下硬币。</span></li><li class="beat"><span class="bt">转折</span><span class="bd">佩奇计划不睡，亲眼看牙仙。</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">保持清醒越来越难，佩奇很困。</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">佩奇睡熟后，牙仙完成换牙的小秘密。</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">惊喜 → 兴奋 → 犯困 → 满足</td><td class="learn">知道等待也有惊喜</td><td class="say">I want to see the Tooth Fairy.</td></tr><tr><td class="who">猪妈妈</td><td class="mood">平静 → 温柔陪伴</td><td class="learn">学会用故事解释换牙</td><td class="say">The Tooth Fairy will leave a shiny coin.</td></tr><tr><td class="who">牙仙</td><td class="mood">神秘 → 轻快</td><td class="learn">把牙齿变成小仪式</td><td class="say">A shiny coin for your tooth.</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 6 分钟</h2><p>白纸剪小牙齿，准备金色硬币或纸片。孩子把牙齿放枕边，闭眼数到五；家长悄悄换成硬币，说 A shiny coin for your tooth. 孩子睁眼说 Thank you, Tooth Fairy! 再互换。</p>
+      <p class="lang">英文句型：A shiny coin for your tooth!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">白纸小牙齿</span><span class="mat">硬币或金色纸片</span><span class="mat">小枕头</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">tooth</span><span class="w-ipa">/tuːθ/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">牙齿</span><span class="w-ex">When Peppa&#x27;s tooth falls out, Mummy explains that the Tooth Fairy will come to take the tooth and leave a shiny coin in its place.</span></div><div class="word L2"><div class="w1"><span class="w-en">Tooth Fairy</span><span class="w-ipa">/ˈtuːθ ˌfeəri/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">牙仙</span><span class="w-ex">Peppa plans to stay awake and see the Tooth Fairy.</span></div><div class="word L1"><div class="w1"><span class="w-en">shiny</span><span class="w-ipa">/ˈʃaɪni/</span><span class="w-lv">L1</span><span class="w-pos">adj</span></div><span class="w-zh">闪亮的</span><span class="w-ex">When Peppa&#x27;s tooth falls out, Mummy explains that the Tooth Fairy will come to take the tooth and leave a shiny coin in its place.</span></div><div class="word L1"><div class="w1"><span class="w-en">coin</span><span class="w-ipa">/kɔɪn/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">硬币</span><span class="w-ex">When Peppa&#x27;s tooth falls out, Mummy explains that the Tooth Fairy will come to take the tooth and leave a shiny coin in its place.</span></div><div class="word L2"><div class="w1"><span class="w-en">stay awake</span><span class="w-ipa">/steɪ əˈweɪk/</span><span class="w-lv">L2</span><span class="w-pos">phrase</span></div><span class="w-zh">保持清醒</span><span class="w-ex">Peppa plans to stay awake and see the Tooth Fairy.</span></div><div class="word L2"><div class="w1"><span class="w-en">stay up</span><span class="w-ipa">/steɪ ʌp/</span><span class="w-lv">L2</span><span class="w-pos">phrase</span></div><span class="w-zh">熬夜，不睡</span><span class="w-ex">But staying up is harder than she imagined.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Peppa plans to stay awake and see the Tooth Fairy.</p><p class="lz">佩奇打算不睡觉，想见牙仙。</p><p class="lw">💡 plan to + 动词原形，表示打算做某事。</p></div><div class="line"><p class="le">The Tooth Fairy will leave a shiny coin.</p><p class="lz">牙仙会留下一枚闪亮的硬币。</p><p class="lw">💡 will + 动词原形，说接下来会发生的事。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">佩奇想不睡觉，是为了等谁？</span><span class="ae">（牙仙）</span></div><div class="ask a-1"><span class="atag">预测</span><span class="aq">如果牙齿放在枕边，第二天早上可能会有什么？</span><span class="ae">（一枚闪亮的硬币）</span></div><div class="ask a-2"><span class="atag">情绪</span><span class="aq">明明很困还想等惊喜时，你会怎样提醒自己？</span><span class="ae">（自由回答，如先闭眼等一等）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你见到牙仙，你想对她说哪一句英语？</span><span class="ae">（自由回答，如 Thank you, Tooth Fairy!）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>tooth 的 /θ/ 要轻咬舌尖吹气，别读成 /s/。</p></div><div class="tip"><span class="th">🌍 文化</span><p>英国孩子常把掉下的牙放枕边，等 Tooth Fairy 留下硬币。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子舍不得睡时，可以说：先睡一小觉，醒来一起看小惊喜。</p></div><div class="tip"><span class="th">🛡 安全</span><p>硬币别放进嘴里，小物件也要远离三岁以下宝宝。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">tooth 是什么意思？</span><span class="qopts">✓ 牙齿　□ 硬币　□ 枕头</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">牙仙拿走牙齿后留下了什么？</span><span class="qopts">✓ 闪亮的硬币　□ 一颗糖　□ 一张贴纸</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">佩奇为什么越来越难保持清醒？</span><span class="qopts">✓ 她很困　□ 她生病了　□ 她不开心</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得牙仙会留下什么？用英语说出来。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt1">
+  <header>
+    <div class="date">第 23 天 · 2026-10-13 星期二</div>
+    <div class="dtype">🗣 台词日</div>
+  </header>
+  <h1><span class="epno">1-23</span>The New Car <span class="en">The New Car</span></h1>
+  <div class="chips"><span class="chip">交通工具</span><span class="chip">汽车部件</span><span class="chip">按钮与动作</span><span class="chip">幽默表达</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>家里的车坏了，被送到修理厂。修车期间，一家人借到一辆新车，车上有许多按钮：有的让车顶降下，有的让车窗升起，还有一个把水喷到猪爸爸脸上。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>遇到小麻烦，也能变成好玩的发现</p>
+      <p class="kw">关键词：汽车、按钮、幽默</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">家里的车坏了，必须送去修理厂</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">车还在修，一家人借到一辆按钮很多的新车</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">按钮让车顶降下、车窗升起，还把水喷到猪爸爸脸上</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">一家人看着被喷湿的猪爸爸一起笑</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">无奈 → 好奇 → 惊喜 → 大笑</td><td class="learn">知道按钮会带来不同变化</td><td class="say">One makes the roof go down!</td></tr><tr><td class="who">乔治</td><td class="mood">安静 → 好奇 → 兴奋 → 大笑</td><td class="learn">观察新车和按钮</td><td class="say">Lots of exciting buttons!</td></tr><tr><td class="who">猪妈妈</td><td class="mood">平静 → 等待 → 放松 → 开心</td><td class="learn">修车时也能轻松等待</td><td class="say">The family&#x27;s car breaks down and it has to go to the garage.</td></tr><tr><td class="who">猪爸爸</td><td class="mood">无奈 → 得意 → 惊讶 → 大笑</td><td class="learn">用小幽默面对意外</td><td class="say">One squirts Daddy in the face!</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 10 分钟</h2><p>画一辆纸板车，贴三个按钮：roof、window、water。孩子按按钮，家长说出变化；按 water 时只把水滴在手上，齐说 The roof goes down!</p>
+      <p class="lang">英文句型：The roof goes down! The windows go up!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">纸板车</span><span class="mat">便利贴</span><span class="mat">湿海绵</span><span class="mat">小毛巾</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">car</span><span class="w-ipa">/kɑːr/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">汽车</span><span class="w-ex">The family&#x27;s car breaks down and it has to go to the garage.</span></div><div class="word L2"><div class="w1"><span class="w-en">garage</span><span class="w-ipa">/ˈɡærɑːʒ/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">修理厂；车库</span><span class="w-ex">The family&#x27;s car breaks down and it has to go to the garage.</span></div><div class="word L1"><div class="w1"><span class="w-en">buttons</span><span class="w-ipa">/ˈbʌtənz/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">按钮（复数）</span><span class="w-ex">While it&#x27;s being fixed, they borrow a new one with lots of exciting buttons.</span></div><div class="word L2"><div class="w1"><span class="w-en">roof</span><span class="w-ipa">/ruːf/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">车顶；屋顶</span><span class="w-ex">One makes the roof go down, one makes the windows go up and one squirts Daddy in the face!</span></div><div class="word L2"><div class="w1"><span class="w-en">windows</span><span class="w-ipa">/ˈwɪndoʊz/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">车窗；窗户（复数）</span><span class="w-ex">One makes the roof go down, one makes the windows go up and one squirts Daddy in the face!</span></div><div class="word L3"><div class="w1"><span class="w-en">squirts</span><span class="w-ipa">/skwɜːrts/</span><span class="w-lv">L3</span><span class="w-pos">v</span></div><span class="w-zh">喷；洒（第三人称单数）</span><span class="w-ex">One makes the roof go down, one makes the windows go up and one squirts Daddy in the face!</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">The family&#x27;s car breaks down and it has to go to the garage.</p><p class="lz">家里的车坏了，必须送去修理厂。</p><p class="lw">💡 have to + 动词原形，表示“必须做某事”，适合说明原因</p></div><div class="line"><p class="le">One makes the roof go down, one makes the windows go up and one squirts Daddy in the face!</p><p class="lz">一个让车顶降下，一个让车窗升起，还有一个把水喷到爸爸脸上！</p><p class="lw">💡 make + 宾语 + 动词原形，表示“让某物做某事”</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">家里的车为什么去了修理厂？</span><span class="ae">（车坏了，要修车。）</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">新车上的按钮让哪两样东西动了起来？</span><span class="ae">（车顶和车窗。）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你也有一辆带按钮的玩具车，你想设计一个什么按钮？</span><span class="ae">（自由回答，如会唱歌、会开灯。）</span></div><div class="ask a-2"><span class="atag">判断</span><span class="aq">猪爸爸被水喷到脸后，怎样做更友好？</span><span class="ae">（笑一笑，说没关系。）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>button 里的 tt 在美音里常读成轻快的闪音，孩子先读清 bu-tton 两段就好。</p></div><div class="tip"><span class="th">🌍 文化</span><p>儿童故事常用夸张按钮制造惊喜；讲时可先让孩子猜下一个按钮会做什么。</p></div><div class="tip"><span class="th">💡 育儿</span><p>车坏等待时容易烦躁，可以把等待变成找按钮、说动作的小游戏。</p></div><div class="tip"><span class="th">🛡 安全</span><p>真车按钮不能随便按；游戏只用纸板按钮，喷水不喷眼睛。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">garage 在这集里是什么意思？</span><span class="qopts">✓ 修理厂　□ 学校　□ 公园</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">新车上的按钮做了什么？</span><span class="qopts">✓ 让车顶降下并让车窗升起　□ 让车飞起来　□ 把车变成船</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">谁被水喷到了脸？</span><span class="qopts">✓ 猪爸爸　□ 猪妈妈　□ 乔治</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得新车上的按钮让车顶怎样了？用英语说出来。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt2">
+  <header>
+    <div class="date">第 24 天 · 2026-10-14 星期三</div>
+    <div class="dtype">🔤 单词日</div>
+  </header>
+  <h1><span class="epno">1-24</span>Treasure Hunt <span class="en">Treasure Hunt</span></h1>
+  <div class="chips"><span class="chip">寻宝游戏</span><span class="chip">地图与线索</span><span class="chip">秘密地点</span><span class="chip">合作寻找</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>奶奶和爷爷组织寻宝游戏。爷爷把宝藏埋在花园的秘密地点，佩奇和乔治拿着地图，按照线索寻找，边找边玩得很开心。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>看懂线索，就能把寻找变成一场快乐的合作</p>
+      <p class="kw">关键词：线索、合作、探索</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">奶奶和爷爷组织寻宝游戏。</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">爷爷把宝藏埋在秘密地点，佩奇和乔治要用地图和线索去找。</span></li><li class="beat"><span class="bt">转折</span><span class="bd">佩奇和乔治看着地图，开始沿着线索前进。</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">他们越来越接近秘密地点，寻找变得更有趣。</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">寻找宝藏的过程让他们玩得很开心。</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">好奇 → 认真看地图 → 快乐</td><td class="learn">学会跟着线索走</td><td class="say">Treasure hunt!</td></tr><tr><td class="who">乔治</td><td class="mood">期待 → 东看看 → 快乐</td><td class="learn">学会和姐姐一起找</td><td class="say">Map!</td></tr><tr><td class="who">奶奶</td><td class="mood">平静 → 观察孩子 → 快乐</td><td class="learn">把游戏安排得更有趣</td><td class="say">Follow the clues!</td></tr><tr><td class="who">爷爷</td><td class="mood">神秘 → 埋好宝藏 → 得意</td><td class="learn">让孩子自己发现</td><td class="say">Well done!</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 10 分钟</h2><p>和孩子画三张箭头线索卡：起点、窗边、小盒。把小贴纸当宝藏藏进盒里，孩子每找到一张卡就贴到地图上，最后说 Treasure!</p>
+      <p class="lang">英文句型：Follow the clues!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">白纸</span><span class="mat">彩笔</span><span class="mat">小贴纸</span><span class="mat">小盒</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">treasure</span><span class="w-ipa">/ˈtreʒə/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">宝藏</span><span class="w-ex">Granny and Grandpa organise a treasure hunt.</span></div><div class="word L2"><div class="w1"><span class="w-en">organise</span><span class="w-ipa">/ˈɔːɡənaɪz/</span><span class="w-lv">L2</span><span class="w-pos">v</span></div><span class="w-zh">组织</span><span class="w-ex">Granny and Grandpa organise a treasure hunt.</span></div><div class="word L1"><div class="w1"><span class="w-en">map</span><span class="w-ipa">/mæp/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">地图</span><span class="w-ex">Grandpa buries the treasure in a secret place in the garden and Peppa and George have to find it, using a map and following the clues.</span></div><div class="word L2"><div class="w1"><span class="w-en">clues</span><span class="w-ipa">/kluːz/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">线索（复数）</span><span class="w-ex">Grandpa buries the treasure in a secret place in the garden and Peppa and George have to find it, using a map and following the clues.</span></div><div class="word L2"><div class="w1"><span class="w-en">secret</span><span class="w-ipa">/ˈsiːkrət/</span><span class="w-lv">L2</span><span class="w-pos">adj</span></div><span class="w-zh">秘密的</span><span class="w-ex">Grandpa buries the treasure in a secret place in the garden and Peppa and George have to find it, using a map and following the clues.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Granny and Grandpa organise a treasure hunt.</p><p class="lz">奶奶和爷爷组织了一场寻宝游戏。</p><p class="lw">💡 用 organise a ... 说出大人准备的活动。</p></div><div class="line"><p class="le">They have lots of fun looking for the treasure!</p><p class="lz">他们寻找宝藏玩得很开心！</p><p class="lw">💡 have fun doing 表示做某事很开心，适合亲子复述。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">奶奶和爷爷给佩奇和乔治准备了什么游戏？</span><span class="ae">（寻宝游戏）</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">爷爷把宝藏埋在哪里？</span><span class="ae">（花园里的秘密地点）</span></div><div class="ask a-2"><span class="atag">判断</span><span class="aq">有地图和线索时，找宝藏会更容易还是更难？</span><span class="ae">（更容易）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你藏一个小宝藏，你想用哪种线索提示朋友？</span><span class="ae">（自由回答，例如颜色、箭头、贴纸）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>treasure 里的 s 发 /ʒ/，像轻轻的“日”；别读成“车”。clues 结尾要读成 /z/。</p></div><div class="tip"><span class="th">🌍 文化</span><p>寻宝游戏常见于生日会和亲子活动：一张地图、几张线索、一个小奖励，就能玩很久。</p></div><div class="tip"><span class="th">💡 育儿</span><p>先让孩子说下一张线索在哪里，再行动，能练观察和表达，也能减少乱跑。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">treasure 是什么意思？</span><span class="qopts">✓ 宝藏　□ 地图　□ 线索</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">爷爷奶奶组织的是什么游戏？</span><span class="qopts">✓ 寻宝游戏　□ 唱歌游戏　□ 画画游戏</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">佩奇和乔治找宝藏时用什么？</span><span class="qopts">✓ 地图和线索　□ 雨靴和水坑　□ 医生和听诊器</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得佩奇和乔治找宝藏时跟着什么走？试着说 map 或 clues。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt4">
+  <header>
+    <div class="date">第 26 天 · 2026-10-16 星期五</div>
+    <div class="dtype">🎨 创作日</div>
+  </header>
+  <h1><span class="epno">1-26</span>Snow <span class="en">Snow</span></h1>
+  <div class="chips"><span class="chip">天气</span><span class="chip">冬季穿戴</span><span class="chip">雪地安全</span><span class="chip">合作搭建</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>下雪了，佩奇和乔治戴上帽子、围巾和手套去雪地玩。他们留下脚印、扔雪球，还一起堆了一个雪人，并给雪人也戴上帽子、围巾和手套。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>穿戴齐全再玩雪，暖暖和和更安全</p>
+      <p class="kw">关键词：保暖、雪地游戏、合作</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">今天下雪了，佩奇和乔治准备到雪地里玩。</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">出门前，他们必须戴上帽子、围巾和手套。</span></li><li class="beat"><span class="bt">转折</span><span class="bd">雪地变成了游戏场，他们踩出脚印、扔起雪球。</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">佩奇和乔治一起堆雪人，雪人慢慢有了样子。</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">雪人完成啦，也戴着帽子、围巾和手套。</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">期待 → 兴奋 → 专注 → 快乐</td><td class="learn">玩雪前先穿戴暖和</td><td class="say">It is snowing today.</td></tr><tr><td class="who">乔治</td><td class="mood">好奇 → 兴奋 → 专注 → 快乐</td><td class="learn">跟着姐姐一起玩雪</td><td class="say">Snow! Snow!</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 10 分钟</h2><p>用白纸撕小雪花贴在桌上，孩子戴好帽子围巾手套，用棉花球当雪球轻轻扔；再用三个白纸团堆雪人，边摆边说 hat, scarf, gloves.</p>
+      <p class="lang">英文句型：Hat, scarf, gloves! Build a snowman!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">白纸</span><span class="mat">棉花球</span><span class="mat">纸帽或围巾</span><span class="mat">胶棒</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">snowing</span><span class="w-ipa">/ˈsnəʊɪŋ/</span><span class="w-lv">L1</span><span class="w-pos">v</span></div><span class="w-zh">下雪；正在下雪</span><span class="w-ex">It is snowing today.</span></div><div class="word L1"><div class="w1"><span class="w-en">hat</span><span class="w-ipa">/hæt/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">帽子</span><span class="w-ex">Then they build a snowman, complete with hat and scarf and gloves.</span></div><div class="word L2"><div class="w1"><span class="w-en">scarf</span><span class="w-ipa">/skɑːf/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">围巾</span><span class="w-ex">Then they build a snowman, complete with hat and scarf and gloves.</span></div><div class="word L1"><div class="w1"><span class="w-en">gloves</span><span class="w-ipa">/ɡlʌvz/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">手套（复数）</span><span class="w-ex">Peppa and George must wear their hats and scarves and gloves.</span></div><div class="word L2"><div class="w1"><span class="w-en">footprints</span><span class="w-ipa">/ˈfʊtprɪnts/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">脚印（复数）</span><span class="w-ex">They have lots of fun playing in the snow, making footprints and throwing snowballs.</span></div><div class="word L2"><div class="w1"><span class="w-en">snowman</span><span class="w-ipa">/ˈsnəʊmæn/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">雪人</span><span class="w-ex">Then they build a snowman, complete with hat and scarf and gloves.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Peppa and George must wear their hats and scarves and gloves.</p><p class="lz">佩奇和乔治必须戴上帽子、围巾和手套。</p><p class="lw">💡 must + 动词原形，提醒出门前要做的事</p></div><div class="line"><p class="le">They have lots of fun playing in the snow, making footprints and throwing snowballs.</p><p class="lz">他们在雪地里玩得很快乐，留下脚印，还扔雪球。</p><p class="lw">💡 have fun doing，表示“做某事很快乐”；making/throwing 是一起出现的动作</p></div><div class="line"><p class="le">Then they build a snowman, complete with hat and scarf and gloves.</p><p class="lz">然后他们堆了一个雪人，还戴着帽子、围巾和手套。</p><p class="lw">💡 complete with... 表示“配有……”，适合描述雪人的装扮</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">出门玩雪前，佩奇和乔治必须戴上什么？</span><span class="ae">（帽子、围巾和手套）</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">他们在雪地里留下了什么，还扔了什么？</span><span class="ae">（脚印；雪球）</span></div><div class="ask a-2"><span class="atag">联系生活</span><span class="aq">冬天出门前，你会先检查自己戴了哪三样保暖用品？</span><span class="ae">（帽子、围巾、手套等）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你的雪人会说话，它第一句会说什么？</span><span class="ae">（自由回答）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>scarf 的 ar 在英式发音里是 /ɑː/，别读成短音 /æ/。</p></div><div class="tip"><span class="th">🌍 文化</span><p>英国孩子下雪时常堆雪人、扔雪球，出门前大人会提醒穿戴暖和。</p></div><div class="tip"><span class="th">💡 育儿</span><p>让孩子按帽子—围巾—手套的顺序自己穿戴，玩雪前先完成自检。</p></div><div class="tip"><span class="th">🛡 安全</span><p>雪球只朝雪堆轻轻扔，不朝朋友脸上扔；手冷就进屋暖一暖。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">snowing 是什么意思？</span><span class="qopts">✓ 下雪　□ 刮风　□ 打雷</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">出门玩雪前，佩奇和乔治必须戴上什么？</span><span class="qopts">□ 泳镜　✓ 帽子、围巾和手套　□ 雨衣</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">本集里，佩奇和乔治用雪做了什么？</span><span class="qopts">□ 种花　✓ 堆雪人　□ 画画</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得雪人最后也戴上了什么？用英语说出来。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt5">
+  <header>
+    <div class="date">第 27 天 · 2026-10-17 星期六</div>
+    <div class="dtype">👨‍👩‍👧 家庭日</div>
+  </header>
+  <h1><span class="epno">1-27</span>Windy Castle <span class="en">Windy Castle</span></h1>
+  <div class="chips"><span class="chip">登高远望</span><span class="chip">望远镜</span><span class="chip">家庭出游</span><span class="chip">远处方位</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>佩奇一家去 Windy Castle 一日游。他们来到城堡高处看风景，佩奇和乔治用望远镜望向远处，发现猪爷爷和猪奶奶的家就在远处。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>换一个高度看世界，熟悉的地方也会变得更有趣</p>
+      <p class="kw">关键词：远眺、发现、亲情</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">佩奇一家出发去 Windy Castle 一日游</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">一家人来到城堡，准备往高处走</span></li><li class="beat"><span class="bt">转折</span><span class="bd">城堡顶上可以看到远处的风景</span></li><li class="beat"><span class="bt">高潮</span><span class="bd">佩奇和乔治用望远镜看见远处猪爷爷和猪奶奶的家</span></li><li class="beat"><span class="bt">结尾</span><span class="bd">一家人从高处望向远处，结束这次一日游</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">好奇 → 惊喜 → 快乐</td><td class="learn">学会用望远镜找远处的目标</td><td class="say">I can see Granny and Grandpa Pig&#x27;s house!</td></tr><tr><td class="who">乔治</td><td class="mood">好奇 → 模仿 → 快乐</td><td class="learn">学着用简单词表达看到的东西</td><td class="say">Wow!</td></tr><tr><td class="who">猪爸爸</td><td class="mood">平静 → 得意 → 快乐</td><td class="learn">把风景指给孩子看</td><td class="say">There&#x27;s a wonderful view from the top.</td></tr><tr><td class="who">猪妈妈</td><td class="mood">安稳 → 好奇 → 快乐</td><td class="learn">和家人一起发现远处的小细节</td><td class="say">Let&#x27;s look through the telescope.</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 8 分钟</h2><p>用软垫和贴纸做一座安全‘城堡’，孩子在窗边用手圈成望远镜，找到三样远处的东西就说 I can see...；最后喊 There&#x27;s a wonderful view!</p>
+      <p class="lang">英文句型：I can see a house in the distance!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">软垫</span><span class="mat">小贴纸</span><span class="mat">窗边空间</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">view</span><span class="w-ipa">/vjuː/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">景色，视野</span><span class="w-ex">There&#x27;s a wonderful view from the top.</span></div><div class="word L1"><div class="w1"><span class="w-en">top</span><span class="w-ipa">/tɒp/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">顶端，顶部</span><span class="w-ex">There&#x27;s a wonderful view from the top.</span></div><div class="word L2"><div class="w1"><span class="w-en">wonderful</span><span class="w-ipa">/ˈwʌndəfl/</span><span class="w-lv">L2</span><span class="w-pos">adj</span></div><span class="w-zh">精彩的，美妙的</span><span class="w-ex">There&#x27;s a wonderful view from the top.</span></div><div class="word L2"><div class="w1"><span class="w-en">telescope</span><span class="w-ipa">/ˈtelɪskəʊp/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">望远镜</span><span class="w-ex">Peppa and George look through a telescope and can even see Granny and Grandpa Pig&#x27;s house in the distance!</span></div><div class="word L2"><div class="w1"><span class="w-en">distance</span><span class="w-ipa">/ˈdɪstəns/</span><span class="w-lv">L2</span><span class="w-pos">n</span></div><span class="w-zh">远处，距离</span><span class="w-ex">Peppa and George look through a telescope and can even see Granny and Grandpa Pig&#x27;s house in the distance!</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">There&#x27;s a wonderful view from the top.</p><p class="lz">从上面看，景色美极了。</p><p class="lw">💡 There&#x27;s = There is，用来说明某地有某物；from the top 表示从高处。</p></div><div class="line"><p class="le">Peppa and George look through a telescope and can even see Granny and Grandpa Pig&#x27;s house in the distance!</p><p class="lz">佩奇和乔治透过望远镜看，甚至能看见远处猪爷爷和猪奶奶的家。</p><p class="lw">💡 look through 表示透过……看；in the distance 表示在远处。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">佩奇一家这次一日游去了哪里？</span><span class="ae">（风城堡（Windy Castle））</span></div><div class="ask a-1"><span class="atag">回忆</span><span class="aq">他们从城堡顶上看到了什么？</span><span class="ae">（很美的风景；远处猪爷爷和猪奶奶的家）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你有一个望远镜，你最想先看远处的什么？</span><span class="ae">（自由回答）</span></div><div class="ask a-2"><span class="atag">联系生活</span><span class="aq">你有没有从高处往下看？看到的东西和平时有什么不一样？</span><span class="ae">（东西变小、看得更远；自由回答）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>telescope 重音在前面，和孩子拍三下读 TE-le-scope，别把每个音节都读重。</p></div><div class="tip"><span class="th">🌍 文化</span><p>英国有不少山顶或高处的城堡，家庭出游登高看景很常见。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子说看到的东西时，家长可以接着问“远吗”“像什么”，帮他把句子说长。</p></div><div class="tip"><span class="th">🛡 安全</span><p>窗边远眺要家长陪着，不探身窗外，也不用望远镜看太阳。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">佩奇一家去哪里一日游？</span><span class="qopts">✓ 风城堡　□ 图书馆　□ 游泳池</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">他们用什么工具看远处？</span><span class="qopts">□ 雨靴　✓ 望远镜　□ 雨伞</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">in the distance 是什么意思？</span><span class="qopts">□ 在桌上　□ 在门口　✓ 在远处</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得他们从城堡顶上用什么看远处？用英语说出来。</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section>
+<section class="card dt6">
+  <header>
+    <div class="date">第 28 天 · 2026-10-18 星期日</div>
+    <div class="dtype">🔁 复习日</div>
+  </header>
+  <h1><span class="epno">1-28</span>My Cousin Chloé <span class="en">My Cousin Chloé</span></h1>
+  <div class="chips"><span class="chip">亲属关系</span><span class="chip">游戏规则</span><span class="chip">轮流与公平</span></div>
+  <div class="cols">
+  <div class="col">
+    <section class="blk plot"><h2>剧情</h2><p>佩奇和乔治在玩游戏，佩奇一边玩一边改规则逗乔治。年长的表亲克洛伊来拜访后，游戏有了新的规则，佩奇要按克洛伊的规则继续玩。</p>
+      </section>
+    <section class="blk core"><h2>核心 · 快乐</h2><p>轮流定规则，游戏更公平</p>
+      <p class="kw">关键词：表亲、规则、轮流</p></section>
+    <section class="blk beats"><h2>场景时间轴</h2><ol class="timeline"><li class="beat"><span class="bt">开场</span><span class="bd">佩奇和乔治在玩游戏，佩奇不断临时改规则逗乔治。</span></li><li class="beat"><span class="bt">铺垫</span><span class="bd">佩奇年长的表亲克洛伊来家里拜访。</span></li><li class="beat"><span class="bt">转折</span><span class="bd">克洛伊来了，游戏规则不再只由佩奇说了算。</span></li><li class="beat"><span class="bt">小冲突</span><span class="bd">佩奇要按克洛伊的方式玩，一开始很不习惯。</span></li><li class="beat"><span class="bt">解决</span><span class="bd">三个人继续玩，轮流说出规则并一起照做。</span></li></ol></section>
+    <section class="blk roles"><h2>角色与情绪</h2>
+      <table class="rtable"><tr><th>角色</th><th>情绪变化</th><th>这集学到</th><th>代表台词</th></tr><tr><td class="who">佩奇</td><td class="mood">得意 → 惊讶 → 不太习惯 → 愿意轮流</td><td class="learn">学会按别人的规则玩</td><td class="say">I want to make the rules!</td></tr><tr><td class="who">乔治</td><td class="mood">兴奋 → 被逗弄 → 加入新玩法 → 开心</td><td class="learn">可以和表姐一起玩</td><td class="say">Chloé!</td></tr><tr><td class="who">克洛伊</td><td class="mood">好奇 → 认真 → 主导 → 开心</td><td class="learn">把规则说清楚</td><td class="say">Now we play by my rules!</td></tr></table></section>
+    <section class="blk play"><h2>玩一玩 · 8 分钟</h2><p>用三个玩偶演表姐来访：家长演佩奇先定规则，孩子演Chloé说 My rules! 再互换，轮流决定拍手或跺脚次数，最后一起说 We play by your rules!</p>
+      <p class="lang">英文句型：We play by your rules!</p>
+      <div class="mats"><b>需要准备：</b><span class="mat">三个小猪或动物玩偶</span><span class="mat">三张空白规则卡</span><span class="mat">小铃铛</span></div></section>
+  </div>
+  <div class="col">
+    <section class="blk words"><h2>今日单词</h2><div class="word L1"><div class="w1"><span class="w-en">cousin</span><span class="w-ipa">/ˈkʌzn/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">表亲；堂亲</span><span class="w-ex">Peppa&#x27;s older cousin Chloé comes to visit.</span></div><div class="word L1"><div class="w1"><span class="w-en">visit</span><span class="w-ipa">/ˈvɪzɪt/</span><span class="w-lv">L1</span><span class="w-pos">v</span></div><span class="w-zh">拜访；参观</span><span class="w-ex">Peppa&#x27;s older cousin Chloé comes to visit.</span></div><div class="word L1"><div class="w1"><span class="w-en">older</span><span class="w-ipa">/ˈəʊldə(r)/</span><span class="w-lv">L1</span><span class="w-pos">adj</span></div><span class="w-zh">年龄更大的</span><span class="w-ex">Peppa&#x27;s older cousin Chloé comes to visit.</span></div><div class="word L1"><div class="w1"><span class="w-en">rules</span><span class="w-ipa">/ruːlz/</span><span class="w-lv">L1</span><span class="w-pos">n</span></div><span class="w-zh">规则（复数）</span><span class="w-ex">But now Chloé is here, Peppa has to play by someone else&#x27;s rules for a change.</span></div><div class="word L2"><div class="w1"><span class="w-en">someone else&#x27;s</span><span class="w-ipa">/ˈsʌmwʌn ˈelsɪz/</span><span class="w-lv">L2</span><span class="w-pos">phrase</span></div><span class="w-zh">别人的</span><span class="w-ex">But now Chloé is here, Peppa has to play by someone else&#x27;s rules for a change.</span></div></section>
+    <section class="blk lines"><h2>跟读金句</h2><div class="line"><p class="le">Peppa&#x27;s older cousin Chloé comes to visit.</p><p class="lz">佩奇年长的表亲克洛伊来拜访。</p><p class="lw">💡 older cousin 表示年龄更大的表亲，介绍家人时很好用。</p></div><div class="line"><p class="le">But now Chloé is here, Peppa has to play by someone else&#x27;s rules for a change.</p><p class="lz">但现在克洛伊来了，佩奇得换个方式按别人的规则玩。</p><p class="lw">💡 have to + 动词原形 表示“不得不”；play by rules 表示“按规则玩”。</p></div></section>
+    <section class="blk askbox"><h2>问一问</h2><div class="ask a-0"><span class="atag">回忆</span><span class="aq">克洛伊来了以后，佩奇要按谁的规则玩？</span><span class="ae">（克洛伊的规则；别人的规则）</span></div><div class="ask a-1"><span class="atag">判断</span><span class="aq">佩奇一直临时改规则，这样玩乔治可能会觉得公平吗？</span><span class="ae">（可能不公平）</span></div><div class="ask a-2"><span class="atag">想象</span><span class="aq">如果你是克洛伊，你会先说明哪一条游戏规则？</span><span class="ae">（自由回答，如轮流选、不能推人）</span></div><div class="ask a-2"><span class="atag">联系生活</span><span class="aq">家里有表亲来玩时，你们可以怎样决定谁先选游戏？</span><span class="ae">（轮流、猜拳、商量）</span></div></section>
+    <section class="blk tips"><h2>家长提示</h2><div class="tip"><span class="th">🔊 发音</span><p>cousin 读 /ˈkʌzn/，中间的 o 不发音，孩子可先分读 cu-zin 再连起来。</p></div><div class="tip"><span class="th">🌍 文化</span><p>英文 cousin 不分表姐、表妹、表哥、表弟，要看名字和年龄来判断。</p></div><div class="tip"><span class="th">💡 育儿</span><p>孩子总想自己定规则时，先接纳想法，再说 Now it&#x27;s my turn，让轮流变清楚。</p></div></section>
+    <section class="blk quiz"><h2>小测验</h2><div class="qitem"><span class="qn">Q1</span><span class="qq">Chloé在故事里是谁？</span><span class="qopts">✓ 佩奇的表亲　□ 佩奇的老师　□ 乔治的玩具</span></div><div class="qitem"><span class="qn">Q2</span><span class="qq">佩奇一开始玩游戏时怎么做了？</span><span class="qopts">□ 让乔治先定规则　✓ 一直临时改规则逗乔治　□ 把规则写在纸上</span></div><div class="qitem"><span class="qn">Q3</span><span class="qq">rules 的意思是什么？</span><span class="qopts">□ 玩具　✓ 规则　□ 颜色</span></div></section>
+    <section class="blk review"><h2>间隔复习</h2><p>第 1、3、7、21 天回看 · 还记不记得Chloé来了以后，佩奇要按谁的规则玩？用英语说 We play by your rules.</p></section>
+  </div>
+  </div>
+  <footer><span class="chk">☐ 完成情况：____________</span><span class="stamp">今日打卡 ⬜</span></footer>
+</section></body></html>

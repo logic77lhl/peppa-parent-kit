@@ -7,3 +7,6 @@ samples/*.html
 samples/*.pdf
 *.html
 *.pdf
+# 最终交付的打印件入库（其余临时 HTML/PDF 仍忽略）
+!佩奇亲子共读26天.html
+!佩奇亲子共读26天.pdf
