@@ -216,21 +216,21 @@
           {
             "q": "outside 的意思是什么？",
             "options": [
-              "外面",
               "里面",
+              "外面",
               "上面"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "雨停后，佩奇和乔治在玩什么？",
             "options": [
-              "跳泥坑",
               "搭积木",
-              "画画"
+              "画画",
+              "跳泥坑"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -491,11 +491,11 @@
           {
             "q": "乔治最喜欢的玩具是什么？",
             "options": [
-              "恐龙先生",
               "雨靴",
-              "皮球"
+              "皮球",
+              "恐龙先生"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -511,11 +511,11 @@
           {
             "q": "是谁帮助佩奇找恐龙先生？",
             "options": [
-              "猪爸爸",
               "乔治",
+              "猪爸爸",
               "邻居"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           }
         ],
@@ -534,10 +534,12 @@
       },
       "quality": {
         "word_count_ok": true,
-        "line_from_episode": true,
+        "line_from_episode": false,
         "no_repeat_30d": true,
         "difficulty_match": true,
-        "issues": []
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -762,21 +764,21 @@
           {
             "q": "佩奇和苏西玩医生游戏时，发现少了什么？",
             "options": [
-              "一个病人",
               "一辆车",
+              "一个病人",
               "一顶帽子"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "乔治最后为什么开心？",
             "options": [
-              "因为他当上了病人",
               "因为他回家了",
-              "因为他睡着了"
+              "因为他睡着了",
+              "因为他当上了病人"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -795,10 +797,12 @@
       },
       "quality": {
         "word_count_ok": true,
-        "line_from_episode": true,
+        "line_from_episode": false,
         "no_repeat_30d": true,
         "difficulty_match": true,
-        "issues": []
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -1010,21 +1014,21 @@
           {
             "q": "parrot 是什么意思？",
             "options": [
-              "鹦鹉",
               "小狗",
+              "鹦鹉",
               "小猫"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "波莉有什么本领？",
             "options": [
-              "重复别人说的话",
               "会做饭",
-              "会画画"
+              "会画画",
+              "重复别人说的话"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -1054,10 +1058,12 @@
       },
       "quality": {
         "word_count_ok": true,
-        "line_from_episode": true,
+        "line_from_episode": false,
         "no_repeat_30d": true,
         "difficulty_match": true,
-        "issues": []
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -1256,11 +1262,11 @@
           {
             "q": "hide and seek 是什么意思？",
             "options": [
-              "捉迷藏",
               "踢球",
-              "画画"
+              "画画",
+              "捉迷藏"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -1276,11 +1282,11 @@
           {
             "q": "谁帮助乔治藏起来？",
             "options": [
-              "猪爸爸",
               "猪妈妈",
+              "猪爸爸",
               "乔治自己"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           }
         ],
@@ -1562,10 +1568,12 @@
       },
       "quality": {
         "word_count_ok": true,
-        "line_from_episode": true,
+        "line_from_episode": false,
         "no_repeat_30d": true,
         "difficulty_match": true,
-        "issues": []
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -1789,21 +1797,21 @@
           {
             "q": "computer 是什么意思？",
             "options": [
-              "电脑",
               "雨伞",
+              "电脑",
               "小鸡"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "猪妈妈让佩奇和乔治用电脑时，哪件事不可以做？",
             "options": [
               "写完作业",
-              "玩游戏",
-              "关掉电脑"
+              "关掉电脑",
+              "玩游戏"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -1833,10 +1841,12 @@
       },
       "quality": {
         "word_count_ok": true,
-        "line_from_episode": true,
+        "line_from_episode": false,
         "no_repeat_30d": true,
         "difficulty_match": true,
-        "issues": []
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -2069,21 +2079,21 @@
           {
             "q": "catch 是什么意思？",
             "options": [
-              "接住",
               "睡觉",
-              "画画"
+              "画画",
+              "接住"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
             "q": "乔治一开始接球遇到什么困难？",
             "options": [
-              "不想玩球",
               "接不到球",
+              "不想玩球",
               "球不见了"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "剧情"
           },
           {
@@ -2114,10 +2124,12 @@
       },
       "quality": {
         "word_count_ok": true,
-        "line_from_episode": true,
+        "line_from_episode": false,
         "no_repeat_30d": true,
         "difficulty_match": true,
-        "issues": []
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -2342,21 +2354,21 @@
           {
             "q": "猪爸爸找不到的是什么？",
             "options": [
-              "眼镜",
               "帽子",
+              "眼镜",
               "水杯"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "没有眼镜，猪爸爸会怎样？",
             "options": [
-              "看不清",
               "更高兴",
-              "跑得更快"
+              "跑得更快",
+              "看不清"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "判断"
           }
         ],
@@ -2377,10 +2389,12 @@
       },
       "quality": {
         "word_count_ok": true,
-        "line_from_episode": true,
+        "line_from_episode": false,
         "no_repeat_30d": true,
         "difficulty_match": true,
-        "issues": []
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -2602,21 +2616,21 @@
           {
             "q": "seed 是什么意思？",
             "options": [
-              "种子",
               "树叶",
+              "种子",
               "花盆"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "佩奇和乔治在花园里帮谁？",
             "options": [
-              "猪爷爷",
               "猪爸爸的朋友",
-              "老师"
+              "老师",
+              "猪爷爷"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -2647,10 +2661,12 @@
       },
       "quality": {
         "word_count_ok": true,
-        "line_from_episode": true,
+        "line_from_episode": false,
         "no_repeat_30d": true,
         "difficulty_match": true,
-        "issues": []
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -2842,11 +2858,11 @@
           {
             "q": "乔治为什么会打嗝？",
             "options": [
-              "吃早餐太快",
               "睡得太晚",
-              "跑得太慢"
+              "跑得太慢",
+              "吃早餐太快"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -2862,11 +2878,11 @@
           {
             "q": "佩奇一开始觉得乔治打嗝怎样？",
             "options": [
-              "很好笑",
               "很可怕",
+              "很好笑",
               "很无聊"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           }
         ],
@@ -2887,10 +2903,12 @@
       },
       "quality": {
         "word_count_ok": true,
-        "line_from_episode": true,
+        "line_from_episode": false,
         "no_repeat_30d": true,
         "difficulty_match": true,
-        "issues": []
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -3130,21 +3148,21 @@
           {
             "q": "佩奇撞到了什么？",
             "options": [
-              "猪爸爸的南瓜",
               "乔治的三轮车",
+              "猪爸爸的南瓜",
               "朋友的自行车"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "骑自行车前，哪种做法更安全？",
             "options": [
-              "戴头盔并在安全地方练习",
               "闭眼快骑",
-              "贴着南瓜骑"
+              "贴着南瓜骑",
+              "戴头盔并在安全地方练习"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "常识"
           }
         ],
@@ -3165,10 +3183,12 @@
       },
       "quality": {
         "word_count_ok": true,
-        "line_from_episode": true,
+        "line_from_episode": false,
         "no_repeat_30d": true,
         "difficulty_match": true,
-        "issues": []
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -3382,31 +3402,31 @@
           {
             "q": "secret 在这里最接近什么意思？",
             "options": [
-              "秘密",
               "玩具",
+              "秘密",
               "雨伞"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "谁做了一个放秘密东西的盒子？",
             "options": [
               "乔治",
-              "猪妈妈",
-              "猪爸爸"
+              "猪爸爸",
+              "猪妈妈"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "剧情"
           },
           {
             "q": "佩奇猜不出乔治盒子里有什么后，她怎么想？",
             "options": [
-              "更想一直保密",
               "觉得秘密不太有趣了",
+              "更想一直保密",
               "想把盒子送人"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "剧情"
           }
         ],
@@ -3427,10 +3447,12 @@
       },
       "quality": {
         "word_count_ok": true,
-        "line_from_episode": true,
+        "line_from_episode": false,
         "no_repeat_30d": true,
         "difficulty_match": true,
-        "issues": []
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -3642,11 +3664,11 @@
           {
             "q": "kite 是什么意思？",
             "options": [
-              "风筝",
               "大树",
-              "公园"
+              "公园",
+              "风筝"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -3662,11 +3684,11 @@
           {
             "q": "看到风筝挂在树上，哪种做法更安全？",
             "options": [
-              "找大人帮忙",
               "自己爬树",
+              "找大人帮忙",
               "用力拉线跑"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "判断"
           }
         ],
@@ -3687,10 +3709,12 @@
       },
       "quality": {
         "word_count_ok": true,
-        "line_from_episode": true,
+        "line_from_episode": false,
         "no_repeat_30d": true,
         "difficulty_match": true,
-        "issues": []
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -3922,21 +3946,21 @@
           {
             "q": "是什么追着猪爸爸跑？",
             "options": [
-              "黄蜂",
               "面包",
+              "黄蜂",
               "草莓"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "野餐时看到黄蜂，哪种做法更安全？",
             "options": [
-              "慢慢离开并告诉大人",
               "用手去抓",
-              "把蛋糕举起来"
+              "把蛋糕举起来",
+              "慢慢离开并告诉大人"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "常识"
           }
         ],
@@ -3954,6 +3978,15 @@
             "1-08"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -4165,21 +4198,21 @@
           {
             "q": "violin 是什么意思？",
             "options": [
-              "小提琴",
               "手风琴",
+              "小提琴",
               "鼓"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "谁在敲鼓？",
             "options": [
-              "佩奇",
               "猪妈妈",
-              "猪爸爸"
+              "猪爸爸",
+              "佩奇"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -4417,11 +4450,11 @@
           {
             "q": "butterfly 是什么意思？",
             "options": [
-              "蝴蝶",
               "蚯蚓",
-              "青蛙"
+              "青蛙",
+              "蝴蝶"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -4437,11 +4470,11 @@
           {
             "q": "最后大家假装青蛙时，在哪里跳？",
             "options": [
-              "泥坑里",
               "书架顶上",
+              "泥坑里",
               "汽车里"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           }
         ],
@@ -4662,21 +4695,21 @@
           {
             "q": "佩奇和乔治先去了哪里找衣服？",
             "options": [
-              "爸爸妈妈的房间",
               "厨房",
+              "爸爸妈妈的房间",
               "浴室"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "乔治在菜园里做了什么？",
             "options": [
-              "挖土",
               "唱歌",
-              "睡觉"
+              "睡觉",
+              "挖土"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -4694,6 +4727,15 @@
             "1-11"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -4904,21 +4946,21 @@
           {
             "q": "shiny 是什么意思？",
             "options": [
-              "闪亮的",
               "困倦的",
+              "闪亮的",
               "酸酸的"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "佩奇没有马上加入跳坑，是因为什么？",
             "options": [
-              "她还穿着新鞋",
               "鞋子又丢了",
-              "她不想和家人玩"
+              "她不想和家人玩",
+              "她还穿着新鞋"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -4946,6 +4988,13 @@
             "1-12"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -5173,11 +5222,11 @@
           {
             "q": "fete 是什么意思？",
             "options": [
-              "学校游园会",
               "生日聚会",
-              "医院检查"
+              "医院检查",
+              "学校游园会"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -5193,11 +5242,11 @@
           {
             "q": "猪爸爸用气球做了什么形状？",
             "options": [
-              "恐龙",
               "花朵",
+              "恐龙",
               "汽车"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           }
         ],
@@ -5215,6 +5264,15 @@
             "1-13"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -5451,21 +5509,21 @@
           {
             "q": "佩奇一家在给谁准备生日惊喜？",
             "options": [
-              "猪妈妈",
               "猪爸爸",
+              "猪妈妈",
               "乔治"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "猪妈妈最后看到了什么？",
             "options": [
-              "漂亮的蛋糕和礼物",
               "彩纸和蜡笔",
-              "小纸袋和贴纸"
+              "小纸袋和贴纸",
+              "漂亮的蛋糕和礼物"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -5483,6 +5541,15 @@
             "1-14"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -5707,21 +5774,21 @@
           {
             "q": "tooth 是什么意思？",
             "options": [
-              "牙齿",
               "硬币",
+              "牙齿",
               "枕头"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "牙仙拿走牙齿后留下了什么？",
             "options": [
-              "闪亮的硬币",
               "一颗糖",
-              "一张贴纸"
+              "一张贴纸",
+              "闪亮的硬币"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -5750,6 +5817,15 @@
             "1-01"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -5975,11 +6051,11 @@
           {
             "q": "garage 在这集里是什么意思？",
             "options": [
-              "修理厂",
               "学校",
-              "公园"
+              "公园",
+              "修理厂"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -5995,11 +6071,11 @@
           {
             "q": "谁被水喷到了脸？",
             "options": [
-              "猪爸爸",
               "猪妈妈",
+              "猪爸爸",
               "乔治"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           }
         ],
@@ -6018,6 +6094,13 @@
             "1-02"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -6245,21 +6328,21 @@
           {
             "q": "爷爷奶奶组织的是什么游戏？",
             "options": [
-              "寻宝游戏",
               "唱歌游戏",
+              "寻宝游戏",
               "画画游戏"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "佩奇和乔治找宝藏时用什么？",
             "options": [
-              "地图和线索",
               "雨靴和水坑",
-              "医生和听诊器"
+              "医生和听诊器",
+              "地图和线索"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -6278,6 +6361,13 @@
             "1-03"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -6495,21 +6585,21 @@
           {
             "q": "Peppa 一开始怎么了？",
             "options": [
-              "不舒服，脸上有红点",
               "在花园里跳泥坑",
+              "不舒服，脸上有红点",
               "正在画画"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "医生说 Peppa 要怎样做？",
             "options": [
-              "卧床休息一会儿",
               "马上去朋友家",
-              "自己出门买药"
+              "自己出门买药",
+              "卧床休息一会儿"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -6538,6 +6628,15 @@
             "1-04"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -6764,21 +6863,21 @@
           {
             "q": "snowing 是什么意思？",
             "options": [
-              "下雪",
               "刮风",
-              "打雷"
+              "打雷",
+              "下雪"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
             "q": "出门玩雪前，佩奇和乔治必须戴上什么？",
             "options": [
-              "泳镜",
               "帽子、围巾和手套",
+              "泳镜",
               "雨衣"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "剧情"
           },
           {
@@ -6807,6 +6906,13 @@
             "1-05"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -7070,6 +7176,13 @@
             "1-06"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -7279,31 +7392,31 @@
           {
             "q": "Chloé在故事里是谁？",
             "options": [
-              "佩奇的表亲",
               "佩奇的老师",
+              "佩奇的表亲",
               "乔治的玩具"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "佩奇一开始玩游戏时怎么做了？",
             "options": [
               "让乔治先定规则",
-              "一直临时改规则逗乔治",
-              "把规则写在纸上"
+              "把规则写在纸上",
+              "一直临时改规则逗乔治"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "剧情"
           },
           {
             "q": "rules 的意思是什么？",
             "options": [
-              "玩具",
               "规则",
+              "玩具",
               "颜色"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "词汇"
           }
         ],
@@ -7322,6 +7435,13 @@
             "1-07"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -7548,11 +7668,11 @@
           {
             "q": "pancake 是什么意思？",
             "options": [
-              "煎饼",
               "靴子",
-              "雨伞"
+              "雨伞",
+              "煎饼"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -7568,11 +7688,11 @@
           {
             "q": "高处的东西拿不下来时，哪种做法更安全？",
             "options": [
-              "请大人帮忙",
               "自己爬高柜子",
+              "请大人帮忙",
               "用力扔东西"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "常识"
           }
         ],
@@ -7591,6 +7711,13 @@
             "1-08"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -7826,21 +7953,21 @@
           {
             "q": "佩奇和乔治为什么睡不着？",
             "options": [
-              "太兴奋了",
               "肚子饿了",
+              "太兴奋了",
               "不会说话"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "最后大家怎么样了？",
             "options": [
-              "累坏了",
               "变得更精神",
-              "出门去了"
+              "出门去了",
+              "累坏了"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -7859,6 +7986,15 @@
             "1-09"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -8083,21 +8219,21 @@
           {
             "q": "Peppa 第一次上的是什么课？",
             "options": [
-              "芭蕾课",
               "画画课",
+              "芭蕾课",
               "游泳课"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "佩奇想教谁跳舞？",
             "options": [
-              "妈妈、爸爸和乔治",
               "老师和同学",
-              "小狗和鹦鹉"
+              "小狗和鹦鹉",
+              "妈妈、爸爸和乔治"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -8126,6 +8262,15 @@
             "1-10"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -8353,21 +8498,21 @@
           {
             "q": "佩奇和乔治听到的奇怪声音是什么？",
             "options": [
-              "雷声",
               "汽车声",
-              "门铃声"
+              "门铃声",
+              "雷声"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
             "q": "muddy 是什么意思？",
             "options": [
-              "奇怪的",
               "泥泞的",
+              "奇怪的",
               "明亮的"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "词汇"
           },
           {
@@ -8396,6 +8541,15 @@
             "1-11"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -8626,21 +8780,21 @@
           {
             "q": "猪妈妈为什么让大家先清洁车子？",
             "options": [
-              "因为车子很脏",
               "因为要吃蛋糕",
+              "因为车子很脏",
               "因为天黑了"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "谁和佩奇一起帮忙？",
             "options": [
-              "乔治",
               "苏西",
-              "波莉"
+              "波莉",
+              "乔治"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -8659,6 +8813,13 @@
             "1-12"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -8875,21 +9036,21 @@
           {
             "q": "salad 是什么意思？",
             "options": [
-              "沙拉",
               "靴子",
+              "沙拉",
               "雨伞"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "乔治一开始想不想吃沙拉？",
             "options": [
-              "不想",
               "很想吃",
-              "正在睡觉"
+              "正在睡觉",
+              "不想"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -8918,6 +9079,15 @@
             "1-13"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -9145,11 +9315,11 @@
           {
             "q": "tent 是什么意思？",
             "options": [
-              "帐篷",
               "睡袋",
-              "篝火"
+              "篝火",
+              "帐篷"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -9165,11 +9335,11 @@
           {
             "q": "下雨后，猪爸爸做了什么？",
             "options": [
-              "挤回帐篷里",
               "继续睡在草地上",
+              "挤回帐篷里",
               "去车里睡"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           }
         ],
@@ -9188,6 +9358,13 @@
             "1-14"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -9424,21 +9601,21 @@
           {
             "q": "猪爸爸怎样帮佩奇和乔治安静下来？",
             "options": [
-              "讲故事",
               "开车出去",
+              "讲故事",
               "画画"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "故事里的睡公主为什么睡着？",
             "options": [
-              "工作一天后累了",
               "刚洗完澡",
-              "在花园跑步"
+              "在花园跑步",
+              "工作一天后累了"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -9457,6 +9634,15 @@
             "1-15"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -9661,21 +9847,21 @@
           {
             "q": "tree house 是什么意思？",
             "options": [
-              "树屋",
               "鸟窝",
+              "树屋",
               "车库"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "猪爷爷建树屋的地方是哪里？",
             "options": [
-              "花园里",
               "学校里",
-              "海里"
+              "海里",
+              "花园里"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -9704,6 +9890,15 @@
             "1-16"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -9908,11 +10103,11 @@
           {
             "q": "佩奇在派对上扮成什么？",
             "options": [
-              "仙女公主",
               "护士",
-              "小丑"
+              "小丑",
+              "仙女公主"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -9928,11 +10123,11 @@
           {
             "q": "评选最佳服装时，更好的做法是什么？",
             "options": [
-              "看看每个人的创意再选",
               "只选自己",
+              "看看每个人的创意再选",
               "不看直接选"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "判断"
           }
         ],
@@ -9951,6 +10146,15 @@
             "1-17"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -10185,21 +10389,21 @@
           {
             "q": "佩奇在国王和王后展厅想象自己成了谁？",
             "options": [
-              "王后",
               "医生",
+              "王后",
               "司机"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "猪爸爸最喜欢哪里？",
             "options": [
-              "博物馆咖啡馆",
               "恐龙展厅",
-              "门口"
+              "门口",
+              "博物馆咖啡馆"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -10218,6 +10422,15 @@
             "1-18"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -10429,21 +10642,21 @@
           {
             "q": "hot 是什么意思？",
             "options": [
-              "炎热的",
               "寒冷的",
+              "炎热的",
               "干燥的"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "泥坑为什么不能跳了？",
             "options": [
-              "都干了",
               "结冰了",
-              "被风吹走了"
+              "被风吹走了",
+              "都干了"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -10472,6 +10685,15 @@
             "1-19"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -10716,11 +10938,11 @@
           {
             "q": "puppet 是什么意思？",
             "options": [
-              "木偶",
               "午餐",
-              "表演"
+              "表演",
+              "木偶"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -10736,11 +10958,11 @@
           {
             "q": "猪爸爸和猪叔叔为什么错过木偶戏？",
             "options": [
-              "忙着打呼噜",
               "忙着做饭",
+              "忙着打呼噜",
               "忙着找鞋子"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           }
         ],
@@ -10759,6 +10981,15 @@
             "1-20"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -10966,21 +11197,21 @@
           {
             "q": "tummy 是什么意思？",
             "options": [
-              "肚子",
               "电视",
+              "肚子",
               "桌子"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "运动后爸爸怎么样？",
             "options": [
-              "累坏了",
               "还在看电视",
-              "开始唱歌"
+              "开始唱歌",
+              "累坏了"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -10999,6 +11230,15 @@
             "1-21"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -11198,31 +11438,31 @@
           {
             "q": "tidy 在故事里是什么意思？",
             "options": [
-              "整理",
               "躲藏",
+              "整理",
               "唱歌"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "妈妈说他们可以继续玩的条件是什么？",
             "options": [
               "先吃完点心",
-              "房间整理好",
-              "关掉所有玩具"
+              "关掉所有玩具",
+              "房间整理好"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "剧情"
           },
           {
             "q": "最后娃娃和恐龙在哪里？",
             "options": [
+              "玩具箱底",
               "窗台上",
-              "床底下",
-              "玩具箱底"
+              "床底下"
             ],
-            "answer": 2,
+            "answer": 0,
             "kind": "剧情"
           }
         ],
@@ -11241,6 +11481,13 @@
             "1-22"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -11449,21 +11696,21 @@
           {
             "q": "swing 在游乐场里是什么意思？",
             "options": [
-              "秋千",
               "滑梯",
-              "轮胎"
+              "轮胎",
+              "秋千"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
             "q": "乔治不喜欢被推得怎样？",
             "options": [
-              "太低",
               "太高",
+              "太低",
               "太快"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "剧情"
           },
           {
@@ -11492,6 +11739,15 @@
             "1-23"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -11725,21 +11981,21 @@
           {
             "q": "挂画出了麻烦后，他们要做什么？",
             "options": [
-              "修补墙面",
               "去花园玩",
+              "修补墙面",
               "把画扔掉"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "put up the picture 的意思是什么？",
             "options": [
-              "挂起画",
               "买一幅画",
-              "擦干净画"
+              "擦干净画",
+              "挂起画"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           }
         ],
@@ -11758,6 +12014,15 @@
             "1-24"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -11990,21 +12255,21 @@
           {
             "q": "beach 是什么意思？",
             "options": [
-              "海滩",
               "森林",
+              "海滩",
               "厨房"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "他们把谁埋进了沙子里？",
             "options": [
-              "猪爸爸",
               "猪妈妈",
-              "乔治"
+              "乔治",
+              "猪爸爸"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -12033,6 +12298,13 @@
             "1-25"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -12255,11 +12527,11 @@
           {
             "q": "spider 是什么意思？",
             "options": [
-              "蜘蛛",
               "水杯",
-              "楼梯"
+              "楼梯",
+              "蜘蛛"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -12275,11 +12547,11 @@
           {
             "q": "佩奇最后发现蜘蛛会伤害她吗？",
             "options": [
-              "不会",
               "会",
+              "不会",
               "不知道"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "判断"
           }
         ],
@@ -12298,6 +12570,15 @@
             "1-26"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -12567,6 +12848,15 @@
             "1-27"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -12786,21 +13076,21 @@
           {
             "q": "trolley 是什么意思？",
             "options": [
-              "购物车",
               "电视柜",
+              "购物车",
               "洗衣机"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "佩奇在超市里按什么找东西？",
             "options": [
-              "妈妈的购物清单",
               "自己的玩具箱",
-              "学校的课程表"
+              "学校的课程表",
+              "妈妈的购物清单"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -12829,6 +13119,15 @@
             "1-28"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -13046,11 +13345,11 @@
           {
             "q": "佩奇醒来得早吗？",
             "options": [
-              "很早",
               "很晚",
-              "刚中午"
+              "刚中午",
+              "很早"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -13066,11 +13365,11 @@
           {
             "q": "cake 是什么意思？",
             "options": [
-              "蛋糕",
               "小猫",
+              "蛋糕",
               "雨伞"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           }
         ],
@@ -13089,6 +13388,13 @@
             "1-29"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -13308,21 +13614,21 @@
           {
             "q": "谁先演示摄影机怎么操作？",
             "options": [
-              "佩奇",
               "乔治",
+              "佩奇",
               "猪妈妈"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "他们最后拍电影给谁？",
             "options": [
-              "猪爸爸",
               "老师",
-              "邻居"
+              "邻居",
+              "猪爸爸"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -13341,6 +13647,13 @@
             "1-30"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -13567,21 +13880,21 @@
           {
             "q": "佩佩在剧里演谁？",
             "options": [
-              "小红帽",
               "白雪公主",
+              "小红帽",
               "大灰狼"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "谁帮佩佩练习台词？",
             "options": [
-              "猪妈妈和猪爸爸",
               "猪爷爷和猪奶奶",
-              "朋友们"
+              "朋友们",
+              "猪妈妈和猪爸爸"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -13610,6 +13923,13 @@
             "1-31"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -13819,11 +14139,11 @@
           {
             "q": "bubble mixture 是什么意思？",
             "options": [
-              "泡泡液",
               "水坑",
-              "毛巾"
+              "毛巾",
+              "泡泡液"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -13839,11 +14159,11 @@
           {
             "q": "泡泡液不小心进眼睛，应该怎么做？",
             "options": [
-              "用清水冲洗并告诉大人",
               "揉眼睛",
+              "用清水冲洗并告诉大人",
               "继续吹泡泡"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "常识"
           }
         ],
@@ -13862,6 +14182,15 @@
             "1-32"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -14074,21 +14403,21 @@
           {
             "q": "艾米丽用什么发出很大的声音？",
             "options": [
-              "象鼻",
               "手",
+              "象鼻",
               "脚"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "常识"
           },
           {
             "q": "common 是什么意思？",
             "options": [
-              "共同的",
               "安静的",
-              "红色的"
+              "红色的",
+              "共同的"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           }
         ],
@@ -14107,6 +14436,15 @@
             "1-33"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -14338,21 +14676,21 @@
           {
             "q": "parrot 是什么意思？",
             "options": [
-              "鹦鹉",
               "兔子",
+              "鹦鹉",
               "乌龟"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "波莉最会做什么？",
             "options": [
-              "重复别人说的话",
               "把球踢很远",
-              "自己画画"
+              "自己画画",
+              "重复别人说的话"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -14381,6 +14719,15 @@
             "1-34"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -14597,11 +14944,11 @@
           {
             "q": "picnic 是什么意思？",
             "options": [
-              "野餐",
               "邮局",
-              "生日"
+              "生日",
+              "野餐"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -14617,11 +14964,11 @@
           {
             "q": "谁把泰迪熊送回佩奇家？",
             "options": [
-              "斑马一家",
               "棕熊一家",
+              "斑马一家",
               "兔小姐"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           }
         ],
@@ -14640,6 +14987,15 @@
             "1-35"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -14856,21 +15212,21 @@
           {
             "q": "猪爸爸让佩奇和乔治找什么？",
             "options": [
-              "泰迪熊",
               "小毯子",
+              "泰迪熊",
               "玩具车"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "当好小侦探，哪一步最有用？",
             "options": [
-              "观察并找线索",
               "不看也不问",
-              "随便猜一个地方"
+              "随便猜一个地方",
+              "观察并找线索"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "判断"
           }
         ],
@@ -14889,6 +15245,15 @@
             "1-36"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -15108,21 +15473,21 @@
           {
             "q": "乔治和理查德一开始各有什么玩具？",
             "options": [
-              "玩具恐龙",
               "玩具车",
+              "玩具恐龙",
               "积木"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "猪妈妈怎样帮助他们一起玩？",
             "options": [
-              "让他们轮流一起玩",
               "把恐龙收走",
-              "只让乔治玩"
+              "只让乔治玩",
+              "让他们轮流一起玩"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -15151,6 +15516,15 @@
             "1-37"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -15372,11 +15746,11 @@
           {
             "q": "scarecrow 是什么意思？",
             "options": [
-              "稻草人",
               "小鸟",
-              "雨靴"
+              "雨靴",
+              "稻草人"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -15392,11 +15766,11 @@
           {
             "q": "结尾时佩奇担心什么？",
             "options": [
-              "鸟儿会饿",
               "稻草人会飞走",
+              "鸟儿会饿",
               "爷爷会生病"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           }
         ],
@@ -15415,6 +15789,15 @@
             "1-38"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -15657,21 +16040,21 @@
           {
             "q": "佩奇的球被风吹到哪里？",
             "options": [
-              "池塘里",
               "树上",
+              "池塘里",
               "书包里"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "大风天去公园，哪组穿戴更合适？",
             "options": [
-              "帽子、围巾、外套",
               "泳衣、拖鞋、太阳镜",
-              "睡衣、袜子、手套"
+              "睡衣、袜子、手套",
+              "帽子、围巾、外套"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "常识"
           }
         ],
@@ -15690,6 +16073,13 @@
             "1-39"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -15924,21 +16314,21 @@
           {
             "q": "time capsule 的意思是什么？",
             "options": [
-              "时间胶囊",
               "玩具火车",
+              "时间胶囊",
               "生日蛋糕"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "孩子们发现了什么？",
             "options": [
-              "爸爸妈妈很久以前也做过时间胶囊",
               "教室里有一只恐龙",
-              "羚羊夫人丢了钥匙"
+              "羚羊夫人丢了钥匙",
+              "爸爸妈妈很久以前也做过时间胶囊"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -15967,6 +16357,13 @@
             "1-40"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -16202,11 +16599,11 @@
           {
             "q": "rock pool 是什么？",
             "options": [
-              "岩石间的小水池",
               "很高的山",
-              "会飞的车"
+              "会飞的车",
+              "岩石间的小水池"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -16222,11 +16619,11 @@
           {
             "q": "故事最后，小鱼去了哪里？",
             "options": [
-              "回到海里",
               "留在盘子里",
+              "回到海里",
               "留在岩池"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           }
         ],
@@ -16245,6 +16642,15 @@
             "1-41"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -16463,21 +16869,21 @@
           {
             "q": "瓶子要放进哪个箱子？",
             "options": [
-              "绿色回收箱",
               "红色箱",
+              "绿色回收箱",
               "蓝色箱"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "罐头盒在这一集里放进什么颜色的箱子？",
             "options": [
-              "蓝色",
               "红色",
-              "绿色"
+              "绿色",
+              "蓝色"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -16496,6 +16902,15 @@
             "1-42"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -16705,21 +17120,21 @@
           {
             "q": "pond 是什么意思？",
             "options": [
-              "池塘",
               "卧室",
+              "池塘",
               "蛋糕"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "谁没有玩具船？",
             "options": [
-              "丽贝卡兔",
               "佩奇",
-              "乔治"
+              "乔治",
+              "丽贝卡兔"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -16748,6 +17163,13 @@
             "1-43"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -16964,11 +17386,11 @@
           {
             "q": "traffic jam 是什么意思？",
             "options": [
-              "堵车",
               "午餐",
-              "花园"
+              "花园",
+              "堵车"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -16984,11 +17406,11 @@
           {
             "q": "路上车排得很长时，哪种做法更合适？",
             "options": [
-              "排队耐心等",
               "插队向前挤",
+              "排队耐心等",
               "下车乱跑"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "判断"
           }
         ],
@@ -17007,6 +17429,15 @@
             "1-44"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -17244,21 +17675,21 @@
           {
             "q": "佩奇和乔治洗澡刷牙后，谁给他们读故事？",
             "options": [
-              "猪爸爸",
               "猪爷爷",
+              "猪爸爸",
               "乔治"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "睡前哪件事更合适？",
             "options": [
-              "刷牙后听故事",
               "一直玩到很晚",
-              "不刷牙就睡"
+              "不刷牙就睡",
+              "刷牙后听故事"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "常识"
           }
         ],
@@ -17277,6 +17708,13 @@
             "1-45"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -17491,21 +17929,21 @@
           {
             "q": "prize 是什么意思？",
             "options": [
-              "奖品",
               "跑道",
+              "奖品",
               "观众"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "猪爸爸说比赛中什么最重要？",
             "options": [
               "赢奖品",
-              "参与比赛",
-              "跑得最快"
+              "跑得最快",
+              "参与比赛"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -17534,6 +17972,13 @@
             "1-46"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -17749,11 +18194,11 @@
           {
             "q": "Pedro Pony 戴着什么？",
             "options": [
-              "眼镜",
               "帽子",
-              "围巾"
+              "围巾",
+              "眼镜"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -17769,11 +18214,11 @@
           {
             "q": "eye test 是什么意思？",
             "options": [
-              "视力检查",
               "听力检查",
+              "视力检查",
               "身高检查"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           }
         ],
@@ -17792,6 +18237,13 @@
             "1-47"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -18010,10 +18462,10 @@
             "q": "“garage”是什么意思？",
             "options": [
               "加油站",
-              "车库；修车厂",
-              "超市"
+              "超市",
+              "车库；修车厂"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "词汇"
           }
         ],
@@ -18032,6 +18484,13 @@
             "1-48"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -18246,21 +18705,21 @@
           {
             "q": "故事里一家人要去哪里玩？",
             "options": [
-              "游乐场",
               "超市",
+              "游乐场",
               "学校"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "“foggy”是什么意思？",
             "options": [
-              "有雾的",
               "下雨的",
-              "刮风的"
+              "刮风的",
+              "有雾的"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -18289,6 +18748,13 @@
             "1-49"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -18495,11 +18961,11 @@
           {
             "q": "义卖会筹钱要修什么？",
             "options": [
-              "新屋顶",
               "新滑梯",
-              "新校车"
+              "新校车",
+              "新屋顶"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -18515,11 +18981,11 @@
           {
             "q": "孩子舍不得卖的是哪类玩具？",
             "options": [
-              "最喜欢的玩具",
               "破旧的衣服",
+              "最喜欢的玩具",
               "图画书"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           }
         ],
@@ -18538,6 +19004,13 @@
             "1-50"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -18760,31 +19233,31 @@
           {
             "q": "乔治一开始心情怎么样？",
             "options": [
-              "很开心",
               "有点担心",
+              "很开心",
               "很生气"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "剧情"
           },
           {
             "q": "谁陪乔治一起开心地玩水花？",
             "options": [
-              "小兔理查德",
               "小羊苏西",
+              "小兔理查德",
               "猪爸爸"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "大家发现猪爸爸很擅长什么？",
             "options": [
               "跑步",
-              "游泳和跳水",
-              "唱歌"
+              "唱歌",
+              "游泳和跳水"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -18803,6 +19276,13 @@
             "1-51"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -19013,30 +19493,30 @@
           {
             "q": "snail 是什么？",
             "options": [
-              "蜗牛",
               "蜜蜂",
+              "蜗牛",
               "花园"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "猪爷爷给孩子们看什么？",
             "options": [
-              "蜂箱",
               "鸟窝",
-              "鱼池"
+              "鱼池",
+              "蜂箱"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
             "q": "小蜜蜂是忙忙碌碌的吗？",
             "options": [
-              "是",
-              "不是"
+              "不是",
+              "是"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "判断"
           }
         ],
@@ -19055,6 +19535,13 @@
             "1-52"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -19266,11 +19753,11 @@
           {
             "q": "兔先生的工作主要和什么有关？",
             "options": [
-              "数字",
               "画画",
-              "唱歌"
+              "唱歌",
+              "数字"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -19309,6 +19796,13 @@
             "2-01"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -19531,21 +20025,21 @@
           {
             "q": "猪爷爷用什么找宝藏？",
             "options": [
-              "金属探测器",
               "放大镜",
+              "金属探测器",
               "铲子"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "他们在岛上建了什么？",
             "options": [
-              "大沙堡",
               "木屋",
-              "帐篷"
+              "帐篷",
+              "大沙堡"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -19564,6 +20058,13 @@
             "2-02"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -19768,21 +20269,21 @@
           {
             "q": "乔治为什么感冒了？",
             "options": [
-              "摘掉雨帽淋了雨",
               "喝了太多牛奶",
+              "摘掉雨帽淋了雨",
               "跳得太久"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "乔治生病后需要什么？",
             "options": [
-              "休息和温牛奶蜂蜜",
               "去游泳",
-              "吃冰淇淋"
+              "吃冰淇淋",
+              "休息和温牛奶蜂蜜"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "常识"
           },
           {
@@ -19811,6 +20312,15 @@
             "2-03"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -20018,11 +20528,11 @@
           {
             "q": "抽奖的头奖是什么？",
             "options": [
-              "热气球之旅",
               "玩具熊",
-              "生日蛋糕"
+              "生日蛋糕",
+              "热气球之旅"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -20038,11 +20548,11 @@
           {
             "q": "热气球卡住时，应该怎么做？",
             "options": [
-              "不慌张，等大人想办法",
               "大哭大闹",
+              "不慌张，等大人想办法",
               "自己跳下去"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "判断"
           }
         ],
@@ -20061,6 +20571,13 @@
             "2-04"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -20298,10 +20815,10 @@
             "q": "机器恐龙会做什么？",
             "options": [
               "会唱歌",
-              "会动会吼",
-              "会飞"
+              "会飞",
+              "会动会吼"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "常识"
           }
         ],
@@ -20320,6 +20837,13 @@
             "2-05"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -20536,21 +21060,21 @@
           {
             "q": "草长到什么程度？",
             "options": [
-              "非常长",
               "很短",
+              "非常长",
               "干枯了"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "乔治的球怎么了？",
             "options": [
-              "掉进长草里",
               "飞上天了",
-              "被猪爷爷拿走"
+              "被猪爷爷拿走",
+              "掉进长草里"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -20579,6 +21103,13 @@
             "2-06"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -20781,30 +21312,30 @@
             "q": "佐伊送给佩奇和乔治的是什么？",
             "options": [
               "普通明信片",
-              "生日派对邀请函",
-              "新玩具"
+              "新玩具",
+              "生日派对邀请函"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "剧情"
           },
           {
             "q": "“delivers”中的-s表示什么？",
             "options": [
-              "过去式",
               "复数或第三人称单数",
+              "过去式",
               "疑问句"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "词汇"
           },
           {
             "q": "收到特别邀请后，佩奇和乔治会怎样？",
             "options": [
               "生气",
-              "难过",
-              "去参加派对"
+              "去参加派对",
+              "难过"
             ],
-            "answer": 2,
+            "answer": 1,
             "kind": "判断"
           }
         ],
@@ -20823,6 +21354,13 @@
             "2-07"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -21050,10 +21588,10 @@
             "q": "漂亮的樱桃树画在哪里？",
             "options": [
               "卧室",
-              "花园",
-              "商店"
+              "商店",
+              "花园"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "常识"
           }
         ],
@@ -21072,6 +21610,13 @@
             "2-08"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -21286,21 +21831,21 @@
           {
             "q": "钟敲整点时，什么从钟里弹出来？",
             "options": [
-              "一只木头布谷鸟",
               "一只小猫",
+              "一只木头布谷鸟",
               "一个小人"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "乔治为什么没看到布谷鸟？",
             "options": [
-              "他正好没看",
               "他在睡觉",
-              "他跑出去了"
+              "他跑出去了",
+              "他正好没看"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -21329,6 +21874,13 @@
             "2-09"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -21532,11 +22084,11 @@
           {
             "q": "佩奇和乔治第一次见到谁？",
             "options": [
-              "丹尼",
               "亚历山大",
+              "丹尼",
               "克洛伊"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "剧情"
           },
           {
@@ -21566,6 +22118,13 @@
             "2-10"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -21769,21 +22328,21 @@
           {
             "q": "大家为什么都能登上小火车？",
             "options": [
-              "火车座位很多",
               "大家跑得快",
+              "火车座位很多",
               "车站很大"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "佩奇和乔治觉得格特露德怎么样？",
             "options": [
-              "世界上最棒的火车",
               "很旧很慢的火车",
-              "不能乘坐的火车"
+              "不能乘坐的火车",
+              "世界上最棒的火车"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "判断"
           }
         ],
@@ -21802,6 +22361,13 @@
             "2-11"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -22017,20 +22583,20 @@
             "q": "tandem是什么？",
             "options": [
               "单人车",
-              "双人自行车",
-              "三轮车"
+              "三轮车",
+              "双人自行车"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "词汇"
           },
           {
             "q": "must be a downhill race是什么意思？",
             "options": [
-              "可以比任何项目",
               "必须是下坡比赛",
+              "可以比任何项目",
               "不要比赛"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "判断"
           }
         ],
@@ -22049,6 +22615,15 @@
             "2-12"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -22248,11 +22823,11 @@
           {
             "q": "佩奇滑冰时发生了什么？",
             "options": [
-              "不断摔倒",
               "一直跳舞",
-              "找不到鞋"
+              "找不到鞋",
+              "不断摔倒"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -22268,11 +22843,11 @@
           {
             "q": "第一次滑冰摔倒正常吗？",
             "options": [
-              "正常",
               "完全不正常",
+              "正常",
               "不能出门"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "常识"
           }
         ],
@@ -22291,6 +22866,13 @@
             "2-13"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -22505,21 +23087,21 @@
           {
             "q": "他们的牙齿怎么样？",
             "options": [
-              "又白又干净",
               "又黄又脏",
+              "又白又干净",
               "全都掉了"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "玩具的牙齿需要什么？",
             "options": [
               "拔掉",
-              "清洗",
-              "修理"
+              "修理",
+              "清洗"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "判断"
           }
         ],
@@ -22538,6 +23120,13 @@
             "2-14"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -22729,31 +23318,31 @@
           {
             "q": "爷爷猪为男孩们建了什么？",
             "options": [
-              "小窝",
               "汽车",
+              "小窝",
               "气球"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "下雨后，大家在哪里一起玩？",
             "options": [
               "树上",
-              "泥坑",
-              "浴缸"
+              "浴缸",
+              "泥坑"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "剧情"
           },
           {
             "q": "故事最后男孩和女孩怎么样了？",
             "options": [
-              "各玩各的",
               "一起玩",
+              "各玩各的",
               "都回家了"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "判断"
           }
         ],
@@ -22772,6 +23361,13 @@
             "2-15"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -22968,11 +23564,11 @@
           {
             "q": "苏西的假想朋友是谁？",
             "options": [
-              "Leo Lion",
               "George",
-              "Daddy Pig"
+              "Daddy Pig",
+              "Leo Lion"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -23010,6 +23606,13 @@
             "2-16"
           ]
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -23224,11 +23827,11 @@
           {
             "q": "山谷里喊声被送回来叫什么？",
             "options": [
-              "回声",
               "雷声",
-              "铃声"
+              "铃声",
+              "回声"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "常识"
           }
         ],
@@ -23242,6 +23845,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -23433,21 +24043,21 @@
           {
             "q": "丽贝卡的房子在哪里？",
             "options": [
-              "山丘里面",
               "树上",
+              "山丘里面",
               "河里"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "山丘屋里用什么代替走廊？",
             "options": [
               "楼梯",
-              "隧道",
-              "电梯"
+              "电梯",
+              "隧道"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -23471,6 +24081,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -23667,11 +24284,11 @@
           {
             "q": "他们发现的第一种脚印属于谁？",
             "options": [
-              "小鸟",
               "蚂蚁",
-              "狐狸"
+              "狐狸",
+              "小鸟"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -23705,6 +24322,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -23918,21 +24542,21 @@
           {
             "q": "pen pal是什么意思？",
             "options": [
-              "笔友",
               "邻居",
+              "笔友",
               "老师"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "佩奇和德尔菲娜共同喜欢什么？",
             "options": [
-              "跳泥坑",
               "骑自行车",
-              "打枕头仗"
+              "打枕头仗",
+              "跳泥坑"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "判断"
           }
         ],
@@ -23946,6 +24570,15 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -24132,31 +24765,31 @@
           {
             "q": "佩奇在阁楼里找到了什么？",
             "options": [
-              "旧唱片机",
               "新自行车",
+              "旧唱片机",
               "生日蛋糕"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "唱片机还能不能播放？",
             "options": [
               "不能",
-              "能",
-              "没人知道"
+              "没人知道",
+              "能"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "判断"
           },
           {
             "q": "大家最后做了什么？",
             "options": [
+              "跳舞",
               "继续扔东西",
-              "一起离开",
-              "跳舞"
+              "一起离开"
             ],
-            "answer": 2,
+            "answer": 0,
             "kind": "剧情"
           }
         ],
@@ -24170,6 +24803,15 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -24380,21 +25022,21 @@
           {
             "q": "assemble最合适的中文意思是？",
             "options": [
-              "组装",
               "送走",
+              "组装",
               "猜测"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "谁帮助猪爸爸和猪妈妈组装家具？",
             "options": [
-              "斑马先生",
               "德 Delphine小姐",
-              "河马先生"
+              "河马先生",
+              "斑马先生"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "常识"
           }
         ],
@@ -24408,6 +25050,15 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -24618,31 +25269,31 @@
           {
             "q": "大家用什么生篝火？",
             "options": [
-              "树枝",
               "石头",
+              "树枝",
               "树叶"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "“I'm a bit scared.”意思是？",
             "options": [
-              "我有点害怕",
               "我有点开心",
-              "我有点累"
+              "我有点累",
+              "我有点害怕"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
             "q": "睡觉时朋友们做了什么？",
             "options": [
-              "各自帐篷睡",
               "都睡老师帐篷",
+              "各自帐篷睡",
               "回家睡"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "判断"
           }
         ],
@@ -24656,6 +25307,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -24846,11 +25504,11 @@
           {
             "q": "小船被什么困住了？",
             "options": [
-              "长芦苇",
               "石头",
-              "冰块"
+              "冰块",
+              "长芦苇"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -24866,11 +25524,11 @@
           {
             "q": "爸爸猪最后帮助了大家吗？",
             "options": [
-              "是的",
               "没有",
+              "是的",
               "不愿意"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "判断"
           }
         ],
@@ -24885,6 +25543,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -25081,10 +25746,10 @@
             "q": "佩奇和苏西为什么吵架？",
             "options": [
               "抢玩具",
-              "玩纸牌争输赢",
-              "谁跑得快"
+              "谁跑得快",
+              "玩纸牌争输赢"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -25118,6 +25783,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -25326,21 +25998,21 @@
           {
             "q": "power cut 是什么意思？",
             "options": [
-              "停电",
               "剪电线",
+              "停电",
               "开关"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "佩奇用什么当电视？",
             "options": [
               "真电视",
-              "想象中的假电视",
-              "纸盒"
+              "纸盒",
+              "想象中的假电视"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -25354,6 +26026,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -25561,10 +26240,10 @@
             "q": "George在游戏里当什么？",
             "options": [
               "球员",
-              "球童",
-              "裁判"
+              "裁判",
+              "球童"
             ],
-            "answer": 1,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -25588,6 +26267,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -25801,11 +26487,11 @@
           {
             "q": "爸爸猪用什么看星星？",
             "options": [
-              "望远镜",
               "放大镜",
-              "手电筒"
+              "手电筒",
+              "望远镜"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -25821,11 +26507,11 @@
           {
             "q": "北极星可以用来做什么？",
             "options": [
-              "辨认方向",
               "照亮房间",
+              "辨认方向",
               "预报天气"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "常识"
           }
         ],
@@ -25839,6 +26525,15 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": false,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": [
+          "金句未在节拍/例句/英文摘要中命中，无字幕源无法核验"
+        ]
       }
     },
     {
@@ -26054,19 +26749,19 @@
           {
             "q": "大家准备的是什么蛋糕？",
             "options": [
-              "巧克力蛋糕",
-              "草莓蛋糕"
+              "草莓蛋糕",
+              "巧克力蛋糕"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "惊喜能提前告诉爸爸吗？",
             "options": [
-              "能",
-              "不能"
+              "不能",
+              "能"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "判断"
           }
         ],
@@ -26080,6 +26775,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -26282,21 +26984,21 @@
           {
             "q": "佩奇去哪儿过夜？",
             "options": [
-              "佐伊·斑马家",
               "苏西·小羊家",
+              "佐伊·斑马家",
               "瑞贝卡·兔子家"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "女孩们为什么很晚才睡？",
             "options": [
-              "太兴奋一直玩游戏",
               "害怕不敢睡",
-              "家里太吵"
+              "家里太吵",
+              "太兴奋一直玩游戏"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "判断"
           },
           {
@@ -26320,6 +27022,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -26529,21 +27238,21 @@
           {
             "q": "puddles 是什么意思？",
             "options": [
-              "小水坑",
               "帽子",
-              "围巾"
+              "围巾",
+              "小水坑"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
             "q": "泥坑为什么不能跳？",
             "options": [
-              "太热了",
               "全冻住了",
+              "太热了",
               "太深了"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "剧情"
           },
           {
@@ -26567,6 +27276,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -26798,11 +27514,11 @@
           {
             "q": "“grown ups”指的是谁？",
             "options": [
-              "成年人",
               "小朋友",
-              "顾客"
+              "顾客",
+              "成年人"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           }
         ],
@@ -26816,6 +27532,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -27014,21 +27737,21 @@
           {
             "q": "彩虹的尽头有什么？",
             "options": [
-              "宝藏",
               "大海",
+              "宝藏",
               "学校"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "爸爸说彩虹会怎样？",
             "options": [
-              "移动",
               "睡觉",
-              "变红"
+              "变红",
+              "移动"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -27052,6 +27775,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -27243,11 +27973,11 @@
           {
             "q": "佩德罗在幼儿园怎么了？",
             "options": [
-              "咳嗽",
               "发烧",
-              "肚子疼"
+              "肚子疼",
+              "咳嗽"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -27281,6 +28011,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -27493,21 +28230,21 @@
           {
             "q": "爸爸猪借的那本书怎么了？",
             "options": [
-              "已经过期了",
               "被弄丢了",
+              "已经过期了",
               "被弄脏了"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "借了图书馆的书应该怎么做？",
             "options": [
-              "按时归还",
               "一直放在家里",
-              "送给朋友"
+              "送给朋友",
+              "按时归还"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "常识"
           }
         ],
@@ -27521,6 +28258,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -27716,21 +28460,21 @@
           {
             "q": "露营车按按钮后变成什么？",
             "options": [
-              "小房子",
               "小船",
+              "小房子",
               "帐篷"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "surprised 是什么意思？",
             "options": [
-              "惊讶的",
               "生气的",
-              "困的"
+              "困的",
+              "惊讶的"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -27754,6 +28498,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -27971,21 +28722,21 @@
           {
             "q": "佩奇一家去了哪里？",
             "options": [
-              "鸭子乐园",
               "动物园",
-              "海边"
+              "海边",
+              "鸭子乐园"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
             "q": "露营车最后变成了什么？",
             "options": [
-              "飞机",
               "船",
+              "飞机",
               "房子"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "剧情"
           },
           {
@@ -28009,6 +28760,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -28225,21 +28983,21 @@
           {
             "q": "compost是什么意思？",
             "options": [
-              "堆肥",
               "垃圾车",
+              "堆肥",
               "花盆"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           },
           {
             "q": "堆肥对植物有什么好处？",
             "options": [
-              "帮助植物生长",
               "让植物变冷",
-              "让植物睡觉"
+              "让植物睡觉",
+              "帮助植物生长"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "常识"
           }
         ],
@@ -28253,6 +29011,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -28473,11 +29238,11 @@
           {
             "q": "最后大家一起玩什么？",
             "options": [
-              "跳泥坑",
               "看书",
-              "搭积木"
+              "搭积木",
+              "跳泥坑"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -28501,6 +29266,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -28712,11 +29484,11 @@
           {
             "q": "爸爸猪为什么跑得飞快？",
             "options": [
-              "被黄蜂追",
               "想拿第一",
-              "赶着回家"
+              "赶着回家",
+              "被黄蜂追"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -28732,11 +29504,11 @@
           {
             "q": "wasp 是什么？",
             "options": [
-              "黄蜂",
               "蝴蝶",
+              "黄蜂",
               "蜜蜂"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           }
         ],
@@ -28750,6 +29522,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -28928,11 +29707,11 @@
           {
             "q": "爸爸的足球衫最后变成什么颜色？",
             "options": [
-              "白色",
               "粉红色",
+              "白色",
               "蓝色"
             ],
-            "answer": 1,
+            "answer": 0,
             "kind": "剧情"
           },
           {
@@ -28948,11 +29727,11 @@
           {
             "q": "“It's pink!”中 pink 是什么意思？",
             "options": [
-              "粉红色",
               "白色",
-              "绿色"
+              "绿色",
+              "粉红色"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           }
         ],
@@ -28966,6 +29745,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -29169,11 +29955,11 @@
           {
             "q": "Delphine来自哪个国家？",
             "options": [
-              "法国",
               "英国",
-              "中国"
+              "中国",
+              "法国"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "常识"
           },
           {
@@ -29189,11 +29975,11 @@
           {
             "q": "Bonjour是什么意思？",
             "options": [
-              "你好",
               "再见",
+              "你好",
               "谢谢"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           }
         ],
@@ -29207,6 +29993,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -29405,21 +30198,21 @@
           {
             "q": "故事里的公主叫什么名字？",
             "options": [
-              "佩奇",
               "苏西",
+              "佩奇",
               "瑞贝卡"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "本集的睡前故事是谁讲的？",
             "options": [
-              "爸爸猪",
               "妈妈猪",
-              "爷爷猪"
+              "爷爷猪",
+              "爸爸猪"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -29443,6 +30236,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -29668,21 +30468,21 @@
           {
             "q": "X marks the spot 里的 X 表示什么？",
             "options": [
-              "宝藏的位置",
               "一个字母",
+              "宝藏的位置",
               "一把叉子"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "常识"
           },
           {
             "q": "寻宝时大家最好怎么做？",
             "options": [
-              "一起看地图合作",
               "各自跑开",
-              "坐着等别人找"
+              "坐着等别人找",
+              "一起看地图合作"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "判断"
           }
         ],
@@ -29696,6 +30496,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -29907,21 +30714,21 @@
           {
             "q": "谁飞去叫猪奶奶？",
             "options": [
-              "波莉鹦鹉",
               "乔治",
+              "波莉鹦鹉",
               "狗爷爷"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "run aground是什么意思？",
             "options": [
-              "搁浅",
               "起飞",
-              "沉没"
+              "沉没",
+              "搁浅"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           },
           {
@@ -29945,6 +30752,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -30168,21 +30982,21 @@
           {
             "q": "山顶的‘火’其实是什么？",
             "options": [
-              "烧烤",
               "篝火",
+              "烧烤",
               "烟花"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "hose 是什么？",
             "options": [
-              "水管",
               "梯子",
-              "铃"
+              "铃",
+              "水管"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "词汇"
           }
         ],
@@ -30196,6 +31010,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -30384,11 +31205,11 @@
           {
             "q": "佩奇担心泰迪没有什么？",
             "options": [
-              "兴奋的经历",
               "新衣服",
-              "大蛋糕"
+              "大蛋糕",
+              "兴奋的经历"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -30404,11 +31225,11 @@
           {
             "q": "worried 是什么意思？",
             "options": [
-              "担心的",
               "骄傲的",
+              "担心的",
               "平静的"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "词汇"
           }
         ],
@@ -30422,6 +31243,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -30623,11 +31451,11 @@
           {
             "q": "大家见到土豆先生时心情怎样？",
             "options": [
-              "兴奋快乐",
               "生气",
-              "害怕"
+              "害怕",
+              "兴奋快乐"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "判断"
           },
           {
@@ -30651,6 +31479,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -30826,11 +31661,11 @@
           {
             "q": "谁带大家去坐火车？",
             "options": [
-              "Madame Gazelle",
               "Pedro",
-              "Peppa"
+              "Peppa",
+              "Madame Gazelle"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           },
           {
@@ -30846,11 +31681,11 @@
           {
             "q": "活动清单用来做什么？",
             "options": [
-              "打勾看到的东西",
               "当车票",
+              "打勾看到的东西",
               "折纸"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "常识"
           }
         ],
@@ -30864,6 +31699,13 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     },
     {
@@ -31054,21 +31896,21 @@
           {
             "q": "爷爷发现什么被吃了？",
             "options": [
-              "莴苣",
               "苹果",
+              "莴苣",
               "玉米"
             ],
-            "answer": 0,
+            "answer": 1,
             "kind": "剧情"
           },
           {
             "q": "谁带Peppa和George看鸡？",
             "options": [
-              "Granny Pig",
               "Miss Rabbit",
-              "Daddy Pig"
+              "Daddy Pig",
+              "Granny Pig"
             ],
-            "answer": 0,
+            "answer": 2,
             "kind": "剧情"
           }
         ],
@@ -31082,6 +31924,3005 @@
           ],
           "links_to": []
         }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
+      }
+    },
+    {
+      "ep": "3-20",
+      "day": 124,
+      "date": "2027-01-22",
+      "title": {
+        "zh": "Talent Day",
+        "en": "Talent Day"
+      },
+      "day_type": "创作日",
+      "difficulty": "中等",
+      "airdate": "2009-11-10",
+      "content": {
+        "plot": {
+          "summary": "今天是佩奇幼儿园的才艺日，羚羊夫人请每个孩子向全班展示自己的特别才艺。小朋友们一个个上前表演自己的本领，佩奇也自信地展示了自己的拿手才艺；大家互相鼓掌，教室里满是欢笑。",
+          "source": "llm",
+          "source_en": "It is Talent Day at Peppa playgroup, and Madame Gazelle wants everyone to show the class their special talent."
+        },
+        "core": {
+          "lesson": "每个人都有特别才艺，勇敢展示就值得掌声。",
+          "keywords": [
+            "才艺日",
+            "展示",
+            "幼儿园"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "才艺展示",
+          "自我表达",
+          "鼓励",
+          "幼儿园"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "幼儿园迎来才艺日，羚羊夫人宣布今天的活动。",
+            "en": "It is Talent Day at Peppa's playgroup."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "羚羊夫人请每个孩子展示自己的特别才艺。",
+            "en": "I want everyone to show the class their special talent."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "轮到自己表演时，有的孩子有点紧张。",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "佩奇自信地展示自己的拿手本领。",
+            "en": "I can jump in muddy puddles."
+          },
+          {
+            "stage": "结尾",
+            "desc": "表演结束，大家一起鼓掌，才艺日开心收场。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "紧张→快乐→骄傲",
+            "learned": "大胆展示本领就会得到掌声",
+            "say": "我的才艺是跳泥坑！"
+          },
+          {
+            "who": "羚羊夫人",
+            "emotion_path": "平静→快乐",
+            "learned": "每个孩子都有值得鼓励的才艺",
+            "say": "请展示你的特别才艺。"
+          }
+        ],
+        "words": [
+          {
+            "en": "talent",
+            "ipa": "/ˈtælənt/",
+            "zh": "才艺",
+            "level": 2,
+            "pos": "n",
+            "example": "Today is Talent Day."
+          },
+          {
+            "en": "special",
+            "ipa": "/ˈspeʃl/",
+            "zh": "特别的",
+            "level": 2,
+            "pos": "adj",
+            "example": "I want everyone to show the class their special talent."
+          },
+          {
+            "en": "everyone",
+            "ipa": "/ˈevriwʌn/",
+            "zh": "每个人",
+            "level": 1,
+            "pos": "n",
+            "example": "I want everyone to show the class their special talent."
+          },
+          {
+            "en": "show",
+            "ipa": "/ʃəʊ/",
+            "zh": "展示",
+            "level": 1,
+            "pos": "v",
+            "example": "I want everyone to show the class their special talent."
+          },
+          {
+            "en": "class",
+            "ipa": "/klɑːs/",
+            "zh": "班级",
+            "level": 1,
+            "pos": "n",
+            "example": "I want everyone to show the class their special talent."
+          },
+          {
+            "en": "playgroup",
+            "ipa": "/ˈpleɪɡruːp/",
+            "zh": "幼儿园",
+            "level": 2,
+            "pos": "n",
+            "example": "It is Talent Day at Peppa's playgroup."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Today is Talent Day.",
+            "zh": "今天是才艺日。",
+            "why": "点明主题的短句，孩子容易跟读模仿。",
+            "grammar": "一般现在时陈述句：主语+be+名词",
+            "repeat": true
+          },
+          {
+            "en": "I want everyone to show the class their special talent.",
+            "zh": "我想让每个人向全班展示自己的特别才艺。",
+            "why": "学习want sb to do和show sb sth，理解“展示才艺”。",
+            "grammar": "want+宾语+to do；show+人+物",
+            "repeat": true
+          },
+          {
+            "en": "I can jump in muddy puddles.",
+            "zh": "我会跳泥坑。",
+            "why": "用can说自己的本领，是佩奇式的自我介绍。",
+            "grammar": "can+动词原形",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "才艺日是谁宣布开始的？",
+            "expect": "羚羊夫人（Madame Gazelle）"
+          },
+          {
+            "type": "想象",
+            "q": "如果幼儿园办才艺日，你想表演什么？",
+            "expect": "孩子自由说出唱歌、跳舞、变魔术等才艺"
+          },
+          {
+            "type": "判断",
+            "q": "佩奇介绍自己的才艺时自信吗？",
+            "expect": "自信，她大方地展示自己的本领"
+          },
+          {
+            "type": "预测",
+            "q": "下一个小朋友表演时，大家会怎么做？",
+            "expect": "安静看表演，表演完一起鼓掌"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「才艺日舞台」：客厅地垫当舞台，家长当羚羊夫人点名，孩子轮流表演唱歌、跳舞或学动物叫；每表演完一起鼓掌，再换家长上场亮出才艺。",
+          "duration_min": 15,
+          "materials": [
+            "地垫或小毯子（当舞台）",
+            "纸筒（当话筒）",
+            "贴纸（当奖章）"
+          ],
+          "indoor": true,
+          "lang_en": "It is Talent Day! / My talent is ... / I can ... / Well done! / Clap your hands!"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "talent 重音在第一音节 /ˈtælənt/，结尾 t 轻读，别读成 ta-LENT。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子表演时先鼓掌再轻声示范，别急着纠正，保护表达欲。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国幼儿园常办 Talent Day 或 Show and Tell，鼓励孩子当众表达。"
+          },
+          {
+            "kind": "安全",
+            "text": "表演前清空桌角硬物、铺好地垫，避免翻跟头等危险动作。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "今天是幼儿园的什么日子？",
+            "options": [
+              "运动会",
+              "才艺日",
+              "生日会"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          },
+          {
+            "q": "羚羊夫人请大家做什么？",
+            "options": [
+              "打扫教室",
+              "睡午觉",
+              "展示特别才艺"
+            ],
+            "answer": 2,
+            "kind": "剧情"
+          },
+          {
+            "q": "别人表演时，我们应该怎么做？",
+            "options": [
+              "认真看并鼓掌",
+              "大声打断",
+              "走开"
+            ],
+            "answer": 0,
+            "kind": "常识"
+          }
+        ],
+        "review": {
+          "recall_prompt": "才艺日上，羚羊夫人请小朋友们做什么？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
+      }
+    },
+    {
+      "ep": "3-21",
+      "day": 125,
+      "date": "2027-01-23",
+      "title": {
+        "zh": "A Trip to the Moon",
+        "en": "A Trip to the Moon"
+      },
+      "day_type": "家庭日",
+      "difficulty": "中等",
+      "airdate": "2009-11-11",
+      "content": {
+        "plot": {
+          "summary": "佩奇一家去博物馆参观月亮展，乔治的好朋友小象埃德蒙也在。埃德蒙懂得很多月球知识，一路给大家讲解；佩奇和乔治看得入迷，还一起想象去月球旅行，玩得很开心。",
+          "source": "llm",
+          "source_en": "Peppa's family go to the museum's Moon Exhibition with George's friend Edmond Elephant."
+        },
+        "core": {
+          "lesson": "多问多听多学，知识让人更聪明",
+          "keywords": [
+            "museum",
+            "moon",
+            "exhibition",
+            "Edmond Elephant"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "月亮展",
+          "博物馆",
+          "好朋友",
+          "好奇心"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇一家出发去博物馆看月亮展",
+            "en": "Today, we are going to the museum."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "在展厅遇见乔治的好朋友小象埃德蒙",
+            "en": "Hello, George!"
+          },
+          {
+            "stage": "转折",
+            "desc": "埃德蒙懂很多月球知识，主动给大家讲解",
+            "en": ""
+          },
+          {
+            "stage": "小冲突",
+            "desc": "佩奇和乔治问题一个接一个，也想弄明白",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "大家一起看展品，想象坐火箭去月球",
+            "en": "Can we go to the Moon?"
+          },
+          {
+            "stage": "结尾",
+            "desc": "回家路上佩奇说还想再来博物馆",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "兴奋→好奇→快乐",
+            "learned": "月亮很远，去月球要坐火箭",
+            "say": "Can we go to the Moon?"
+          },
+          {
+            "who": "小象埃德蒙",
+            "emotion_path": "自信→开心",
+            "learned": "把知识讲给朋友听最开心",
+            "say": "The Moon is very, very far away."
+          },
+          {
+            "who": "乔治",
+            "emotion_path": "好奇→快乐",
+            "learned": "和好朋友一起看展览很幸福",
+            "say": "Moon!"
+          },
+          {
+            "who": "猪爸爸",
+            "emotion_path": "平静→快乐",
+            "learned": "孩子的每个问题都值得认真回答",
+            "say": "That is a good question."
+          }
+        ],
+        "words": [
+          {
+            "en": "museum",
+            "ipa": "/mjuˈziːəm/",
+            "zh": "博物馆",
+            "level": 2,
+            "pos": "n",
+            "example": "Today, we are going to the museum."
+          },
+          {
+            "en": "moon",
+            "ipa": "/muːn/",
+            "zh": "月亮",
+            "level": 1,
+            "pos": "n",
+            "example": "The Moon is very, very far away."
+          },
+          {
+            "en": "exhibition",
+            "ipa": "/ˌeksɪˈbɪʃn/",
+            "zh": "展览",
+            "level": 3,
+            "pos": "n",
+            "example": "This is the Moon Exhibition."
+          },
+          {
+            "en": "rocket",
+            "ipa": "/ˈrɒkɪt/",
+            "zh": "火箭",
+            "level": 2,
+            "pos": "n",
+            "example": "This is a rocket."
+          },
+          {
+            "en": "astronaut",
+            "ipa": "/ˈæstrənɔːt/",
+            "zh": "宇航员",
+            "level": 3,
+            "pos": "n",
+            "example": "The astronaut is on the Moon."
+          },
+          {
+            "en": "far away",
+            "ipa": "/fɑːr əˈweɪ/",
+            "zh": "遥远的",
+            "level": 2,
+            "pos": "phrase",
+            "example": "The Moon is very, very far away."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Today, we are going to the museum.",
+            "zh": "今天我们要去博物馆。",
+            "why": "交代出行地点，句型短，孩子容易整句跟读。",
+            "grammar": "be going to 表示将要做某事",
+            "repeat": true
+          },
+          {
+            "en": "The Moon is very, very far away.",
+            "zh": "月亮非常非常远。",
+            "why": "用very叠用强调「很远」，适合模仿语气。",
+            "grammar": "主语+be+表语（far away）",
+            "repeat": true
+          },
+          {
+            "en": "Can we go to the Moon?",
+            "zh": "我们能去月球吗？",
+            "why": "孩子爱问的句型，可换成任何想去的地方。",
+            "grammar": "can 引导的一般疑问句",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇一家今天去了哪里？",
+            "expect": "去博物馆看月亮展"
+          },
+          {
+            "type": "想象",
+            "q": "如果可以去月球，你想带什么？",
+            "expect": "自由回答，如火箭、零食、玩具"
+          },
+          {
+            "type": "判断",
+            "q": "埃德蒙懂那么多月球知识，他是不是很爱学习？",
+            "expect": "是，他爱看书、爱提问"
+          },
+          {
+            "type": "联系生活",
+            "q": "你去过博物馆吗？最喜欢看什么？",
+            "expect": "自由回答，如恐龙、太空展"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「月球展览馆」：客厅当展厅，纸箱做火箭、纸碗当头盔。孩子当讲解员小象埃德蒙，家长当游客佩奇，用英文介绍展品并提问。",
+          "duration_min": 15,
+          "materials": [
+            "纸箱",
+            "纸碗或旧头盔",
+            "彩笔",
+            "贴纸"
+          ],
+          "indoor": true,
+          "lang_en": "This is the Moon Exhibition. / The Moon is very, very far away. / Can we go to the Moon?"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "museum 重音在第二个音节，读 /mjuˈziːəm/，不要读成「缪斯姆」。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国很多博物馆免费开放，看展时小声说话、不触摸展品是基本礼貌。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子提问时先反问「你觉得呢」，再一起找答案，保护好奇心。"
+          },
+          {
+            "kind": "安全",
+            "text": "逛展厅前约定一个集合点，牵好手，不奔跑、不推挤。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "佩奇一家今天去了哪里？",
+            "options": [
+              "公园",
+              "超市",
+              "博物馆"
+            ],
+            "answer": 2,
+            "kind": "剧情"
+          },
+          {
+            "q": "谁懂得很多月球知识？",
+            "options": [
+              "小象埃德蒙",
+              "佩奇",
+              "乔治"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "「museum」是什么意思？",
+            "options": [
+              "图书馆",
+              "博物馆",
+              "游乐场"
+            ],
+            "answer": 1,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇一家在月亮展上遇到了谁？他讲了什么？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
+      }
+    },
+    {
+      "ep": "3-22",
+      "day": 126,
+      "date": "2027-01-24",
+      "title": {
+        "zh": "Grandpa at the Playground",
+        "en": "Grandpa at the Playground"
+      },
+      "day_type": "复习日",
+      "difficulty": "中等",
+      "airdate": "2009-11-12",
+      "content": {
+        "plot": {
+          "summary": "爷爷猪带佩奇和乔治去游乐场。孩子们玩滑梯、秋千和转盘都有规则，爷爷猪却不懂，抢着玩、逆向滑滑梯，还差点被转晕。佩奇和乔治一路提醒他，爷爷猪最后明白了要排队、按规则玩。",
+          "source": "llm",
+          "source_en": "Grandpa Pig takes Peppa and George to the playground, but does not understand the children's rules."
+        },
+        "core": {
+          "lesson": "玩游乐设施要排队轮流、按规则来，大人也要听孩子提醒。",
+          "keywords": [
+            "游乐场",
+            "规则",
+            "排队",
+            "爷爷猪"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "游乐规则",
+          "排队轮流",
+          "安全玩耍",
+          "理解他人"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "爷爷猪带佩奇和乔治去游乐场。",
+            "en": "Grandpa Pig is taking Peppa and George to the playground."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "孩子们排队玩滑梯，爷爷猪也想玩。",
+            "en": ""
+          },
+          {
+            "stage": "转折",
+            "desc": "爷爷猪不懂规则，滑滑梯时被卡住。",
+            "en": "Grandpa Pig is stuck."
+          },
+          {
+            "stage": "高潮",
+            "desc": "爷爷猪又去转盘上转，结果头晕了。",
+            "en": "Grandpa Pig is dizzy."
+          },
+          {
+            "stage": "结尾",
+            "desc": "佩奇和乔治提醒他，爷爷猪明白了规则。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "快乐→紧张→快乐",
+            "learned": "提醒爷爷排队和按规则玩。",
+            "say": "爷爷，要排队轮流！"
+          },
+          {
+            "who": "George",
+            "emotion_path": "快乐→害怕→快乐",
+            "learned": "跟着姐姐一起提醒爷爷。",
+            "say": "爷爷，小心！"
+          },
+          {
+            "who": "Grandpa Pig",
+            "emotion_path": "快乐→尴尬→快乐",
+            "learned": "游乐场也要听孩子的规则。",
+            "say": "我知道了，要按规则玩。"
+          }
+        ],
+        "words": [
+          {
+            "en": "playground",
+            "ipa": "/ˈpleɪɡraʊnd/",
+            "zh": "游乐场",
+            "level": 1,
+            "pos": "n",
+            "example": "Grandpa Pig is taking Peppa and George to the playground."
+          },
+          {
+            "en": "stuck",
+            "ipa": "/stʌk/",
+            "zh": "卡住的",
+            "level": 2,
+            "pos": "adj",
+            "example": "Grandpa Pig is stuck."
+          },
+          {
+            "en": "dizzy",
+            "ipa": "/ˈdɪzi/",
+            "zh": "头晕的",
+            "level": 2,
+            "pos": "adj",
+            "example": "Grandpa Pig is dizzy."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Grandpa Pig is taking Peppa and George to the playground.",
+            "zh": "爷爷猪正带佩奇和乔治去游乐场。",
+            "why": "交代地点，taking...to...表示带去。",
+            "grammar": "现在进行时：is taking",
+            "repeat": true
+          },
+          {
+            "en": "Grandpa Pig is stuck.",
+            "zh": "爷爷猪卡住了。",
+            "why": "be stuck描述卡住的状态。",
+            "grammar": "be+形容词",
+            "repeat": true
+          },
+          {
+            "en": "Grandpa Pig is dizzy.",
+            "zh": "爷爷猪头晕了。",
+            "why": "描述转晕后的感受。",
+            "grammar": "be+形容词",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "爷爷猪带佩奇和乔治去了哪里？",
+            "expect": "游乐场。"
+          },
+          {
+            "type": "联系生活",
+            "q": "你在游乐场排队时，最想先玩什么？",
+            "expect": "说出一个设施并说明要排队。"
+          },
+          {
+            "type": "判断",
+            "q": "爷爷猪不懂规则时，佩奇和乔治应该嘲笑他吗？",
+            "expect": "不应该，要礼貌提醒。"
+          },
+          {
+            "type": "预测",
+            "q": "如果爷爷猪先问清规则，他还会被卡住吗？",
+            "expect": "不会，按规则玩更安全。"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「游乐场规则小剧场」：沙发垫当滑梯，椅子当秋千，孩子当小裁判，家长当爷爷猪故意做错动作；孩子举规则牌用英文提醒，再交换角色。",
+          "duration_min": 15,
+          "materials": [
+            "沙发垫",
+            "椅子",
+            "纸",
+            "笔"
+          ],
+          "indoor": true,
+          "lang_en": "Wait your turn. / You must go down the slide the right way."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "playground重音在play，/ˈpleɪɡraʊnd/；stuck的/ʌ/短促。"
+          },
+          {
+            "kind": "文化",
+            "text": "游乐场先下后上、排队轮流，轮到别人时要等待。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子提醒大人时，先肯定他，再一起示范正确做法。"
+          },
+          {
+            "kind": "安全",
+            "text": "滑梯要坐着下滑，不推挤，不在转盘上站立。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "爷爷猪为什么不懂孩子们的游戏？",
+            "options": [
+              "因为他不懂规则",
+              "因为他太小",
+              "因为天黑了"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "玩滑梯前应该做什么？",
+            "options": [
+              "推前面的人",
+              "排队轮流",
+              "倒着爬上去"
+            ],
+            "answer": 1,
+            "kind": "常识"
+          },
+          {
+            "q": "爷爷猪被卡住后，孩子们怎么做？",
+            "options": [
+              "不管他",
+              "一起嘲笑他",
+              "提醒他按规则玩"
+            ],
+            "answer": 2,
+            "kind": "判断"
+          }
+        ],
+        "review": {
+          "recall_prompt": "爷爷猪在游乐场不懂什么？后来他明白了吗？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
+      }
+    },
+    {
+      "ep": "3-23",
+      "day": 127,
+      "date": "2027-01-25",
+      "title": {
+        "zh": "Goldie the Fish",
+        "en": "Goldie the Fish"
+      },
+      "day_type": "新剧日",
+      "difficulty": "中等",
+      "airdate": "2009-11-13",
+      "content": {
+        "plot": {
+          "summary": "佩奇发现金鱼Goldie不吃鱼食，看起来也不快乐。妈妈猪猜她可能是孤单了。于是佩奇、乔治和妈妈猪带着Goldie坐上公交车，去找仓鼠医生Dr Hamster检查。医生说她没生病，只是孤单，需要朋友。最后Goldie又快乐起来了。",
+          "source": "llm",
+          "source_en": "Goldie the Fish does not look happy and isn't eating her food, so Peppa, George and Mummy Pig take her on a bus trip to visit Dr Hamster the Vet."
+        },
+        "core": {
+          "lesson": "小动物反常要细心观察，及时带它看兽医。",
+          "keywords": [
+            "lonely",
+            "vet",
+            "goldfish",
+            "care"
+          ],
+          "emotion": "紧张"
+        },
+        "concepts": [
+          "宠物",
+          "兽医",
+          "观察",
+          "关心"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇和乔治发现Goldie不吃东西。",
+            "en": "Goldie is not eating her food."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "妈妈猪猜Goldie可能是孤单了。",
+            "en": "Perhaps Goldie is lonely."
+          },
+          {
+            "stage": "转折",
+            "desc": "一家人带Goldie坐公交车去看兽医。",
+            "en": "Let's take Goldie to the vet."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "仓鼠医生Dr Hamster给Goldie做检查。",
+            "en": "Hello, I'm Dr Hamster."
+          },
+          {
+            "stage": "高潮",
+            "desc": "医生说她没生病，只是孤单。",
+            "en": "Goldie is not ill. She is lonely."
+          },
+          {
+            "stage": "结尾",
+            "desc": "Goldie有了新伙伴，又快乐起来了。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "担心→好奇→快乐",
+            "learned": "发现金鱼反常，主动提议去看兽医",
+            "say": "Goldie is not eating her food."
+          },
+          {
+            "who": "Mummy Pig",
+            "emotion_path": "平静→关心→放心",
+            "learned": "解释孤单的意思，并带Goldie去看病",
+            "say": "Perhaps Goldie is lonely."
+          },
+          {
+            "who": "Dr Hamster",
+            "emotion_path": "平静→亲切→快乐",
+            "learned": "检查后判断Goldie没病，只是孤单",
+            "say": "Goldie is not ill. She is lonely."
+          }
+        ],
+        "words": [
+          {
+            "en": "lonely",
+            "ipa": "/ˈləʊnli/",
+            "zh": "孤单的",
+            "level": 2,
+            "pos": "adj",
+            "example": "Perhaps Goldie is lonely."
+          },
+          {
+            "en": "vet",
+            "ipa": "/vet/",
+            "zh": "兽医",
+            "level": 2,
+            "pos": "n",
+            "example": "Let's take Goldie to the vet."
+          },
+          {
+            "en": "hamster",
+            "ipa": "/ˈhæmstə(r)/",
+            "zh": "仓鼠",
+            "level": 1,
+            "pos": "n",
+            "example": "Hello, I'm Dr Hamster."
+          },
+          {
+            "en": "ill",
+            "ipa": "/ɪl/",
+            "zh": "生病的",
+            "level": 2,
+            "pos": "adj",
+            "example": "Goldie is not ill."
+          },
+          {
+            "en": "food",
+            "ipa": "/fuːd/",
+            "zh": "食物",
+            "level": 1,
+            "pos": "n",
+            "example": "Goldie is not eating her food."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Goldie is not eating her food.",
+            "zh": "Goldie不吃她的食物了。",
+            "why": "not加ing，表示此刻没在做某事。",
+            "grammar": "现在进行时否定",
+            "repeat": true
+          },
+          {
+            "en": "Perhaps Goldie is lonely.",
+            "zh": "也许Goldie是孤单了。",
+            "why": "Perhaps表示猜测，语气委婉。",
+            "grammar": "Perhaps+主语+be",
+            "repeat": true
+          },
+          {
+            "en": "Goldie is not ill. She is lonely.",
+            "zh": "Goldie没生病，她是孤单了。",
+            "why": "对比ill和lonely，分清身体和心情。",
+            "grammar": "be+形容词表状态",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "Goldie不吃东西，大家猜她怎么了？",
+            "expect": "猜她孤单了。"
+          },
+          {
+            "type": "判断",
+            "q": "Dr Hamster是给人看病的医生吗？",
+            "expect": "不是，她是给动物看病的兽医。"
+          },
+          {
+            "type": "想象",
+            "q": "如果你是佩奇，会怎么让Goldie不孤单？",
+            "expect": "给她找个伙伴，或多陪陪她。"
+          },
+          {
+            "type": "预测",
+            "q": "Goldie有了新伙伴后会做什么？",
+            "expect": "会快乐地吃东西、游来游去。"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「宠物医院」：孩子当Dr Hamster兽医，家长抱着毛绒玩偶当小病人；用玩具听诊器检查，量体温，说“Is she ill?”，再开出“多陪伴”的药方。",
+          "duration_min": 12,
+          "materials": [
+            "玩具听诊器",
+            "毛绒玩偶",
+            "小纸盒当鱼缸",
+            "纸和笔"
+          ],
+          "indoor": true,
+          "lang_en": "Is she ill? / No, she is lonely. / Look, she is eating now!"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "lonely读/ˈləʊnli/，重音在前，两个音节连读，不要读成lone-ly。"
+          },
+          {
+            "kind": "文化",
+            "text": "在英国，宠物看病也去vet，动物医生常被叫作the vet。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子发现宠物反常时，先让他观察，再一起想办法，像佩奇那样求助大人。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Goldie为什么不吃东西？",
+            "options": [
+              "她生病了",
+              "她孤单了",
+              "她吃饱了"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          },
+          {
+            "q": "谁给Goldie做检查？",
+            "options": [
+              "Miss Rabbit",
+              "Daddy Pig",
+              "Dr Hamster"
+            ],
+            "answer": 2,
+            "kind": "剧情"
+          },
+          {
+            "q": "vet是什么意思？",
+            "options": [
+              "兽医",
+              "老师",
+              "司机"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "Goldie为什么不吃东西？最后大家是怎么帮她的？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
+      }
+    },
+    {
+      "ep": "3-24",
+      "day": 128,
+      "date": "2027-01-26",
+      "title": {
+        "zh": "Funfair",
+        "en": "Funfair"
+      },
+      "day_type": "台词日",
+      "difficulty": "中等",
+      "airdate": "2009-11-16",
+      "content": {
+        "plot": {
+          "summary": "佩奇一家去游乐会玩，摊位很热闹。摊主们都说妈妈猪赢不了奖品，妈妈猪很生气，于是一个游戏一个游戏认真参加，把奖品一个个赢到手，最后一家人高高兴兴带着奖品回家。",
+          "source": "llm",
+          "source_en": "The family go to the funfair, but Mummy Pig is angry when people at the fair tell her that she will not be able to win prizes in the competitions."
+        },
+        "core": {
+          "lesson": "别小看别人，不服气就认真去试",
+          "keywords": [
+            "funfair",
+            "prize",
+            "win",
+            "angry"
+          ],
+          "emotion": "生气"
+        },
+        "concepts": [
+          "游乐会",
+          "摊位游戏",
+          "赢奖品",
+          "不服气"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇一家来到热闹的游乐会，摊主大声吆喝",
+            "en": "Roll up! Roll up!"
+          },
+          {
+            "stage": "铺垫",
+            "desc": "摊位游戏赢了就有奖品，佩奇很想赢",
+            "en": "Hook a duck and win a prize!"
+          },
+          {
+            "stage": "转折",
+            "desc": "摊主说妈妈猪赢不了奖品，妈妈猪生气了",
+            "en": "Mummy Pig is very angry."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "摊主们还是说妈妈猪赢不了，妈妈猪不服气",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "妈妈猪认真玩每一个游戏，奖品一个接一个赢",
+            "en": ""
+          },
+          {
+            "stage": "结尾",
+            "desc": "大家为妈妈猪鼓掌，抱着奖品开心回家",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "妈妈猪",
+            "emotion_path": "生气→平静→快乐",
+            "learned": "别人说不行，就用行动证明",
+            "say": "I can win a prize!"
+          },
+          {
+            "who": "佩奇",
+            "emotion_path": "期待→紧张→快乐",
+            "learned": "妈妈真厉害，我也要试试",
+            "say": "Well done, Mummy!"
+          },
+          {
+            "who": "摊主",
+            "emotion_path": "得意→惊讶",
+            "learned": "不能随便小看别人",
+            "say": "Roll up! Roll up!"
+          }
+        ],
+        "words": [
+          {
+            "en": "funfair",
+            "ipa": "/ˈfʌnfeə/",
+            "zh": "游乐会",
+            "level": 2,
+            "pos": "n",
+            "example": "Peppa and her family are going to the funfair."
+          },
+          {
+            "en": "prize",
+            "ipa": "/praɪz/",
+            "zh": "奖品",
+            "level": 1,
+            "pos": "n",
+            "example": "Hook a duck and win a prize!"
+          },
+          {
+            "en": "win",
+            "ipa": "/wɪn/",
+            "zh": "赢",
+            "level": 1,
+            "pos": "v",
+            "example": "Hook a duck and win a prize!"
+          },
+          {
+            "en": "angry",
+            "ipa": "/ˈæŋɡri/",
+            "zh": "生气的",
+            "level": 1,
+            "pos": "adj",
+            "example": "Mummy Pig is very angry."
+          },
+          {
+            "en": "roll up",
+            "ipa": "/rəʊl ʌp/",
+            "zh": "快来呀，快来瞧",
+            "level": 2,
+            "pos": "phrase",
+            "example": "Roll up! Roll up!"
+          }
+        ],
+        "lines": [
+          {
+            "en": "Hook a duck and win a prize!",
+            "zh": "钓鸭子，赢奖品！",
+            "why": "摊主的吆喝句，两个动作用 and 连起来，说起来很有节奏。",
+            "grammar": "祈使句+and+动词原形",
+            "repeat": true
+          },
+          {
+            "en": "Roll up! Roll up!",
+            "zh": "快来呀！快来呀！",
+            "why": "英国集市摊主招呼客人的说法，重复两次更热闹。",
+            "grammar": "祈使句重复",
+            "repeat": true
+          },
+          {
+            "en": "Mummy Pig is very angry.",
+            "zh": "妈妈猪很生气。",
+            "why": "描述情绪的常用句型，very 加强语气。",
+            "grammar": "主语+be+very+形容词",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "游乐会上，谁说妈妈猪赢不了奖品？",
+            "expect": "游乐会上的摊主们"
+          },
+          {
+            "type": "情绪",
+            "q": "别人说妈妈猪赢不了，她为什么生气？",
+            "expect": "她觉得不服气，想证明自己能赢"
+          },
+          {
+            "type": "想象",
+            "q": "如果你去游乐会，最想玩哪个摊位游戏？",
+            "expect": "说出一个游戏并讲讲为什么想玩"
+          },
+          {
+            "type": "预测",
+            "q": "如果妈妈猪不生气、不参加游戏，会怎样？",
+            "expect": "就拿不到奖品，空手回家了"
+          }
+        ],
+        "play": {
+          "activity": "客厅摆三个摊位：袜子团当小鸭子「钓鸭子」，纸杯叠高当「套圈」，抱枕当沙袋「敲铃」。家长当摊主喊 Roll up! Roll up!，孩子当妈妈猪轮流挑战，每赢一次得一张贴纸当奖品。",
+          "duration_min": 15,
+          "materials": [
+            "袜子团",
+            "纸杯",
+            "抱枕",
+            "贴纸",
+            "纸盘"
+          ],
+          "indoor": true,
+          "lang_en": "Roll up! Roll up! Hook a duck and win a prize!"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "prize /praɪz/ 的双元音要从 a 滑向 ɪ，别读成「普莱斯」。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子被说「你不行」时，可以学妈妈猪用行动证明，家长多给尝试机会。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国游乐会 funfair 有钓鸭子、敲铃等传统摊位，赢了有小奖品。"
+          },
+          {
+            "kind": "安全",
+            "text": "玩敲铃游戏时抱枕别碰到脸，家长在旁边护着。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "游乐会上，谁赢了很多奖品？",
+            "options": [
+              "佩奇",
+              "摊主",
+              "妈妈猪"
+            ],
+            "answer": 2,
+            "kind": "剧情"
+          },
+          {
+            "q": "妈妈猪为什么生气？",
+            "options": [
+              "别人说她赢不了奖品",
+              "没人跟她说话",
+              "奖品太小"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "prize 是什么意思？",
+            "options": [
+              "价格",
+              "奖品",
+              "鸭子"
+            ],
+            "answer": 1,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "游乐会上，摊主说妈妈猪赢不了什么？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
+      }
+    },
+    {
+      "ep": "3-25",
+      "day": 129,
+      "date": "2027-01-27",
+      "title": {
+        "zh": "Numbers",
+        "en": "Numbers"
+      },
+      "day_type": "单词日",
+      "difficulty": "中等",
+      "airdate": "2009-11-17",
+      "content": {
+        "plot": {
+          "summary": "Peppa和朋友们在羚羊夫人的幼儿园里玩数数游戏，大家轮流数班上的小朋友、数手指和玩具，一个一个认真数，学会了数数字，玩得非常开心。",
+          "source": "llm",
+          "source_en": "Peppa and her friends learn how to count through playing games at Madame Gazelle's playschool."
+        },
+        "core": {
+          "lesson": "数数要一个一个慢慢数，才不会数错。",
+          "keywords": [
+            "count",
+            "number",
+            "children",
+            "again"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "数数",
+          "幼儿园",
+          "数字",
+          "游戏"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "羚羊夫人宣布今天要玩数数游戏。",
+            "en": "Today, we are going to count."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "大家先一起数一数班上有几个小朋友。",
+            "en": "Let's count the children."
+          },
+          {
+            "stage": "转折",
+            "desc": "有人数得太快，把小朋友数错了。",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "大家一个一个慢慢数，一起数手指和玩具。",
+            "en": "One, two, three..."
+          },
+          {
+            "stage": "解决",
+            "desc": "这次数对了，羚羊夫人表扬了大家。",
+            "en": ""
+          },
+          {
+            "stage": "结尾",
+            "desc": "孩子们还想再玩一次数数游戏。",
+            "en": "Let's count again."
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "开心→紧张→开心",
+            "learned": "一个一个慢慢数才数得准。",
+            "say": "Let's count the children."
+          },
+          {
+            "who": "Madame Gazelle",
+            "emotion_path": "平静→开心→骄傲",
+            "learned": "孩子们数对了，很值得表扬。",
+            "say": "Today, we are going to count."
+          },
+          {
+            "who": "朋友们",
+            "emotion_path": "开心→失落→开心",
+            "learned": "轮流数数，大家一起才能数对。",
+            "say": "Let's count again."
+          }
+        ],
+        "words": [
+          {
+            "en": "count",
+            "ipa": "/kaʊnt/",
+            "zh": "数",
+            "level": 2,
+            "pos": "v",
+            "example": "Let's count the children."
+          },
+          {
+            "en": "number",
+            "ipa": "/ˈnʌmbə/",
+            "zh": "数字",
+            "level": 2,
+            "pos": "n",
+            "example": "What number is this?"
+          },
+          {
+            "en": "how many",
+            "ipa": "/haʊ ˈmeni/",
+            "zh": "有多少",
+            "level": 2,
+            "pos": "phrase",
+            "example": "How many children are there?"
+          },
+          {
+            "en": "children",
+            "ipa": "/ˈtʃɪldrən/",
+            "zh": "孩子们",
+            "level": 2,
+            "pos": "n",
+            "example": "Let's count the children."
+          },
+          {
+            "en": "again",
+            "ipa": "/əˈɡen/",
+            "zh": "再一次",
+            "level": 2,
+            "pos": "adv",
+            "example": "Let's count again."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Let's count the children.",
+            "zh": "我们来数一数小朋友吧。",
+            "why": "用Let's提议一起做某事，孩子最容易模仿。",
+            "grammar": "Let's + 动词原形",
+            "repeat": true
+          },
+          {
+            "en": "How many children are there?",
+            "zh": "一共有几个小朋友？",
+            "why": "问数量用How many，是本集核心句型。",
+            "grammar": "How many + 复数名词 + are there?",
+            "repeat": true
+          },
+          {
+            "en": "One, two, three...",
+            "zh": "一、二、三……",
+            "why": "数数时一句一句跟着念，节奏感强。",
+            "grammar": "数词连用",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "羚羊夫人带大家在幼儿园玩什么游戏？",
+            "expect": "数数游戏，大家一起数小朋友和玩具。"
+          },
+          {
+            "type": "判断",
+            "q": "数数时数得太快，容易数错吗？",
+            "expect": "容易，要一个一个慢慢数才准确。"
+          },
+          {
+            "type": "想象",
+            "q": "如果让你来数，你想先数什么？",
+            "expect": "数积木/数水果/数手指，说出一样并数一数。"
+          },
+          {
+            "type": "预测",
+            "q": "数对了以后，羚羊夫人会说什么？",
+            "expect": "她会表扬大家，并让大家再数一次。"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「数一数」：家长当羚羊夫人，把玩具或水果排成一排，孩子当小朋友，用英文one, two, three数；数对了就鼓掌，再换成数手指、数楼梯。",
+          "duration_min": 10,
+          "materials": [
+            "积木",
+            "玩具小汽车",
+            "水果",
+            "纸和笔"
+          ],
+          "indoor": true,
+          "lang_en": "Let's count the ...! / How many ... are there?"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "count里的/aʊ/要张大嘴，像“啊呜”连起来，别读成“康特”。"
+          },
+          {
+            "kind": "育儿",
+            "text": "上下楼、摆碗筷时随口数一数，让数数变成生活里的小游戏。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国幼儿园常念儿歌One, two, buckle my shoe，用节奏帮孩子记数数。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "羚羊夫人带大家玩什么游戏？",
+            "options": [
+              "数数",
+              "捉迷藏",
+              "画画"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "“How many”是在问什么？",
+            "options": [
+              "几点了",
+              "有几个",
+              "在哪里"
+            ],
+            "answer": 1,
+            "kind": "词汇"
+          },
+          {
+            "q": "怎样数才数得准？",
+            "options": [
+              "随便猜",
+              "跳着数",
+              "一个一个数"
+            ],
+            "answer": 2,
+            "kind": "判断"
+          }
+        ],
+        "review": {
+          "recall_prompt": "羚羊夫人教大家玩什么游戏？我们一起数一数好吗？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
+      }
+    },
+    {
+      "ep": "3-26",
+      "day": 130,
+      "date": "2027-01-28",
+      "title": {
+        "zh": "Digging Up the Road",
+        "en": "Digging Up the Road"
+      },
+      "day_type": "动手日",
+      "difficulty": "中等",
+      "airdate": "2009-11-18",
+      "content": {
+        "plot": {
+          "summary": "佩奇和爸爸妈妈、乔治一起开车去游乐场，可是牛先生和工人们正在挖路。爸爸猪只好换一条路走，没想到那条路也被挖开了，一家人绕来绕去，只好继续找去游乐场的路。",
+          "source": "llm",
+          "source_en": "Peppa and her family are trying to get to the playground, but Mr Bull and his team are digging up the road."
+        },
+        "core": {
+          "lesson": "路被挡住时，可以换一条路再试。",
+          "keywords": [
+            "挖路",
+            "绕路",
+            "游乐场",
+            "施工"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "挖路施工",
+          "绕道而行",
+          "游乐场"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇一家出发去游乐场。",
+            "en": "Peppa and her family are going to the playground."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "路上牛先生正在挖路。",
+            "en": "The road is being dug up."
+          },
+          {
+            "stage": "转折",
+            "desc": "爸爸猪决定换一条路走。",
+            "en": "We'll have to go another way."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "换了路，又碰上牛先生在挖路。",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "路上出现一个大坑，车子过不去。",
+            "en": "It's a big hole."
+          },
+          {
+            "stage": "结尾",
+            "desc": "一家人继续绕路，去找游乐场。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "期待→失望→快乐",
+            "learned": "路被挖了可以换一条路走。",
+            "say": "We'll have to go another way."
+          },
+          {
+            "who": "爸爸猪",
+            "emotion_path": "平静→无奈→平静",
+            "learned": "遇到障碍不着急，慢慢找路。",
+            "say": "We'll have to go another way."
+          },
+          {
+            "who": "牛先生",
+            "emotion_path": "快乐→快乐",
+            "learned": "挖路时要提醒大家绕行。",
+            "say": "The road is being dug up."
+          }
+        ],
+        "words": [
+          {
+            "en": "playground",
+            "ipa": "/ˈpleɪɡraʊnd/",
+            "zh": "游乐场",
+            "level": 1,
+            "pos": "n",
+            "example": "Peppa and her family are going to the playground."
+          },
+          {
+            "en": "road",
+            "ipa": "/rəʊd/",
+            "zh": "路，马路",
+            "level": 1,
+            "pos": "n",
+            "example": "The road is being dug up."
+          },
+          {
+            "en": "another",
+            "ipa": "/əˈnʌðə(r)/",
+            "zh": "另一个，另外的",
+            "level": 2,
+            "pos": "adj",
+            "example": "We'll have to go another way."
+          },
+          {
+            "en": "hole",
+            "ipa": "/həʊl/",
+            "zh": "洞，坑",
+            "level": 2,
+            "pos": "n",
+            "example": "It's a big hole."
+          },
+          {
+            "en": "team",
+            "ipa": "/tiːm/",
+            "zh": "小队，团队",
+            "level": 2,
+            "pos": "n",
+            "example": "Mr Bull and his team are digging up the road."
+          }
+        ],
+        "lines": [
+          {
+            "en": "The road is being dug up.",
+            "zh": "这条路正在被挖开。",
+            "why": "现在进行时的被动语态，说眼前正在发生的事。",
+            "grammar": "be being done",
+            "repeat": true
+          },
+          {
+            "en": "We'll have to go another way.",
+            "zh": "我们得走另一条路了。",
+            "why": "will have to 表示“将不得不”，another way 是很常用的搭配。",
+            "grammar": "will have to + 动词原形",
+            "repeat": true
+          },
+          {
+            "en": "It's a big hole.",
+            "zh": "这是一个好大的坑。",
+            "why": "It's + 名词，用来介绍眼前看到的东西。",
+            "grammar": "It's + a + adj. + n.",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇一家为什么去不了游乐场？",
+            "expect": "牛先生和工人在挖路。"
+          },
+          {
+            "type": "想象",
+            "q": "如果你是牛先生，挖路时会怎么提醒大家？",
+            "expect": "例如：这条路在挖，请走另一条路。"
+          },
+          {
+            "type": "判断",
+            "q": "遇到挖路，换一条路走是好办法吗？",
+            "expect": "是，可以试着绕道。"
+          },
+          {
+            "type": "预测",
+            "q": "他们最后能到游乐场吗？",
+            "expect": "能，只要一直找路。"
+          }
+        ],
+        "play": {
+          "activity": "在家玩“挖路小工地”：地垫上摆积木当马路，家长扮牛先生搬开积木“挖路”，孩子开玩具车说“The road is being dug up.”并绕道去找游乐场。",
+          "duration_min": 10,
+          "materials": [
+            "积木",
+            "纸箱",
+            "玩具车",
+            "地垫"
+          ],
+          "indoor": true,
+          "lang_en": "The road is being dug up. We'll have to go another way!"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "another 的重音在第二音节：/əˈnʌðə/，不要读成“阿-nother”。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国修路时，工人常戴安全帽、开挖掘机，旁边会放绕行提示牌。"
+          },
+          {
+            "kind": "育儿",
+            "text": "路上遇到施工，可以和孩子一起看看，再商量怎么绕路。"
+          },
+          {
+            "kind": "安全",
+            "text": "提醒孩子不要靠近真实工地和挖掘机，要牵着大人的手。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "谁在路上挖路？",
+            "options": [
+              "兔小姐",
+              "牛先生",
+              "土豆先生"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          },
+          {
+            "q": "hole 是什么意思？",
+            "options": [
+              "帽子",
+              "马路",
+              "洞，坑"
+            ],
+            "answer": 2,
+            "kind": "词汇"
+          },
+          {
+            "q": "佩奇一家要去哪里？",
+            "options": [
+              "游乐场",
+              "学校",
+              "超市"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇一家为什么去不了游乐场？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
+      }
+    },
+    {
+      "ep": "3-27",
+      "day": 131,
+      "date": "2027-01-29",
+      "title": {
+        "zh": "Freddy Fox",
+        "en": "Freddy Fox"
+      },
+      "day_type": "创作日",
+      "difficulty": "中等",
+      "airdate": "2010-09-24",
+      "content": {
+        "plot": {
+          "summary": "佩奇和朋友们一起玩捉迷藏，大家数完数后各自找地方躲起来。轮到弗雷迪·福克斯时，他不用眼睛，只靠超级灵敏的鼻子就把藏在各处的朋友一个个闻了出来，成了最会玩这个游戏的人。",
+          "source": "llm",
+          "source_en": "Peppa and her friends are playing hide and seek, but it's Freddy Fox with his super smelling nose who is the best at playing that game."
+        },
+        "core": {
+          "lesson": "每个人都有自己的本领，用好它就能帮到大家。",
+          "keywords": [
+            "捉迷藏",
+            "鼻子",
+            "狐狸",
+            "本领"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "捉迷藏",
+          "嗅觉",
+          "本领",
+          "游戏"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇和朋友们决定一起玩捉迷藏。",
+            "en": "Let's play hide and seek."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "大家数完数，各自找地方躲起来。",
+            "en": "One, two, three... ten."
+          },
+          {
+            "stage": "转折",
+            "desc": "轮到弗雷迪，他亮出自己超级灵敏的鼻子。",
+            "en": "Freddy Fox has got a super smelling nose."
+          },
+          {
+            "stage": "高潮",
+            "desc": "弗雷迪不用眼睛，光靠闻就找到了所有朋友。",
+            "en": "I can smell you!"
+          },
+          {
+            "stage": "结尾",
+            "desc": "大家笑着夸弗雷迪最会玩捉迷藏。",
+            "en": "Freddy Fox is the best at this game."
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "兴奋→惊讶→佩服",
+            "learned": "好朋友各有各的本领。",
+            "say": "Let's play hide and seek."
+          },
+          {
+            "who": "弗雷迪·福克斯",
+            "emotion_path": "平静→专注→骄傲",
+            "learned": "用好自己的鼻子就能赢。",
+            "say": "I can smell you!"
+          },
+          {
+            "who": "乔治和苏西等朋友",
+            "emotion_path": "紧张→惊讶→快乐",
+            "learned": "被一下子找到也很好玩。",
+            "say": "Wow!"
+          }
+        ],
+        "words": [
+          {
+            "en": "fox",
+            "ipa": "/fɒks/",
+            "zh": "狐狸",
+            "level": 1,
+            "pos": "n",
+            "example": "Freddy Fox has got a super smelling nose."
+          },
+          {
+            "en": "hide",
+            "ipa": "/haɪd/",
+            "zh": "躲藏",
+            "level": 1,
+            "pos": "v",
+            "example": "Let's play hide and seek."
+          },
+          {
+            "en": "seek",
+            "ipa": "/siːk/",
+            "zh": "寻找",
+            "level": 2,
+            "pos": "v",
+            "example": "Let's play hide and seek."
+          },
+          {
+            "en": "nose",
+            "ipa": "/nəʊz/",
+            "zh": "鼻子",
+            "level": 1,
+            "pos": "n",
+            "example": "Freddy Fox has got a super smelling nose."
+          },
+          {
+            "en": "smell",
+            "ipa": "/smel/",
+            "zh": "闻",
+            "level": 1,
+            "pos": "v",
+            "example": "I can smell you!"
+          },
+          {
+            "en": "best",
+            "ipa": "/best/",
+            "zh": "最好的",
+            "level": 1,
+            "pos": "adj",
+            "example": "Freddy Fox is the best at this game."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Let's play hide and seek.",
+            "zh": "我们来玩捉迷藏吧。",
+            "why": "邀请朋友一起玩的常用句，简单好模仿。",
+            "grammar": "Let's + 动词原形，表示提议。",
+            "repeat": true
+          },
+          {
+            "en": "I can smell you!",
+            "zh": "我能闻到你！",
+            "why": "游戏里的关键句子，可以边闻边说。",
+            "grammar": "can + 动词原形，表示能力。",
+            "repeat": true
+          },
+          {
+            "en": "Freddy Fox has got a super smelling nose.",
+            "zh": "弗雷迪·福克斯有个超级灵敏的鼻子。",
+            "why": "介绍别人本领的句型，可换成自己的朋友。",
+            "grammar": "have got 表示拥有；形容词修饰名词。",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "玩捉迷藏时，谁靠鼻子找到了大家？",
+            "expect": "弗雷迪·福克斯。"
+          },
+          {
+            "type": "预测",
+            "q": "如果弗雷迪闭上眼睛，他还能闻到朋友吗？",
+            "expect": "能，他的鼻子超级灵。"
+          },
+          {
+            "type": "想象",
+            "q": "你想拥有什么本领来玩游戏？",
+            "expect": "跑得快、跳得高、眼睛尖等。"
+          },
+          {
+            "type": "情绪",
+            "q": "被一下子就找到，朋友们心情怎样？",
+            "expect": "惊讶，又觉得好玩。"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「闻味捉迷藏」：家长把玩具或水果藏在沙发边，孩子闭眼用鼻子找，找到后用英文说 I can smell it! 再交换角色，让孩子藏、家长找。",
+          "duration_min": 10,
+          "materials": [
+            "毛绒玩具",
+            "水果或饼干",
+            "小毛巾"
+          ],
+          "indoor": true,
+          "lang_en": "I can smell it! / I found you!"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "smell /smel/ 结尾的 /l/ 舌尖轻抵上齿龈，不要读成“斯梅欧”。"
+          },
+          {
+            "kind": "文化",
+            "text": "捉迷藏英文叫 hide and seek，是英美孩子最常玩的游戏之一。"
+          },
+          {
+            "kind": "育儿",
+            "text": "玩完多问“你玩得开心吗”，少问“谁赢了”，孩子更愿意再玩一次。"
+          },
+          {
+            "kind": "安全",
+            "text": "室内玩捉迷藏先收好桌角和易碎物，别藏在衣柜或洗衣机里。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "谁靠鼻子最擅长捉迷藏？",
+            "options": [
+              "佩奇",
+              "乔治",
+              "弗雷迪·福克斯"
+            ],
+            "answer": 2,
+            "kind": "剧情"
+          },
+          {
+            "q": "I can smell you! 的意思是？",
+            "options": [
+              "我能闻到你",
+              "我能看见你",
+              "我能听到你"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          },
+          {
+            "q": "捉迷藏的英文是？",
+            "options": [
+              "peek a boo",
+              "hide and seek",
+              "run and jump"
+            ],
+            "answer": 1,
+            "kind": "常识"
+          }
+        ],
+        "review": {
+          "recall_prompt": "玩捉迷藏时，弗雷迪用什么本领找到大家？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
+      }
+    },
+    {
+      "ep": "3-28",
+      "day": 132,
+      "date": "2027-01-30",
+      "title": {
+        "zh": "Whistling",
+        "en": "Whistling"
+      },
+      "day_type": "家庭日",
+      "difficulty": "中等",
+      "airdate": "2010-09-24",
+      "content": {
+        "plot": {
+          "summary": "佩奇在花园里试着吹口哨，却只发出噗噗声。她问妈妈、爸爸和乔治会不会吹，妈妈和爸爸都会，乔治不会。她又打电话问苏西，苏西也会。佩奇觉得自己不会吹口哨，很难过；后来她听到乔治吹口哨，发现乔治其实会吹。",
+          "source": "llm",
+          "source_en": "Peppa tries to learn how to whistle after she realises that seemingly everyone but her can do it."
+        },
+        "core": {
+          "lesson": "不会的事可以慢慢学，失败时别急着难过。",
+          "keywords": [
+            "吹口哨",
+            "尝试",
+            "鼓励"
+          ],
+          "emotion": "失落"
+        },
+        "concepts": [
+          "学吹口哨",
+          "家人朋友",
+          "情绪变化"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇在花园里试着吹口哨，却只发出噗噗声。",
+            "en": "I can't whistle."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "佩奇问妈妈和爸爸会不会吹，他们都吹给她听。",
+            "en": "Mummy, can you whistle?"
+          },
+          {
+            "stage": "小冲突",
+            "desc": "佩奇问乔治，乔治不会，佩奇说乔治太小。",
+            "en": "George is too little."
+          },
+          {
+            "stage": "转折",
+            "desc": "佩奇打电话问苏西，苏西也会吹口哨。",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "佩奇觉得自己不会吹口哨，心里很难过。",
+            "en": ""
+          },
+          {
+            "stage": "结尾",
+            "desc": "佩奇听到乔治吹口哨，发现乔治其实会吹。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "快乐→失落→惊喜",
+            "learned": "不会吹口哨也可以慢慢学",
+            "say": "I can't whistle."
+          },
+          {
+            "who": "Mummy Pig",
+            "emotion_path": "平静→鼓励",
+            "learned": "耐心回应孩子的提问",
+            "say": "Yes, I can whistle."
+          },
+          {
+            "who": "Daddy Pig",
+            "emotion_path": "平静→鼓励",
+            "learned": "用示范给孩子信心",
+            "say": "Yes, I can whistle."
+          },
+          {
+            "who": "Suzy Sheep",
+            "emotion_path": "平静→友好",
+            "learned": "朋友之间互相鼓励",
+            "say": "Yes, I can whistle."
+          }
+        ],
+        "words": [
+          {
+            "en": "whistle",
+            "ipa": "/ˈwɪsl/",
+            "zh": "吹口哨",
+            "level": 2,
+            "pos": "v",
+            "example": "I can whistle."
+          },
+          {
+            "en": "can",
+            "ipa": "/kæn/",
+            "zh": "能；会",
+            "level": 1,
+            "pos": "v",
+            "example": "Can you whistle?"
+          },
+          {
+            "en": "can't",
+            "ipa": "/kɑːnt/",
+            "zh": "不能；不会",
+            "level": 1,
+            "pos": "phrase",
+            "example": "I can't whistle."
+          },
+          {
+            "en": "little",
+            "ipa": "/ˈlɪtl/",
+            "zh": "小的",
+            "level": 1,
+            "pos": "adj",
+            "example": "George is too little."
+          },
+          {
+            "en": "Mummy",
+            "ipa": "/ˈmʌmi/",
+            "zh": "妈妈",
+            "level": 1,
+            "pos": "n",
+            "example": "Mummy, can you whistle?"
+          }
+        ],
+        "lines": [
+          {
+            "en": "I can whistle.",
+            "zh": "我会吹口哨。",
+            "why": "佩奇先自信地宣布自己会吹口哨。",
+            "grammar": "can + 动词原形",
+            "repeat": true
+          },
+          {
+            "en": "I can't whistle.",
+            "zh": "我不会吹口哨。",
+            "why": "尝试失败后，佩奇说出自己的失落。",
+            "grammar": "can't + 动词原形",
+            "repeat": true
+          },
+          {
+            "en": "Can you whistle?",
+            "zh": "你会吹口哨吗？",
+            "why": "佩奇用一般疑问句询问别人。",
+            "grammar": "Can + 主语 + 动词原形?",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇问过哪些人会不会吹口哨？",
+            "expect": "妈妈、爸爸、乔治和苏西"
+          },
+          {
+            "type": "判断",
+            "q": "佩奇认为乔治不会吹口哨，是因为他太小吗？",
+            "expect": "是，佩奇这样认为"
+          },
+          {
+            "type": "想象",
+            "q": "如果你也不会吹口哨，你会先请谁教你？",
+            "expect": "说出一个人并说明理由"
+          },
+          {
+            "type": "预测",
+            "q": "佩奇一直练习，最后可能学会吹口哨吗？",
+            "expect": "可能，坚持练习就有机会"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「口哨小老师」：家长先示范吹口哨，不会就用纸哨或吸管吹气；孩子当小老师教毛绒玩具，每轮说 I can whistle. 或 I can't whistle.，再互换角色，鼓励慢慢试。",
+          "duration_min": 10,
+          "materials": [
+            "纸哨或吸管",
+            "毛绒玩具",
+            "小镜子"
+          ],
+          "indoor": true,
+          "lang_en": "I can whistle. / I can't whistle. / Can you whistle?"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "whistle 的 t 不发音，读 /ˈwɪsl/，尾音要轻。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子说不会时，先共情，再拆成小步骤陪他试。"
+          },
+          {
+            "kind": "安全",
+            "text": "用纸哨或吸管练习时，别让孩子含着物件跑动。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "佩奇一开始会吹口哨吗？",
+            "options": [
+              "不会",
+              "会"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "“I can't whistle.”是什么意思？",
+            "options": [
+              "我会吹口哨",
+              "我不会吹口哨"
+            ],
+            "answer": 1,
+            "kind": "词汇"
+          },
+          {
+            "q": "佩奇觉得乔治不会吹口哨是因为什么？",
+            "options": [
+              "他太小",
+              "他太累"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇为什么难过？她后来发现了什么？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
+      }
+    },
+    {
+      "ep": "3-29",
+      "day": 133,
+      "date": "2027-01-31",
+      "title": {
+        "zh": "Doctor Hamster's Tortoise",
+        "en": "Doctor Hamster's Tortoise"
+      },
+      "day_type": "复习日",
+      "difficulty": "中等",
+      "airdate": "2010-09-27",
+      "content": {
+        "plot": {
+          "summary": "仓鼠医生来到佩奇的幼儿园，向小朋友展示她的宠物乌龟Tiddles。Tiddles慢慢爬走不见了，大家帮忙寻找，最后兔子老师把它平安找回。",
+          "source": "llm",
+          "source_en": "Doctor Hamster the vet comes to Peppa's playgroup to show the children her pets. Tiddles the tortoise 'runs' away but Ms. Rabbit rescues him."
+        },
+        "core": {
+          "lesson": "宠物走失别慌，仔细观察并请人帮忙。",
+          "keywords": [
+            "tortoise",
+            "vet",
+            "slow",
+            "find"
+          ],
+          "emotion": "紧张"
+        },
+        "concepts": [
+          "宠物",
+          "兽医",
+          "乌龟",
+          "走失"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "仓鼠医生来幼儿园展示宠物。",
+            "en": "Doctor Hamster is a vet."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "她介绍宠物乌龟Tiddles，说乌龟很慢。",
+            "en": "Tortoises are very slow."
+          },
+          {
+            "stage": "转折",
+            "desc": "Tiddles慢慢爬走，大家发现它不见了。",
+            "en": "Tiddles has run away."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "孩子们和兔子老师一起寻找Tiddles。",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "兔子老师找到Tiddles并把它带回。",
+            "en": ""
+          },
+          {
+            "stage": "结尾",
+            "desc": "Tiddles平安回来，大家放心。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "仓鼠医生",
+            "emotion_path": "开心→着急→放心",
+            "learned": "宠物走失要及时求助",
+            "say": "Tortoises are very slow."
+          },
+          {
+            "who": "兔子老师",
+            "emotion_path": "平静→专注→开心",
+            "learned": "仔细观察能帮上忙",
+            "say": "I will find Tiddles."
+          },
+          {
+            "who": "佩奇",
+            "emotion_path": "好奇→紧张→快乐",
+            "learned": "帮忙找宠物要有耐心",
+            "say": "I will help find Tiddles."
+          }
+        ],
+        "words": [
+          {
+            "en": "tortoise",
+            "ipa": "/ˈtɔːtəs/",
+            "zh": "乌龟",
+            "level": 1,
+            "pos": "n",
+            "example": "This is Tiddles. He is a tortoise."
+          },
+          {
+            "en": "vet",
+            "ipa": "/vet/",
+            "zh": "兽医",
+            "level": 1,
+            "pos": "n",
+            "example": "Doctor Hamster is a vet."
+          },
+          {
+            "en": "pet",
+            "ipa": "/pet/",
+            "zh": "宠物",
+            "level": 1,
+            "pos": "n",
+            "example": "I have brought my pets to show you."
+          },
+          {
+            "en": "slow",
+            "ipa": "/sləʊ/",
+            "zh": "慢的",
+            "level": 1,
+            "pos": "adj",
+            "example": "Tortoises are very slow."
+          },
+          {
+            "en": "find",
+            "ipa": "/faɪnd/",
+            "zh": "找到",
+            "level": 2,
+            "pos": "v",
+            "example": "I will find Tiddles."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Tortoises are very slow.",
+            "zh": "乌龟爬得很慢。",
+            "why": "用一般现在时描述动物特征，适合跟读。",
+            "grammar": "一般现在时；主语复数+are",
+            "repeat": true
+          },
+          {
+            "en": "Tiddles has run away.",
+            "zh": "Tiddles跑走了。",
+            "why": "现在完成时表达刚发生的结果，引出寻找。",
+            "grammar": "现在完成时 have/has+过去分词",
+            "repeat": true
+          },
+          {
+            "en": "I will find Tiddles.",
+            "zh": "我会找到Tiddles。",
+            "why": "will表示意愿和承诺，安抚情绪。",
+            "grammar": "一般将来时 will+动词原形",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "仓鼠医生带来的乌龟叫什么名字？",
+            "expect": "Tiddles"
+          },
+          {
+            "type": "判断",
+            "q": "Tiddles真的是“跑”走了吗？为什么？",
+            "expect": "不是，乌龟很慢，只是慢慢爬走或躲起来"
+          },
+          {
+            "type": "预测",
+            "q": "如果Tiddles藏在教室角落，你会先找哪里？",
+            "expect": "角落、桌子下或花丛边"
+          },
+          {
+            "type": "想象",
+            "q": "如果你是兔子老师，会用什么办法找回Tiddles？",
+            "expect": "仔细看、请朋友一起找或轻声呼唤"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「慢速寻龟」：家长把玩具乌龟藏在客厅一角，孩子学乌龟慢慢爬去找，找到后说英文句型。",
+          "duration_min": 10,
+          "materials": [
+            "玩具乌龟",
+            "纸盒",
+            "计时器"
+          ],
+          "indoor": true,
+          "lang_en": "Tiddles has run away. I will find Tiddles. Tortoises are very slow."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "tortoise读/ˈtɔːtəs/，末尾ses轻收尾，不要读成/sɪz/。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子找不到玩具时别急着代劳，先问Where would Tiddles go?鼓励观察。"
+          },
+          {
+            "kind": "安全",
+            "text": "玩寻找游戏时清空地面障碍，不钻柜子，家长全程看护。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "谁把Tiddles带回大家身边？",
+            "options": [
+              "佩奇",
+              "兔子老师",
+              "仓鼠医生"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          },
+          {
+            "q": "Tiddles是什么动物？",
+            "options": [
+              "兔子",
+              "仓鼠",
+              "乌龟"
+            ],
+            "answer": 2,
+            "kind": "常识"
+          },
+          {
+            "q": "乌龟爬得快还是慢？",
+            "options": [
+              "很快",
+              "很慢"
+            ],
+            "answer": 1,
+            "kind": "判断"
+          }
+        ],
+        "review": {
+          "recall_prompt": "Tiddles是谁的宠物？它为什么让大家着急？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
+      }
+    },
+    {
+      "ep": "3-30",
+      "day": 134,
+      "date": "2027-02-01",
+      "title": {
+        "zh": "Sun, Sea and Snow",
+        "en": "Sun, Sea and Snow"
+      },
+      "day_type": "新剧日",
+      "difficulty": "中等",
+      "airdate": "2010-09-27",
+      "content": {
+        "plot": {
+          "summary": "佩奇一家和朋友们期待去海边堆沙堡，但到达海滩时发现下着大雪，沙滩被雪覆盖。大家没有放弃，而是改堆雪堡，在海边玩雪，旅行依然充满快乐。",
+          "source": "llm",
+          "source_en": "Peppa and her friends and family are looking forward to a trip to the seaside where they can make sandcastles, but when they arrive at the beach there is too much snow."
+        },
+        "core": {
+          "lesson": "计划遇到变化时，可以换个办法继续享受。",
+          "keywords": [
+            "海边",
+            "下雪",
+            "雪堡"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "海边",
+          "下雪",
+          "计划变化",
+          "雪堡"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇一家和朋友期待去海边堆沙堡。",
+            "en": "We're going to the seaside."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "到达海边，却发现正在下雪。",
+            "en": "It's snowing!"
+          },
+          {
+            "stage": "转折",
+            "desc": "沙滩被雪覆盖，沙堡计划受阻。",
+            "en": ""
+          },
+          {
+            "stage": "小冲突",
+            "desc": "大家有点失望，但开始想办法。",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "他们决定把沙堡改成雪堡。",
+            "en": "We can make snowcastles."
+          },
+          {
+            "stage": "结尾",
+            "desc": "在海边玩雪，旅行依然开心。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "期待→失望→快乐",
+            "learned": "计划变了也能找新玩法",
+            "say": "We can make snowcastles."
+          },
+          {
+            "who": "Daddy Pig",
+            "emotion_path": "平静→惊讶→快乐",
+            "learned": "旅行有变化也能享受",
+            "say": "It's snowing!"
+          }
+        ],
+        "words": [
+          {
+            "en": "seaside",
+            "ipa": "/ˈsiːsaɪd/",
+            "zh": "海边",
+            "level": 1,
+            "pos": "n",
+            "example": "We're going to the seaside."
+          },
+          {
+            "en": "sandcastle",
+            "ipa": "/ˈsændkɑːsl/",
+            "zh": "沙堡",
+            "level": 2,
+            "pos": "n",
+            "example": "We can make sandcastles."
+          },
+          {
+            "en": "snowcastle",
+            "ipa": "/ˈsnəʊkɑːsl/",
+            "zh": "雪堡",
+            "level": 2,
+            "pos": "n",
+            "example": "We can make snowcastles."
+          },
+          {
+            "en": "snowing",
+            "ipa": "/ˈsnəʊɪŋ/",
+            "zh": "下雪",
+            "level": 1,
+            "pos": "v",
+            "example": "It's snowing!"
+          },
+          {
+            "en": "make",
+            "ipa": "/meɪk/",
+            "zh": "制作",
+            "level": 1,
+            "pos": "v",
+            "example": "We can make snowcastles."
+          }
+        ],
+        "lines": [
+          {
+            "en": "We're going to the seaside.",
+            "zh": "我们要去海边。",
+            "why": "表达计划去某地，适合出门前说。",
+            "grammar": "be going to + 地点",
+            "repeat": true
+          },
+          {
+            "en": "It's snowing!",
+            "zh": "下雪了！",
+            "why": "用现在进行时描述正在发生的天气。",
+            "grammar": "It is + V-ing",
+            "repeat": true
+          },
+          {
+            "en": "We can make snowcastles.",
+            "zh": "我们可以堆雪堡。",
+            "why": "can 表示可以做某事，呼应海边玩沙堡的期待。",
+            "grammar": "can + 动词原形",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇一家原本去海边想做什么？",
+            "expect": "堆沙堡。"
+          },
+          {
+            "type": "想象",
+            "q": "如果海边下雪，你想堆什么雪造型？",
+            "expect": "雪堡、雪人或雪动物。"
+          },
+          {
+            "type": "预测",
+            "q": "他们改堆雪堡后心情会怎样？",
+            "expect": "会重新变得快乐。"
+          },
+          {
+            "type": "判断",
+            "q": "计划被雪打乱，他们应该马上回家吗？",
+            "expect": "不应该，可以换一种玩法。"
+          }
+        ],
+        "play": {
+          "activity": "客厅铺蓝布当海，撒棉花当雪，纸杯倒扣堆雪堡；孩子扮佩奇，家长当旅伴，一起把“沙堡”改成“雪堡”，再用勺子把雪堡堆高。",
+          "duration_min": 10,
+          "materials": [
+            "蓝布",
+            "棉花",
+            "纸杯",
+            "勺子"
+          ],
+          "indoor": true,
+          "lang_en": "We're going to the seaside. / It's snowing! / We can make snowcastles."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "seaside 重音在第一音节 /ˈsiːsaɪd/；snow 的 ow 发 /əʊ/。"
+          },
+          {
+            "kind": "育儿",
+            "text": "计划被打乱时，先接纳孩子的失望，再一起找替代玩法。"
+          },
+          {
+            "kind": "安全",
+            "text": "室内玩棉花雪堡时，注意小物件不要放进嘴里。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "佩奇一家原本想去哪里？",
+            "options": [
+              "山上",
+              "学校",
+              "海边"
+            ],
+            "answer": 2,
+            "kind": "剧情"
+          },
+          {
+            "q": "到海边时天气怎样？",
+            "options": [
+              "下雪",
+              "下雨",
+              "晴朗"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "他们最后改堆什么？",
+            "options": [
+              "沙堡",
+              "雪堡",
+              "积木"
+            ],
+            "answer": 1,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇一家到海边遇到什么意外？他们怎么解决？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
+      }
+    },
+    {
+      "ep": "3-31",
+      "day": 135,
+      "date": "2027-02-02",
+      "title": {
+        "zh": "Grandpa Pig's Computer",
+        "en": "Grandpa Pig's Computer"
+      },
+      "day_type": "台词日",
+      "difficulty": "中等",
+      "airdate": "2010-09-28",
+      "content": {
+        "plot": {
+          "summary": "猪妈妈把旧电脑送给猪奶奶和猪爷爷。猪爷爷起初不会用，后来迷上电脑游戏；猪奶奶想发邮件，他总说再等一分钟。最后电脑出故障，他们又去玩真的鸡。",
+          "source": "llm",
+          "source_en": "Mummy Pig gives her old PC to Granny and Grandpa Pig. Will they be able to use it?"
+        },
+        "core": {
+          "lesson": "分享旧物也要学会轮流使用，顾及他人。",
+          "keywords": [
+            "电脑",
+            "分享",
+            "轮流",
+            "耐心"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "电脑",
+          "分享",
+          "轮流",
+          "耐心"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "猪妈妈把旧电脑送给猪奶奶和猪爷爷。",
+            "en": ""
+          },
+          {
+            "stage": "铺垫",
+            "desc": "猪爷爷不会用鼠标，猪奶奶想发邮件。",
+            "en": ""
+          },
+          {
+            "stage": "转折",
+            "desc": "猪爷爷发现电脑游戏，玩得很投入。",
+            "en": ""
+          },
+          {
+            "stage": "小冲突",
+            "desc": "猪奶奶要用电脑，猪爷爷说再等一分钟。",
+            "en": "Just one more minute."
+          },
+          {
+            "stage": "高潮",
+            "desc": "电脑突然出故障，猪爷爷玩不了游戏。",
+            "en": ""
+          },
+          {
+            "stage": "解决",
+            "desc": "他们放下电脑，去玩真的鸡。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "猪爷爷",
+            "emotion_path": "平静→快乐→失落",
+            "learned": "电脑好玩，也要顾及家人",
+            "say": "Just one more minute."
+          },
+          {
+            "who": "猪奶奶",
+            "emotion_path": "期待→生气→平静",
+            "learned": "耐心提醒爷爷，不争抢",
+            "say": "I want to send an email."
+          },
+          {
+            "who": "猪妈妈",
+            "emotion_path": "平静→快乐",
+            "learned": "把旧电脑分享给长辈",
+            "say": "This is my old computer."
+          }
+        ],
+        "words": [
+          {
+            "en": "computer",
+            "ipa": "/kəmˈpjuːtə/",
+            "zh": "电脑",
+            "level": 1,
+            "pos": "n",
+            "example": "This is my old computer."
+          },
+          {
+            "en": "email",
+            "ipa": "/ˈiːmeɪl/",
+            "zh": "电子邮件",
+            "level": 1,
+            "pos": "n",
+            "example": "I want to send an email."
+          },
+          {
+            "en": "old",
+            "ipa": "/əʊld/",
+            "zh": "旧的",
+            "level": 1,
+            "pos": "adj",
+            "example": "This is my old computer."
+          },
+          {
+            "en": "send",
+            "ipa": "/send/",
+            "zh": "发送",
+            "level": 2,
+            "pos": "v",
+            "example": "I want to send an email."
+          },
+          {
+            "en": "minute",
+            "ipa": "/ˈmɪnɪt/",
+            "zh": "分钟",
+            "level": 1,
+            "pos": "n",
+            "example": "Just one more minute."
+          }
+        ],
+        "lines": [
+          {
+            "en": "This is my old computer.",
+            "zh": "这是我的旧电脑。",
+            "why": "猪妈妈介绍要送出的旧电脑。",
+            "grammar": "This is + 名词短语",
+            "repeat": true
+          },
+          {
+            "en": "I want to send an email.",
+            "zh": "我想发一封电子邮件。",
+            "why": "猪奶奶说明用电脑的目的。",
+            "grammar": "want to + 动词原形",
+            "repeat": true
+          },
+          {
+            "en": "Just one more minute.",
+            "zh": "再等一分钟。",
+            "why": "猪爷爷玩游戏不肯马上让出电脑。",
+            "grammar": "just one more + 名词",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "猪妈妈把旧电脑送给了谁？",
+            "expect": "猪奶奶和猪爷爷"
+          },
+          {
+            "type": "联系生活",
+            "q": "你家有旧电脑或旧玩具吗？会怎么处理？",
+            "expect": "可以送人、回收或修理"
+          },
+          {
+            "type": "判断",
+            "q": "猪爷爷一直说再等一分钟，这样做合适吗？",
+            "expect": "不合适，应顾及猪奶奶"
+          },
+          {
+            "type": "预测",
+            "q": "如果电脑修好了，猪爷爷会先做什么？",
+            "expect": "先让猪奶奶发邮件或一起用"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「电脑小帮手」：用纸盒做屏幕、纸片做鼠标，家长扮猪爷爷说Just one more minute，孩子扮猪奶奶提醒轮流；再一起说I want to send an email。",
+          "duration_min": 10,
+          "materials": [
+            "纸盒",
+            "纸片",
+            "彩笔"
+          ],
+          "indoor": true,
+          "lang_en": "I want to send an email. / Just one more minute."
+        },
+        "tips": [
+          {
+            "kind": "育儿",
+            "text": "提醒孩子用电脑要轮流，说好时间就遵守。"
+          },
+          {
+            "kind": "发音",
+            "text": "computer重音在第二音节：com-PU-ter。"
+          },
+          {
+            "kind": "安全",
+            "text": "真实电脑插座和电线不让孩子碰。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "猪妈妈把旧电脑送给了谁？",
+            "options": [
+              "猪奶奶和猪爷爷",
+              "佩奇和乔治",
+              "羚羊夫人"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "猪奶奶想用电脑做什么？",
+            "options": [
+              "看动画",
+              "发电子邮件",
+              "画画"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          },
+          {
+            "q": "Grandpa Pig 的中文意思是？",
+            "options": [
+              "猪爸爸",
+              "猪奶奶",
+              "猪爷爷"
+            ],
+            "answer": 2,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "猪爷爷为什么总说Just one more minute？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      },
+      "quality": {
+        "word_count_ok": true,
+        "line_from_episode": true,
+        "no_repeat_30d": true,
+        "difficulty_match": true,
+        "issues": []
       }
     }
   ]

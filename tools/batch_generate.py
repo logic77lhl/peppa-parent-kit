@@ -192,6 +192,7 @@ def build_prompt(ep, summary_en, hist):
     recent_words = sorted({w.lower() for h in hist[-15:] for w in h["words"]})[:40]
     recent_q = [q[:30] for h in hist[-12:] for q in h["asks"]][:12]
     recent_play = [p[:40] for p in (h["play"] for h in hist[-6:]) if p][:6]
+    recent_quiz = [q[:30] for h in hist[-20:] for q in h.get("quiz", [])][:20]
 
     return [
         {"role": "system", "content": (
@@ -206,14 +207,17 @@ def build_prompt(ep, summary_en, hist):
             "2. words 的 example、beats 的 en、lines 的 en 必须是本集原句，不得杜撰剧情。\n"
             "3. ask 必须含1条「回忆」+至少1条发散类（想象/判断/预测）；play.activity<=120字。\n"
             "4. core.emotion 注意是「快乐」不是「开心」。\n"
-            "5. 输出单行紧凑 JSON：不要换行、不要缩进、不要空格美化、不要任何多余文字。\n\n"
+            "5. 输出单行紧凑 JSON：不要换行、不要缩进、不要空格美化、不要任何多余文字。\n"
+            "6. beats 的每一段都必须带 en 键（没有对应原句就写空字符串 \"\"，不许省略这个键）。\n"
+            "7. quiz 每题 2-3 个选项，answer 是正确项下标；正确项不要总放在第一个。\n\n"
             "【防重复·最近%d天已用，严禁再用】\n"
-            "单词: %s\n提问: %s\n玩法: %s\n"
+            "单词: %s\n提问: %s\n玩法: %s\n测验题: %s\n"
             "本集提问/玩法/金句须咬合本集剧情且与上面明显不同。"
             % (ep["ep"], ep["title"]["zh"], ep["title"]["en"], summary_en,
                len(hist), "、".join(recent_words) or "无",
                " / ".join(recent_q) or "无",
-               " / ".join(recent_play) or "无"))}]
+               " / ".join(recent_play) or "无",
+               " / ".join(recent_quiz) or "无"))}]
 
 
 DAY_TYPES = ["新剧日", "台词日", "单词日", "动手日", "创作日", "家庭日", "复习日"]
@@ -236,6 +240,81 @@ def fill_fixed(content, summary_en):
     review["review_days"] = [1, 3, 7, 21]
     review["links_to"] = []
     return content
+
+
+BEAT_STAGES = {"开场", "铺垫", "转折", "小冲突", "高潮", "解决", "结尾"}
+QUIZ_KINDS = {"词汇", "剧情", "常识", "判断"}
+
+
+def normalize_quiz(content, day):
+    """把每道 quiz 的正确项轮换到固定位置，避免模型总把答案放在 A。
+
+    目标位置 = (day + 题序) % 选项数，幂等：已经到位就跳过。
+    """
+    for i, q in enumerate(content.get("quiz") or []):
+        opts, ans = q.get("options"), q.get("answer")
+        if not isinstance(opts, list) or not isinstance(ans, int):
+            continue
+        if not (0 <= ans < len(opts)):
+            continue
+        target = (day + i) % len(opts)
+        if target == ans:
+            continue
+        correct = opts[ans]
+        rest = [o for j, o in enumerate(opts) if j != ans]
+        q["options"] = rest[:target] + [correct] + rest[target:]
+        q["answer"] = target
+
+
+def build_quality(content, prev_contents, difficulty=None, day=None):
+    """回填 quality 自检字段：只做能机械判定的项，不确定的不硬判。
+
+    注意：本项目没有字幕源，lines 是否为"该集原句"只能对着英文摘要/节拍/例句
+    做命中检查，命中不了不等于杜撰，故 issue 文案写"无法核验"而非"杜撰"。
+    单词重复属于间隔复习的正常设计，不计入 no_repeat_30d（schema 原文只管提问/玩法）。
+    """
+    words = content.get("words", [])
+    lines = [str(l.get("en", "")).strip() for l in content.get("lines", [])]
+    pool = {str(b.get("en", "")).strip() for b in content.get("beats", [])}
+    pool |= {str(w.get("example", "")).strip() for w in words}
+    pool.discard("")
+    se = str(content.get("plot", {}).get("source_en", "")).strip()
+    line_ok = bool(lines) and all(l in pool or (se and l in se) for l in lines)
+
+    asks = {a.get("q", "") for a in content.get("ask", [])}
+    play = content.get("play", {}).get("activity", "")
+    dup = False
+    for p in prev_contents[-30:]:
+        if asks & {a.get("q", "") for a in p.get("ask", [])}:
+            dup = True
+        if play and play == p.get("play", {}).get("activity", ""):
+            dup = True
+
+    issues = []
+    if not line_ok:
+        issues.append("金句未在节拍/例句/英文摘要中命中，无字幕源无法核验")
+    if dup:
+        issues.append("与前30天存在重复提问或玩法")
+    diff_ok = True
+    if difficulty is not None and day is not None:
+        diff_ok = difficulty == schedule(day)[1]
+        if not diff_ok:
+            issues.append("难度与日程不符")
+    return {"word_count_ok": 3 <= len(words) <= 6,
+            "line_from_episode": line_ok,
+            "no_repeat_30d": not dup,
+            "difficulty_match": diff_ok,
+            "issues": issues}
+
+
+def finalize_library(episodes):
+    """写盘前统一后处理：quiz 选项轮换 + quality 回填。幂等，可反复调用。"""
+    prev = []
+    for e in episodes:
+        c = e.get("content") or {}
+        normalize_quiz(c, e.get("day", 1))
+        e["quality"] = build_quality(c, prev, e.get("difficulty"), e.get("day"))
+        prev.append(c)
 
 
 def err_keys(errs):
@@ -356,6 +435,20 @@ def content_errors(content):
     for b in beats:
         if not str(b.get("stage", "")).strip() or not str(b.get("desc", "")).strip():
             errs.append("beats 缺 stage 或 desc")
+        if "en" not in b:
+            errs.append("beats 缺 en 键")
+        elif not isinstance(b.get("en"), str):
+            errs.append("beats.en 非字符串")
+        if str(b.get("stage", "")).strip() and b.get("stage") not in BEAT_STAGES:
+            errs.append("beats.stage 枚举")
+    for q in content.get("quiz", []):
+        opts, ans = q.get("options"), q.get("answer")
+        if not isinstance(opts, list) or not (2 <= len(opts) <= 3):
+            errs.append("quiz.options 数量")
+        elif not isinstance(ans, int) or not (0 <= ans < len(opts)):
+            errs.append("quiz.answer 越界")
+        if "kind" in q and q["kind"] not in QUIZ_KINDS:
+            errs.append("quiz.kind 枚举")
     return errs
 
 
@@ -472,6 +565,7 @@ def main(argv=None):
             "asks": [a.get("q", "") for a in c.get("ask", [])],
             "play": c.get("play", {}).get("activity", ""),
             "lines": [l.get("en", "") for l in c.get("lines", [])],
+            "quiz": [q.get("q", "") for q in c.get("quiz", [])],
         })
 
     done = 0
@@ -507,6 +601,7 @@ def main(argv=None):
                 missing = [k for k in CONTENT_KEYS if k not in content]
                 errs = (["缺键 " + ",".join(missing)] if missing else []) + content_errors(content)
                 if not errs:
+                    normalize_quiz(content, day)
                     episode = make_episode_record(ep, content, day, start_date, total_days)
                     break
                 bad_text = text
@@ -532,6 +627,7 @@ def main(argv=None):
             "asks": [a.get("q", "") for a in content.get("ask", [])],
             "play": content.get("play", {}).get("activity", ""),
             "lines": [l.get("en", "") for l in content.get("lines", [])],
+            "quiz": [q.get("q", "") for q in content.get("quiz", [])],
         })
         if len(hist) > WINDOW:
             hist.pop(0)
@@ -543,6 +639,7 @@ def main(argv=None):
                      "generator": "batch_generate.py", "model": args.model},
             "episodes": generated,
         }
+        finalize_library(generated)
         tmp = out_path.with_suffix(".tmp")
         tmp.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
         tmp.replace(out_path)
