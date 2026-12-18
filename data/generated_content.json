@@ -25589,6 +25589,4114 @@
           "links_to": []
         }
       }
+    },
+    {
+      "ep": "2-49",
+      "day": 101,
+      "date": "2026-12-30",
+      "title": {
+        "zh": "Stars",
+        "en": "Stars"
+      },
+      "day_type": "单词日",
+      "difficulty": "中等",
+      "airdate": "2007-06-15",
+      "content": {
+        "plot": {
+          "summary": "夜里，天空布满闪亮的星星。佩奇和乔治在睡衣外面套上外套，跟爸爸妈妈到屋外看星星。爸爸猪用望远镜教他们找北极星；星星很远，看起来很小，透过望远镜却显得更大。",
+          "source": "llm",
+          "source_en": "It is night time and the sky is fall of shining stars. Mummy and Daddy Pig let Peppa and George put their coats on over their pyjamas and go outside to look at the stars. With the help of a telescope, Daddy Pig teaches Peppa and George how to find the North Star. The stars are far away and look very tiny. But when Peppa and George look through a telescope the stars look much bigger."
+        },
+        "core": {
+          "lesson": "远处的星星很小，用望远镜能看得更大。",
+          "keywords": [
+            "星星",
+            "望远镜",
+            "北极星",
+            "夜晚"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "夜空",
+          "望远镜",
+          "北极星",
+          "观察"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "夜里，天空布满闪亮的星星。",
+            "en": "It is night time. The sky is full of shining stars."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "佩奇和乔治在睡衣外穿外套，跟爸妈到屋外。",
+            "en": "Peppa and George are wearing their coats over their pyjamas."
+          },
+          {
+            "stage": "转折",
+            "desc": "爸爸猪拿来望远镜，教他们看星星。",
+            "en": ""
+          },
+          {
+            "stage": "小冲突",
+            "desc": "星星很远，看起来很小。",
+            "en": "The stars are very far away. That's why they look so small."
+          },
+          {
+            "stage": "高潮",
+            "desc": "佩奇和乔治透过望远镜看，星星变大。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "快乐→平静→快乐",
+            "learned": "用望远镜看星星会变大。",
+            "say": "Look at all the stars!"
+          },
+          {
+            "who": "乔治",
+            "emotion_path": "平静→快乐",
+            "learned": "跟爸爸一起看星星。",
+            "say": "Ooh."
+          },
+          {
+            "who": "爸爸猪",
+            "emotion_path": "平静→快乐→骄傲",
+            "learned": "教孩子用望远镜找北极星。",
+            "say": "The stars are very far away."
+          },
+          {
+            "who": "妈妈猪",
+            "emotion_path": "快乐→平静",
+            "learned": "陪孩子夜里到屋外看星星。",
+            "say": "It is a lovely clear night."
+          }
+        ],
+        "words": [
+          {
+            "en": "star",
+            "ipa": "/stɑː(r)/",
+            "zh": "星星",
+            "level": 1,
+            "pos": "n",
+            "example": "Wow! Look at all the stars."
+          },
+          {
+            "en": "telescope",
+            "ipa": "/ˈtelɪskəʊp/",
+            "zh": "望远镜",
+            "level": 2,
+            "pos": "n",
+            "example": "We need a telescope."
+          },
+          {
+            "en": "night",
+            "ipa": "/naɪt/",
+            "zh": "夜晚",
+            "level": 1,
+            "pos": "n",
+            "example": "It is night time."
+          },
+          {
+            "en": "North Star",
+            "ipa": "/ˌnɔːθ ˈstɑː(r)/",
+            "zh": "北极星",
+            "level": 2,
+            "pos": "phrase",
+            "example": "That's the North Star."
+          },
+          {
+            "en": "far away",
+            "ipa": "/ˌfɑːr əˈweɪ/",
+            "zh": "很远",
+            "level": 2,
+            "pos": "phrase",
+            "example": "The stars are very far away."
+          },
+          {
+            "en": "small",
+            "ipa": "/smɔːl/",
+            "zh": "小的",
+            "level": 1,
+            "pos": "adj",
+            "example": "That's why they look so small."
+          }
+        ],
+        "lines": [
+          {
+            "en": "It is night time. The sky is full of shining stars.",
+            "zh": "夜晚，天空布满闪亮的星星。",
+            "why": "开场交代时间和夜空，孩子容易进入情境。",
+            "grammar": "一般现在时；be full of 表示“充满”。",
+            "repeat": true
+          },
+          {
+            "en": "A telescope is a long tube with glass at each end.",
+            "zh": "望远镜是一根两端有玻璃的长筒。",
+            "why": "用简单定义解释新词 telescope。",
+            "grammar": "一般现在时；with 表伴随。",
+            "repeat": false
+          },
+          {
+            "en": "The stars are very far away. That's why they look so small.",
+            "zh": "星星离得很远，所以看起来很小。",
+            "why": "用 that's why 说明因果关系。",
+            "grammar": "一般现在时；That's why... 表结果。",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "爸爸猪用什么工具看星星？",
+            "expect": "望远镜"
+          },
+          {
+            "type": "想象",
+            "q": "如果你用望远镜，最想先看哪颗星？",
+            "expect": "说出自己的想象，如北极星"
+          },
+          {
+            "type": "判断",
+            "q": "星星为什么看起来很小？",
+            "expect": "因为它们离我们很远"
+          },
+          {
+            "type": "预测",
+            "q": "看完星星回屋前，佩奇会说什么？",
+            "expect": "自由预测，如和星星说晚安"
+          }
+        ],
+        "play": {
+          "activity": "关灯后，用手电筒和纸筒做“望远镜”，在墙上贴几颗大小不同的星星；孩子先找北极星，再按大小给星星排队并数数。",
+          "duration_min": 10,
+          "materials": [
+            "手电筒",
+            "纸筒",
+            "星星贴纸",
+            "胶带"
+          ],
+          "indoor": true,
+          "lang_en": "Look through the telescope. The stars look bigger."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "telescope 重音在第一个音节：TEL-e-scope。"
+          },
+          {
+            "kind": "文化",
+            "text": "北极星在北方天空，古代航海者靠它辨认方向。"
+          },
+          {
+            "kind": "安全",
+            "text": "夜里出门看星星要穿好外套，手电筒别直照眼睛。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "爸爸猪用什么看星星？",
+            "options": [
+              "望远镜",
+              "放大镜",
+              "手电筒"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          },
+          {
+            "q": "星星看起来小是因为？",
+            "options": [
+              "离我们很远",
+              "没有亮光",
+              "被云挡住"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "北极星可以用来做什么？",
+            "options": [
+              "辨认方向",
+              "照亮房间",
+              "预报天气"
+            ],
+            "answer": 0,
+            "kind": "常识"
+          }
+        ],
+        "review": {
+          "recall_prompt": "爸爸猪教佩奇和乔治用望远镜找哪颗星？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "2-50",
+      "day": 102,
+      "date": "2026-12-31",
+      "title": {
+        "zh": "Daddy Pig's Birthday",
+        "en": "Daddy Pig's Birthday"
+      },
+      "day_type": "动手日",
+      "difficulty": "中等",
+      "airdate": "2007-06-18",
+      "content": {
+        "plot": {
+          "summary": "今天是爸爸猪的生日，但他还得去上班。爸爸不在家时，妈妈猪、佩奇和乔治一起做巧克力生日蛋糕，还准备了一个特别的生日惊喜，佩奇很好奇惊喜是什么。",
+          "source": "llm",
+          "source_en": "Today is Daddy Pig's birthday, but he still has to go to work. While Daddy is away, Mummy Pig, Peppa and George make a chocolate birthday cake and prepare a \"special birthday surprise\". What can Daddy's \"special surprise\" be?"
+        },
+        "core": {
+          "lesson": "家人一起准备惊喜，让生日更温暖。",
+          "keywords": [
+            "生日",
+            "惊喜",
+            "合作"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "家庭",
+          "生日",
+          "惊喜"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "生日到了，爸爸猪却还要上班。",
+            "en": "Today is Daddy Pig's birthday."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "爸爸出门后，妈妈和孩子开始准备。",
+            "en": "Daddy Pig has to go to work."
+          },
+          {
+            "stage": "转折",
+            "desc": "大家决定给爸爸做巧克力蛋糕。",
+            "en": "A chocolate cake!"
+          },
+          {
+            "stage": "小冲突",
+            "desc": "佩奇追问惊喜，妈妈只说保密。",
+            "en": "What is the special birthday surprise?"
+          },
+          {
+            "stage": "高潮",
+            "desc": "爸爸回家，大家唱歌庆祝生日。",
+            "en": ""
+          },
+          {
+            "stage": "结尾",
+            "desc": "爸爸收到蛋糕和惊喜，一起庆祝。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "爸爸猪",
+            "emotion_path": "平静→惊喜→快乐",
+            "learned": "生日也要上班，回家有惊喜",
+            "say": "Thank you!"
+          },
+          {
+            "who": "佩奇",
+            "emotion_path": "快乐→好奇→快乐",
+            "learned": "保密让惊喜更有趣",
+            "say": "It's a secret."
+          },
+          {
+            "who": "妈妈猪",
+            "emotion_path": "平静→忙碌→快乐",
+            "learned": "带孩子一起准备生日",
+            "say": "Happy birthday!"
+          }
+        ],
+        "words": [
+          {
+            "en": "birthday",
+            "ipa": "/ˈbɜːθdeɪ/",
+            "zh": "生日",
+            "level": 1,
+            "pos": "n",
+            "example": "Today is Daddy Pig's birthday."
+          },
+          {
+            "en": "cake",
+            "ipa": "/keɪk/",
+            "zh": "蛋糕",
+            "level": 1,
+            "pos": "n",
+            "example": "A chocolate cake!"
+          },
+          {
+            "en": "work",
+            "ipa": "/wɜːk/",
+            "zh": "工作",
+            "level": 1,
+            "pos": "n",
+            "example": "Daddy Pig has to go to work."
+          },
+          {
+            "en": "surprise",
+            "ipa": "/səˈpraɪz/",
+            "zh": "惊喜",
+            "level": 2,
+            "pos": "n",
+            "example": "What is the special birthday surprise?"
+          },
+          {
+            "en": "chocolate",
+            "ipa": "/ˈtʃɒklət/",
+            "zh": "巧克力",
+            "level": 1,
+            "pos": "n",
+            "example": "A chocolate cake!"
+          },
+          {
+            "en": "secret",
+            "ipa": "/ˈsiːkrət/",
+            "zh": "秘密",
+            "level": 2,
+            "pos": "n",
+            "example": "It's a secret."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Today is Daddy Pig's birthday.",
+            "zh": "今天是爸爸猪的生日。",
+            "why": "点题并引出剧情。",
+            "grammar": "一般现在时陈述事实。",
+            "repeat": true
+          },
+          {
+            "en": "A chocolate cake!",
+            "zh": "一个巧克力蛋糕！",
+            "why": "点出蛋糕口味。",
+            "grammar": "名词短语作感叹省略句。",
+            "repeat": true
+          },
+          {
+            "en": "It's a secret.",
+            "zh": "这是个秘密。",
+            "why": "制造惊喜悬念。",
+            "grammar": "It's 是 It is 的缩写。",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "爸爸猪生日这天还要去做什么？",
+            "expect": "上班"
+          },
+          {
+            "type": "想象",
+            "q": "如果你是佩奇，会为爸爸准备什么生日惊喜？",
+            "expect": "自由回答，如画卡片或做蛋糕"
+          },
+          {
+            "type": "预测",
+            "q": "爸爸回家闻到蛋糕香味会说什么？",
+            "expect": "会问或夸蛋糕香"
+          }
+        ],
+        "play": {
+          "activity": "亲子做“秘密生日惊喜”：用纸盘和彩纸装饰生日卡，孩子先藏好卡片；家长敲门问“What's the surprise?”，孩子答“It's a secret.”，最后一起唱生日歌。",
+          "duration_min": 10,
+          "materials": [
+            "纸盘",
+            "彩纸",
+            "贴纸",
+            "彩笔"
+          ],
+          "indoor": true,
+          "lang_en": "Happy birthday! / It's a secret. / What's the surprise?"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "birthday 的 /θ/ 要咬舌，别读成 s。"
+          },
+          {
+            "kind": "文化",
+            "text": "生日歌、许愿和吹蜡烛是常见庆祝方式。"
+          },
+          {
+            "kind": "安全",
+            "text": "模拟蜡烛用纸蜡烛或灯，不用真火。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "今天是谁的生日？",
+            "options": [
+              "爸爸猪",
+              "佩奇",
+              "乔治"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "大家准备的是什么蛋糕？",
+            "options": [
+              "巧克力蛋糕",
+              "草莓蛋糕"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "惊喜能提前告诉爸爸吗？",
+            "options": [
+              "能",
+              "不能"
+            ],
+            "answer": 1,
+            "kind": "判断"
+          }
+        ],
+        "review": {
+          "recall_prompt": "爸爸猪生日这天，佩奇一家准备了什么惊喜？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "2-51",
+      "day": 103,
+      "date": "2027-01-01",
+      "title": {
+        "zh": "Sleepover",
+        "en": "Sleepover"
+      },
+      "day_type": "创作日",
+      "difficulty": "中等",
+      "airdate": "2007-06-19",
+      "content": {
+        "plot": {
+          "summary": "佩奇带着睡衣和牙刷去佐伊·斑马家过夜，苏西、瑞贝卡、坎迪和艾米丽也来了。五个女孩太兴奋，在卧室里玩游戏不肯睡，一直说“我们不困”，最后实在困了才一个个睡着。",
+          "source": "llm",
+          "source_en": "Peppa is going for a sleepover at Zoë Zebra's house with Suzy Sheep, Rebecca Rabbit, Candy Cat and Emily Elephant. The girls are too excited to go to sleep and stay up playing games and having fun until at last they feel sleepy."
+        },
+        "core": {
+          "lesson": "玩得开心也要按时休息，太晚睡第二天会没精神。",
+          "keywords": [
+            "sleepover",
+            "sleepy",
+            "bed",
+            "pyjamas"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "过夜留宿",
+          "睡前习惯",
+          "同伴游戏"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇收拾睡衣牙刷，去佐伊·斑马家过夜。",
+            "en": "Peppa is going for a sleepover at Zoë Zebra's house."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "苏西、瑞贝卡、坎迪和艾米丽都到齐，五个女孩在卧室里玩。",
+            "en": ""
+          },
+          {
+            "stage": "小冲突",
+            "desc": "该睡觉了，可女孩们都说自己不困。",
+            "en": "We're not sleepy!"
+          },
+          {
+            "stage": "高潮",
+            "desc": "她们继续玩游戏、说悄悄话，越玩越兴奋。",
+            "en": ""
+          },
+          {
+            "stage": "结尾",
+            "desc": "最后大家实在困了，一个个睡着。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "兴奋→疲惫→快乐",
+            "learned": "玩太晚第二天会没精神",
+            "say": "We're not sleepy!"
+          },
+          {
+            "who": "佐伊·斑马",
+            "emotion_path": "快乐→兴奋→困倦",
+            "learned": "招待朋友来家里很开心",
+            "say": "Welcome to my house!"
+          },
+          {
+            "who": "艾米丽大象",
+            "emotion_path": "兴奋→困倦",
+            "learned": "再好玩也要按时睡觉",
+            "say": "I'm not sleepy!"
+          }
+        ],
+        "words": [
+          {
+            "en": "sleepover",
+            "ipa": "/ˈsliːpəʊvə(r)/",
+            "zh": "过夜留宿",
+            "level": 2,
+            "pos": "n",
+            "example": "Peppa is going for a sleepover at Zoë Zebra's house."
+          },
+          {
+            "en": "pyjamas",
+            "ipa": "/pəˈdʒɑːməz/",
+            "zh": "睡衣",
+            "level": 2,
+            "pos": "n",
+            "example": "Peppa has packed her pyjamas and her toothbrush."
+          },
+          {
+            "en": "toothbrush",
+            "ipa": "/ˈtuːθbrʌʃ/",
+            "zh": "牙刷",
+            "level": 1,
+            "pos": "n",
+            "example": "Peppa has packed her pyjamas and her toothbrush."
+          },
+          {
+            "en": "sleepy",
+            "ipa": "/ˈsliːpi/",
+            "zh": "困的",
+            "level": 1,
+            "pos": "adj",
+            "example": "We're not sleepy!"
+          },
+          {
+            "en": "bed",
+            "ipa": "/bed/",
+            "zh": "床；睡觉",
+            "level": 1,
+            "pos": "n",
+            "example": "It's time for bed."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Peppa is going for a sleepover at Zoë Zebra's house.",
+            "zh": "佩奇要去佐伊·斑马家过夜。",
+            "why": "点明本集主题，go for a sleepover 是固定说法。",
+            "grammar": "be going for + 名词，表将要发生",
+            "repeat": true
+          },
+          {
+            "en": "We're not sleepy!",
+            "zh": "我们不困！",
+            "why": "孩子们的口头禅，可用来回应家长催睡。",
+            "grammar": "be not + 形容词 构成否定",
+            "repeat": true
+          },
+          {
+            "en": "It's time for bed.",
+            "zh": "该睡觉了。",
+            "why": "睡前提醒的常用句型。",
+            "grammar": "It's time for + 名词",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇和朋友们去哪儿过夜？",
+            "expect": "去佐伊·斑马家过夜"
+          },
+          {
+            "type": "判断",
+            "q": "女孩们说“我们不困”，她们真的不困吗？",
+            "expect": "不是，她们太兴奋了，后来还是睡着了"
+          },
+          {
+            "type": "想象",
+            "q": "如果你留宿时也睡不着，会想什么办法？",
+            "expect": "听故事、数星星、和伙伴说悄悄话等"
+          },
+          {
+            "type": "预测",
+            "q": "第二天早上她们会是什么样子？",
+            "expect": "打哈欠、很困、想睡觉"
+          }
+        ],
+        "play": {
+          "activity": "玩“留宿小派对”：关大灯开小夜灯，用枕头铺一张“床”，每人轮流说一句“I'm not sleepy!”，再讲一个短故事；约定说完三遍“Goodnight!”就必须躺下安静三分钟。",
+          "duration_min": 15,
+          "materials": [
+            "枕头",
+            "小夜灯",
+            "薄毯",
+            "绘本"
+          ],
+          "indoor": true,
+          "lang_en": "I'm not sleepy! / It's time for bed. / Goodnight!"
+        },
+        "tips": [
+          {
+            "kind": "育儿",
+            "text": "孩子太兴奋难入睡时，可像斑马家一样用固定流程：洗漱—故事—关灯，帮助平静下来。"
+          },
+          {
+            "kind": "发音",
+            "text": "sleepy 重音在第一音节，/s/ 后接 /l/ 不要加音，别读成“斯利皮”。"
+          },
+          {
+            "kind": "文化",
+            "text": "英式 sleepover 指孩子到朋友家过夜，通常自带睡衣和牙刷。"
+          },
+          {
+            "kind": "安全",
+            "text": "去别人家过夜前，先让孩子记住家长电话和紧急联系方式。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "佩奇去哪儿过夜？",
+            "options": [
+              "佐伊·斑马家",
+              "苏西·小羊家",
+              "瑞贝卡·兔子家"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "女孩们为什么很晚才睡？",
+            "options": [
+              "太兴奋一直玩游戏",
+              "害怕不敢睡",
+              "家里太吵"
+            ],
+            "answer": 0,
+            "kind": "判断"
+          },
+          {
+            "q": "sleepy 是什么意思？",
+            "options": [
+              "困的",
+              "开心的",
+              "勇敢的"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇和朋友们在佐伊家为什么很晚才睡？她们说了哪句“不困”的话？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "2-52",
+      "day": 104,
+      "date": "2027-01-02",
+      "title": {
+        "zh": "Cold Winter Day",
+        "en": "Cold Winter Day"
+      },
+      "day_type": "家庭日",
+      "difficulty": "中等",
+      "airdate": "2007-06-20",
+      "content": {
+        "plot": {
+          "summary": "寒冷的冬日，佩奇和乔治戴上帽子、围巾和手套，穿好外套去公园。他们想跳泥坑，却发现泥坑全都冻住了，冰面很滑站不稳，两人只好想办法找别的玩法来开心地玩。",
+          "source": "llm",
+          "source_en": "It is a very cold winter day, and Peppa and George head to the park to play. Peppa and George are wearing their hats, scarves, mittens and coats. They want to jump in muddy puddles, but the problem is that the puddles are all frozen over and are slippery, so the two must think of other ways to entertain themselves."
+        },
+        "core": {
+          "lesson": "玩不成原计划时，换个新玩法一样能开心",
+          "keywords": [
+            "frozen",
+            "slippery",
+            "mitten",
+            "winter"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "冬天",
+          "结冰",
+          "替代玩法",
+          "安全"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "一个非常寒冷的冬日，佩奇和乔治要去公园玩",
+            "en": "It is a very cold winter day."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "两人戴好帽子、围巾和手套，穿好外套",
+            "en": "Peppa and George are wearing their hats, scarves, mittens and coats."
+          },
+          {
+            "stage": "转折",
+            "desc": "他们想跳泥坑，可泥坑全冻住了",
+            "en": "But the puddles are all frozen over."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "冰面太滑，跳泥坑的计划只能作罢",
+            "en": "The puddles are slippery."
+          },
+          {
+            "stage": "解决",
+            "desc": "两人得动脑筋，想别的办法来玩",
+            "en": "They must think of other ways to entertain themselves."
+          },
+          {
+            "stage": "结尾",
+            "desc": "寒冷的冬天里，他们找到了新的玩法",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "兴奋→失望→快乐",
+            "learned": "泥坑冻住了，就要换新玩法",
+            "say": "The puddles are slippery."
+          },
+          {
+            "who": "George",
+            "emotion_path": "兴奋→失落→快乐",
+            "learned": "冰上很滑，走路要小心",
+            "say": "But the puddles are all frozen over."
+          }
+        ],
+        "words": [
+          {
+            "en": "winter",
+            "ipa": "/ˈwɪntə/",
+            "zh": "冬天",
+            "level": 1,
+            "pos": "n",
+            "example": "It is a very cold winter day."
+          },
+          {
+            "en": "mitten",
+            "ipa": "/ˈmɪtn/",
+            "zh": "连指手套",
+            "level": 2,
+            "pos": "n",
+            "example": "Peppa and George are wearing their hats, scarves, mittens and coats."
+          },
+          {
+            "en": "scarf",
+            "ipa": "/skɑːf/",
+            "zh": "围巾",
+            "level": 2,
+            "pos": "n",
+            "example": "Peppa and George are wearing their hats, scarves, mittens and coats."
+          },
+          {
+            "en": "frozen",
+            "ipa": "/ˈfrəʊzn/",
+            "zh": "冻住的",
+            "level": 2,
+            "pos": "adj",
+            "example": "But the puddles are all frozen over."
+          },
+          {
+            "en": "slippery",
+            "ipa": "/ˈslɪpəri/",
+            "zh": "滑的",
+            "level": 3,
+            "pos": "adj",
+            "example": "The puddles are slippery."
+          },
+          {
+            "en": "coat",
+            "ipa": "/kəʊt/",
+            "zh": "外套",
+            "level": 1,
+            "pos": "n",
+            "example": "Peppa and George are wearing their hats, scarves, mittens and coats."
+          }
+        ],
+        "lines": [
+          {
+            "en": "It is a very cold winter day.",
+            "zh": "这是一个非常寒冷的冬日。",
+            "why": "用 It is 说天气，开头就能交代场景",
+            "grammar": "It is + 天气或时间描述",
+            "repeat": true
+          },
+          {
+            "en": "Peppa and George are wearing their hats, scarves, mittens and coats.",
+            "zh": "佩奇和乔治戴着帽子、围巾、手套，穿着外套。",
+            "why": "are wearing 说正在穿着的衣物，可以一起列出几样",
+            "grammar": "be + wearing + 衣物名词（复数并列）",
+            "repeat": true
+          },
+          {
+            "en": "But the puddles are all frozen over.",
+            "zh": "可是泥坑全都冻住了。",
+            "why": "frozen over 表示表面整个结冰，But 引出转折",
+            "grammar": "be + 形容词或过去分词，表状态",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇和乔治去公园时戴了哪些保暖的东西？",
+            "expect": "帽子、围巾、手套，还有外套"
+          },
+          {
+            "type": "判断",
+            "q": "泥坑全冻住了，他们还能跳泥坑吗？",
+            "expect": "不能，冰面太滑站不住"
+          },
+          {
+            "type": "想象",
+            "q": "如果你在结冰的公园，会想玩什么新游戏？",
+            "expect": "滑冰、堆雪人、追着跑、扔雪球等"
+          },
+          {
+            "type": "预测",
+            "q": "想到新玩法以后，他们的心情会变成什么样？",
+            "expect": "又会开心起来，笑着玩"
+          }
+        ],
+        "play": {
+          "activity": "玩「冰雪小侦探」：用纸画几个泥坑，把“冻住”的涂成蓝灰色。孩子戴上手套摸一摸：摸到滑的“冰坑”就摇头说 It is frozen.，不滑的才跳一下说 Let's jump! 最后一起想三个替代玩法。",
+          "duration_min": 15,
+          "materials": [
+            "纸",
+            "蓝灰色蜡笔",
+            "手套或小布块"
+          ],
+          "indoor": true,
+          "lang_en": "The puddle is frozen. / It is slippery. / Let's play something else."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "mitten 的 t 要轻轻带过，读 /ˈmɪtn/，别把两个音节读成三拍。"
+          },
+          {
+            "kind": "安全",
+            "text": "冰面很滑，去公园要牵手慢走，不要踩看起来薄或不结实的冰。"
+          },
+          {
+            "kind": "育儿",
+            "text": "计划被天气打断时，陪孩子一起想替代玩法，比直接安慰更能帮他调节情绪。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国冬天湿冷，孩子出门常戴帽子、围巾和手套，跳泥坑是佩奇最喜欢的游戏。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "puddles 是什么意思？",
+            "options": [
+              "小水坑",
+              "帽子",
+              "围巾"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          },
+          {
+            "q": "泥坑为什么不能跳？",
+            "options": [
+              "太热了",
+              "全冻住了",
+              "太深了"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          },
+          {
+            "q": "在结冰的地方走路要怎么做？",
+            "options": [
+              "快点跑",
+              "慢慢走、小心滑",
+              "闭上眼睛"
+            ],
+            "answer": 1,
+            "kind": "常识"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇和乔治在公园遇到什么麻烦？他们打算怎么办？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-01",
+      "day": 105,
+      "date": "2027-01-03",
+      "title": {
+        "zh": "Work and Play",
+        "en": "Work and Play"
+      },
+      "day_type": "复习日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "佩奇和苏西得知大人必须整天工作，便决定玩开商店的游戏。她们轮流当店主招呼顾客，可顾客一个接一个来，两人很快觉得又忙又累，最后发现工作并不轻松。",
+          "source": "llm",
+          "source_en": "When Peppa and Suzy learn that grown ups must work all day, they decide to play at working in a shop. But they quickly find it is very tiring."
+        },
+        "core": {
+          "lesson": "工作看似好玩，做久了也会很累。",
+          "keywords": [
+            "工作",
+            "商店",
+            "顾客",
+            "疲惫"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "职业体验",
+          "角色扮演",
+          "劳动"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇和苏西在家玩，妈妈告诉她们大人要工作。",
+            "en": ""
+          },
+          {
+            "stage": "铺垫",
+            "desc": "她们得知大人必须整天工作，决定玩开商店。",
+            "en": "Grown-ups have to work all day."
+          },
+          {
+            "stage": "转折",
+            "desc": "两人扮店主招呼顾客，顾客一个接一个来。",
+            "en": ""
+          },
+          {
+            "stage": "小冲突",
+            "desc": "她们忙着卖东西，开始觉得又忙又累。",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "佩奇和苏西发现工作很累人。",
+            "en": "Working is very tiring."
+          },
+          {
+            "stage": "结尾",
+            "desc": "她们停止游戏，明白工作并不轻松。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "好奇→兴奋→疲惫",
+            "learned": "工作并不总是好玩。",
+            "say": "Let's play shops."
+          },
+          {
+            "who": "Suzy",
+            "emotion_path": "快乐→投入→疲惫",
+            "learned": "当店主也要一直忙。",
+            "say": "Working is very tiring."
+          },
+          {
+            "who": "Mummy Pig",
+            "emotion_path": "平静→支持→欣慰",
+            "learned": "孩子能通过游戏理解工作。",
+            "say": "Grown-ups have to work all day."
+          }
+        ],
+        "words": [
+          {
+            "en": "work",
+            "ipa": "/wɜːk/",
+            "zh": "工作",
+            "level": 1,
+            "pos": "v",
+            "example": "Grown-ups have to work all day."
+          },
+          {
+            "en": "shop",
+            "ipa": "/ʃɒp/",
+            "zh": "商店",
+            "level": 1,
+            "pos": "n",
+            "example": "Let's play shops."
+          },
+          {
+            "en": "play",
+            "ipa": "/pleɪ/",
+            "zh": "玩",
+            "level": 1,
+            "pos": "v",
+            "example": "Let's play shops."
+          },
+          {
+            "en": "tiring",
+            "ipa": "/ˈtaɪərɪŋ/",
+            "zh": "累人的",
+            "level": 2,
+            "pos": "adj",
+            "example": "Working is very tiring."
+          },
+          {
+            "en": "grown up",
+            "ipa": "/ˈɡrəʊn ʌp/",
+            "zh": "成年人",
+            "level": 2,
+            "pos": "n",
+            "example": "Grown-ups have to work all day."
+          },
+          {
+            "en": "all day",
+            "ipa": "/ɔːl deɪ/",
+            "zh": "整天",
+            "level": 1,
+            "pos": "phrase",
+            "example": "Grown-ups have to work all day."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Grown-ups have to work all day.",
+            "zh": "大人必须整天工作。",
+            "why": "交代孩子对工作的最初理解。",
+            "grammar": "have to + 动词原形，表示必须。",
+            "repeat": true
+          },
+          {
+            "en": "Let's play shops.",
+            "zh": "我们来玩开商店吧。",
+            "why": "提出本集游戏，推动情节。",
+            "grammar": "Let's + 动词原形，表示建议。",
+            "repeat": true
+          },
+          {
+            "en": "Working is very tiring.",
+            "zh": "工作很累人。",
+            "why": "点出玩开店后的真实感受。",
+            "grammar": "动名词作主语，谓语用单数。",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇和苏西决定玩什么游戏？",
+            "expect": "玩开商店的游戏。"
+          },
+          {
+            "type": "联系生活",
+            "q": "你玩过当店主或顾客的游戏吗？",
+            "expect": "自由回答，如玩过或没玩过。"
+          },
+          {
+            "type": "想象",
+            "q": "如果顾客一直来，她们会怎么想？",
+            "expect": "会觉得很累，想休息。"
+          },
+          {
+            "type": "预测",
+            "q": "她们下次还会玩开店吗？为什么？",
+            "expect": "可能不会，或会缩短时间。"
+          }
+        ],
+        "play": {
+          "activity": "在家开「小小商店」：用便签写价格，孩子当店主，家长当顾客；每卖一样说“Here you are.”，轮流当顾客，体验工作一会儿再休息。",
+          "duration_min": 10,
+          "materials": [
+            "便签",
+            "玩具商品",
+            "玩具钱",
+            "小篮子"
+          ],
+          "indoor": true,
+          "lang_en": "Can I help you? / Here you are. / That will be one pound."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "shop /ʃɒp/ 的 sh 不发 s；work /wɜːk/ 不要读成“沃克”。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国孩子常玩 pretend shop，用玩具钱模拟买卖。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子当店主时家长配合排队购物，结束后一起收拾。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "佩奇和苏西玩的是什么游戏？",
+            "options": [
+              "开商店",
+              "看病",
+              "教书"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "玩到最后，她们觉得工作怎样？",
+            "options": [
+              "很轻松",
+              "很累",
+              "很无聊"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          },
+          {
+            "q": "“grown ups”指的是谁？",
+            "options": [
+              "成年人",
+              "小朋友",
+              "顾客"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇和苏西玩开店后，为什么觉得累？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-02",
+      "day": 106,
+      "date": "2027-01-04",
+      "title": {
+        "zh": "The Rainbow",
+        "en": "The Rainbow"
+      },
+      "day_type": "新剧日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "佩奇一家开车出门，路上看到一道彩虹。爸爸说彩虹尽头有宝藏，大家便开车追着彩虹想找到尽头，但彩虹一直在移动，最后消失了，他们只好回家。",
+          "source": "llm",
+          "source_en": "Peppa and her family spot a rainbow when they go for a drive and they try to find the treasure at the end of it."
+        },
+        "core": {
+          "lesson": "彩虹会移动，找不到尽头；一起追彩虹的过程也很快乐。",
+          "keywords": [
+            "彩虹",
+            "宝藏",
+            "开车",
+            "移动"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "自然观察",
+          "童话想象",
+          "亲子出行",
+          "情绪接纳"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇一家开车出门，路上看到彩虹。",
+            "en": "Look, there's a rainbow."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "爸爸说彩虹尽头有宝藏，佩奇很兴奋。",
+            "en": "There's treasure at the end of a rainbow."
+          },
+          {
+            "stage": "转折",
+            "desc": "他们开车追彩虹，佩奇问是不是到了尽头。",
+            "en": "Is that the end of the rainbow?"
+          },
+          {
+            "stage": "小冲突",
+            "desc": "爸爸说彩虹在移动，永远到不了尽头。",
+            "en": ""
+          },
+          {
+            "stage": "结尾",
+            "desc": "彩虹消失，佩奇一家只好回家。",
+            "en": "The rainbow is gone."
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "快乐→失望→平静",
+            "learned": "彩虹尽头很难找到，过程也值得开心",
+            "say": "Is that the end of the rainbow?"
+          },
+          {
+            "who": "Daddy Pig",
+            "emotion_path": "平静→快乐→平静",
+            "learned": "用想象回应孩子的好奇",
+            "say": "There's treasure at the end of a rainbow."
+          },
+          {
+            "who": "Mummy Pig",
+            "emotion_path": "平静→快乐",
+            "learned": "陪孩子观察自然",
+            "say": "Look, there's a rainbow."
+          }
+        ],
+        "words": [
+          {
+            "en": "rainbow",
+            "ipa": "/ˈreɪnbəʊ/",
+            "zh": "彩虹",
+            "level": 1,
+            "pos": "n",
+            "example": "Look, there's a rainbow."
+          },
+          {
+            "en": "treasure",
+            "ipa": "/ˈtreʒə/",
+            "zh": "宝藏",
+            "level": 2,
+            "pos": "n",
+            "example": "There's treasure at the end of a rainbow."
+          },
+          {
+            "en": "drive",
+            "ipa": "/draɪv/",
+            "zh": "开车；驾车出行",
+            "level": 1,
+            "pos": "n",
+            "example": "We're going for a drive."
+          },
+          {
+            "en": "end",
+            "ipa": "/end/",
+            "zh": "尽头；末端",
+            "level": 1,
+            "pos": "n",
+            "example": "Is that the end of the rainbow?"
+          },
+          {
+            "en": "gone",
+            "ipa": "/ɡɒn/",
+            "zh": "消失的；不在了",
+            "level": 2,
+            "pos": "adj",
+            "example": "The rainbow is gone."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Look, there's a rainbow.",
+            "zh": "看，有一道彩虹。",
+            "why": "用 Look 引导注意，there's 表示存在。",
+            "grammar": "Look 引导句 / There be 句型",
+            "repeat": true
+          },
+          {
+            "en": "There's treasure at the end of a rainbow.",
+            "zh": "彩虹的尽头有宝藏。",
+            "why": "at the end of 表示在……尽头。",
+            "grammar": "There be 句型 / at the end of",
+            "repeat": true
+          },
+          {
+            "en": "Is that the end of the rainbow?",
+            "zh": "那是彩虹的尽头吗？",
+            "why": "一般疑问句，用来确认位置。",
+            "grammar": "一般疑问句 Is that...?",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇一家开车时看到了什么？",
+            "expect": "彩虹。"
+          },
+          {
+            "type": "想象",
+            "q": "如果你走到彩虹尽头，会发现什么宝藏？",
+            "expect": "孩子自由想象，如玩具、糖果。"
+          },
+          {
+            "type": "判断",
+            "q": "彩虹的尽头能一直走到吗？",
+            "expect": "不能，彩虹会移动。"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「彩虹寻宝」：用彩纸画一道彩虹贴在墙上，把一个小玩具藏在彩虹尽头；孩子蒙眼转三圈后沿箭头找宝藏，找到后说一句英文。",
+          "duration_min": 10,
+          "materials": [
+            "彩纸",
+            "胶带",
+            "小玩具",
+            "箭头便签"
+          ],
+          "indoor": true,
+          "lang_en": "There's treasure at the end of the rainbow! / Is that the end of the rainbow?"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "rainbow 重音在 rain，/ˈreɪnbəʊ/；treasure 的 /ʒ/ 要轻。"
+          },
+          {
+            "kind": "文化",
+            "text": "西方童话常说彩虹尽头有宝藏，可借机讲想象与现实。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子没找到宝藏时，肯定他的想象，再一起观察彩虹。"
+          },
+          {
+            "kind": "安全",
+            "text": "开车看彩虹要坐好安全座椅，不把身体伸出窗外。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "彩虹的尽头有什么？",
+            "options": [
+              "宝藏",
+              "大海",
+              "学校"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "爸爸说彩虹会怎样？",
+            "options": [
+              "移动",
+              "睡觉",
+              "变红"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "佩奇一家看到彩虹时在做什么？",
+            "options": [
+              "开车",
+              "游泳",
+              "吃饭"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇一家为什么没找到彩虹尽头的宝藏？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-03",
+      "day": 107,
+      "date": "2027-01-05",
+      "title": {
+        "zh": "Pedro's Cough",
+        "en": "Pedro's Cough"
+      },
+      "day_type": "台词日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "佩德罗在幼儿园咳嗽，其他小朋友很快也被传染了。大家请来棕熊医生，他给孩子们开了很难吃的药。可当棕熊医生自己生病时，谁来照顾他呢？",
+          "source": "llm",
+          "source_en": "Pedro get a cough at playschool and the other children quickly catch it. Doctor Brownbear is called and gives them horrible medicine, but who will look after him when he is ill?"
+        },
+        "core": {
+          "lesson": "生病要及时就医，也要主动关心照顾生病的人。",
+          "keywords": [
+            "咳嗽",
+            "传染",
+            "医生",
+            "照顾"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "生病",
+          "传染",
+          "就医",
+          "关爱"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩德罗在幼儿园开始咳嗽。",
+            "en": ""
+          },
+          {
+            "stage": "铺垫",
+            "desc": "其他小朋友很快也染上了咳嗽。",
+            "en": ""
+          },
+          {
+            "stage": "转折",
+            "desc": "大家请来棕熊医生看病。",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "棕熊医生给孩子们难吃的药。",
+            "en": ""
+          },
+          {
+            "stage": "解决",
+            "desc": "棕熊医生也病了，大家想谁来照顾他。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩德罗",
+            "emotion_path": "难受→生病→被照顾",
+            "learned": "生病时要说出症状并休息。",
+            "say": "I've got a cough."
+          },
+          {
+            "who": "棕熊医生",
+            "emotion_path": "平静→忙碌→生病",
+            "learned": "医生也会生病，也需要被照顾。",
+            "say": "Take this medicine."
+          }
+        ],
+        "words": [
+          {
+            "en": "cough",
+            "ipa": "/kɒf/",
+            "zh": "咳嗽",
+            "level": 1,
+            "pos": "n",
+            "example": "I've got a cough."
+          },
+          {
+            "en": "medicine",
+            "ipa": "/ˈmedɪsɪn/",
+            "zh": "药",
+            "level": 2,
+            "pos": "n",
+            "example": "Take this medicine."
+          },
+          {
+            "en": "horrible",
+            "ipa": "/ˈhɒrəbl/",
+            "zh": "难吃的；可怕的",
+            "level": 2,
+            "pos": "adj",
+            "example": "It tastes horrible."
+          },
+          {
+            "en": "ill",
+            "ipa": "/ɪl/",
+            "zh": "生病的",
+            "level": 1,
+            "pos": "adj",
+            "example": "Who will look after me when I'm ill?"
+          },
+          {
+            "en": "look after",
+            "ipa": "/lʊk ˈɑːftə/",
+            "zh": "照顾",
+            "level": 2,
+            "pos": "phrase",
+            "example": "Who will look after me when I'm ill?"
+          }
+        ],
+        "lines": [
+          {
+            "en": "I've got a cough.",
+            "zh": "我咳嗽了。",
+            "why": "用I've got表达“我得了/我有……”，适合描述症状。",
+            "grammar": "I've got+名词",
+            "repeat": true
+          },
+          {
+            "en": "It tastes horrible.",
+            "zh": "它尝起来很难吃。",
+            "why": "taste后接形容词，描述味道。",
+            "grammar": "主语+taste(s)+形容词",
+            "repeat": true
+          },
+          {
+            "en": "Who will look after me when I'm ill?",
+            "zh": "我生病时谁来照顾我？",
+            "why": "when引导时间状语从句，look after表示照顾。",
+            "grammar": "Who will...when...?",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩德罗在幼儿园得了什么？",
+            "expect": "咳嗽。"
+          },
+          {
+            "type": "判断",
+            "q": "棕熊医生生病时，孩子们应该怎样做？",
+            "expect": "主动照顾他，帮他拿水或请大人帮忙。"
+          },
+          {
+            "type": "想象",
+            "q": "如果你喝了难吃的药，会怎样让自己好受些？",
+            "expect": "喝水、漱口、吃点水果或休息。"
+          }
+        ],
+        "play": {
+          "activity": "玩「咳嗽小医生」：孩子戴纸帽当棕熊医生，家长扮病人说“I've got a cough.”；孩子递上纸片药，提醒“Take your medicine.”并问“Who will look after you?”",
+          "duration_min": 8,
+          "materials": [
+            "纸帽",
+            "纸片药",
+            "空药瓶"
+          ],
+          "indoor": true,
+          "lang_en": "I've got a cough. Take your medicine. Who will look after you?"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "cough中gh不发音，读/kɒf/；medicine重音在第一音节。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国儿童动画常用重复句和角色扮演帮助孩子理解就医场景。"
+          },
+          {
+            "kind": "安全",
+            "text": "游戏中的药只用空瓶或纸片代替，不能真的吃药。"
+          },
+          {
+            "kind": "育儿",
+            "text": "用角色扮演减轻孩子对看病和吃药的害怕。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "佩德罗在幼儿园怎么了？",
+            "options": [
+              "咳嗽",
+              "发烧",
+              "肚子疼"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "谁被请来看病？",
+            "options": [
+              "棕熊医生",
+              "猪爸爸",
+              "兔小姐"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "药的味道怎么样？",
+            "options": [
+              "很好喝",
+              "很难吃",
+              "没味道"
+            ],
+            "answer": 1,
+            "kind": "判断"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩德罗咳嗽后，其他小朋友为什么也生病了？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-04",
+      "day": 108,
+      "date": "2027-01-06",
+      "title": {
+        "zh": "The Library",
+        "en": "The Library"
+      },
+      "day_type": "单词日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "佩奇睡前想听新故事，说想要一本新书。妈妈猪去书架找书，翻出爸爸猪借的图书馆图书，发现已经过期。爸爸猪有点不好意思，妈妈猪说要把它还回图书馆。第二天一家人来到图书馆，馆里很安静，书还了回去，佩奇也挑到了自己想看的新书。",
+          "source": "llm",
+          "source_en": "Peppa wants a new book for bedtime. Mummy Pig looks for a new book and finds Daddy Pig's overdue library book. They go to the library the next day and learn about borrowing books."
+        },
+        "core": {
+          "lesson": "借来的东西要按时归还，别人才也能借到。",
+          "keywords": [
+            "图书馆",
+            "过期还书",
+            "借阅规则"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "借阅规则",
+          "责任感",
+          "图书馆"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇睡前想听新故事，说想要一本新书。",
+            "en": "I want a new book."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "妈妈猪去书架找书，翻出一本旧书。",
+            "en": ""
+          },
+          {
+            "stage": "转折",
+            "desc": "那是爸爸猪借的图书馆书，已经过期了。",
+            "en": "It's overdue."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "爸爸猪不好意思，妈妈说要马上还回去。",
+            "en": "We must take it back to the library."
+          },
+          {
+            "stage": "高潮",
+            "desc": "第二天一家人去图书馆，馆里很安静。",
+            "en": "It's very quiet in the library."
+          },
+          {
+            "stage": "解决",
+            "desc": "书还回去了，佩奇也挑到了新的故事书。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "平静→快乐",
+            "learned": "想要新书可以自己去图书馆挑。",
+            "say": "I want a new book."
+          },
+          {
+            "who": "Mummy Pig",
+            "emotion_path": "平静→快乐",
+            "learned": "借的书要记着按时还。",
+            "say": "It's overdue."
+          },
+          {
+            "who": "Daddy Pig",
+            "emotion_path": "紧张→快乐",
+            "learned": "借了书要记着还，不能一直放在家里。",
+            "say": "Oh dear."
+          }
+        ],
+        "words": [
+          {
+            "en": "library",
+            "ipa": "/ˈlaɪbrəri/",
+            "zh": "图书馆",
+            "level": 1,
+            "pos": "n",
+            "example": "We must take it back to the library."
+          },
+          {
+            "en": "book",
+            "ipa": "/bʊk/",
+            "zh": "书",
+            "level": 1,
+            "pos": "n",
+            "example": "I want a new book."
+          },
+          {
+            "en": "overdue",
+            "ipa": "/ˌəʊvəˈdjuː/",
+            "zh": "过期的；逾期未还的",
+            "level": 3,
+            "pos": "adj",
+            "example": "It's overdue."
+          },
+          {
+            "en": "take back",
+            "ipa": "/teɪk bæk/",
+            "zh": "归还；拿回去",
+            "level": 2,
+            "pos": "phrase",
+            "example": "We must take it back to the library."
+          },
+          {
+            "en": "quiet",
+            "ipa": "/ˈkwaɪət/",
+            "zh": "安静的",
+            "level": 2,
+            "pos": "adj",
+            "example": "It's very quiet in the library."
+          }
+        ],
+        "lines": [
+          {
+            "en": "I want a new book.",
+            "zh": "我想要一本新书。",
+            "why": "want加名词，孩子最常用的表达想要的说法。",
+            "grammar": "want + 名词",
+            "repeat": true
+          },
+          {
+            "en": "It's overdue.",
+            "zh": "它过期了。",
+            "why": "It's加形容词，简短说明物品的状态。",
+            "grammar": "It's + 形容词",
+            "repeat": true
+          },
+          {
+            "en": "We must take it back to the library.",
+            "zh": "我们必须把它还回图书馆。",
+            "why": "must加动词原形，说明必须做某事。",
+            "grammar": "must + 动词原形",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇睡前想要什么？",
+            "expect": "一本新书。"
+          },
+          {
+            "type": "判断",
+            "q": "爸爸猪把书借了很久忘记还，这样做对吗？",
+            "expect": "不对，借的书要按时还。"
+          },
+          {
+            "type": "想象",
+            "q": "如果图书馆的书一直不还，其他小朋友会怎样？",
+            "expect": "想看的书就借不到了。"
+          },
+          {
+            "type": "预测",
+            "q": "还完书后，佩奇会从图书馆带什么回家？",
+            "expect": "她挑一本自己喜欢的新故事书。"
+          }
+        ],
+        "play": {
+          "activity": "在家开「小小图书馆」：绘本排成书架，便签做借书卡。孩子当管理员，家长问“Can I take this book?”，孩子盖章提醒“Return it next week.”，再演一次超期说“It's overdue.”",
+          "duration_min": 10,
+          "materials": [
+            "绘本",
+            "便签",
+            "小印章或贴纸",
+            "小纸袋"
+          ],
+          "indoor": true,
+          "lang_en": "Can I take this book? / Sure. Please return it next week. / Sorry, it's overdue."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "overdue 重音在后半 due，读 /ˌəʊvəˈdjuː/，别把重音放在前面。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国图书馆借书通常免费，但逾期可能要付少量罚金。"
+          },
+          {
+            "kind": "育儿",
+            "text": "发现孩子忘了还书时别急着责备，可以一起想办法补救。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "佩奇睡前想要什么？",
+            "options": [
+              "一本新书",
+              "一个玩具",
+              "一盒蜡笔"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "爸爸猪借的那本书怎么了？",
+            "options": [
+              "已经过期了",
+              "被弄丢了",
+              "被弄脏了"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "借了图书馆的书应该怎么做？",
+            "options": [
+              "按时归还",
+              "一直放在家里",
+              "送给朋友"
+            ],
+            "answer": 0,
+            "kind": "常识"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇一家为什么要去图书馆？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-05",
+      "day": 109,
+      "date": "2027-01-07",
+      "title": {
+        "zh": "The Camper Van",
+        "en": "The Camper Van"
+      },
+      "day_type": "动手日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "佩奇一家乘坐一辆特别的露营车去度假。按下按钮后，露营车变成了一座小房子，佩奇惊讶又快乐，一家人可以在里面睡觉。",
+          "source": "llm",
+          "source_en": "Peppa and her family go on holiday in a special van, and Peppa is surprised to find that at a push of a button the van turns into a little House for them to sleep in."
+        },
+        "core": {
+          "lesson": "新奇的事物要仔细观察，家人在哪里都温暖。",
+          "keywords": [
+            "露营车",
+            "按钮",
+            "小房子"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "露营车",
+          "变形",
+          "家庭",
+          "度假"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇一家准备去度假，坐上露营车。",
+            "en": "Peppa and her family are going on holiday."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "爸爸介绍这是一辆特别的露营车。",
+            "en": "It's a special van."
+          },
+          {
+            "stage": "转折",
+            "desc": "按一下按钮，露营车变成小房子。",
+            "en": "At the push of a button, the van turns into a little house."
+          },
+          {
+            "stage": "高潮",
+            "desc": "佩奇惊讶地发现车变成了房子。",
+            "en": "Peppa is surprised."
+          },
+          {
+            "stage": "结尾",
+            "desc": "一家人在小房子里睡觉。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "惊讶→快乐",
+            "learned": "露营车按按钮会变成小房子",
+            "say": "Peppa is surprised."
+          },
+          {
+            "who": "Daddy Pig",
+            "emotion_path": "骄傲→快乐",
+            "learned": "介绍特别的露营车",
+            "say": "It's a special van."
+          }
+        ],
+        "words": [
+          {
+            "en": "holiday",
+            "ipa": "/ˈhɒlɪdeɪ/",
+            "zh": "假期",
+            "level": 1,
+            "pos": "n",
+            "example": "Peppa and her family are going on holiday."
+          },
+          {
+            "en": "camper van",
+            "ipa": "/ˈkæmpə væn/",
+            "zh": "露营车",
+            "level": 2,
+            "pos": "phrase",
+            "example": "They are going in a camper van."
+          },
+          {
+            "en": "special",
+            "ipa": "/ˈspeʃl/",
+            "zh": "特别的",
+            "level": 2,
+            "pos": "adj",
+            "example": "It's a special van."
+          },
+          {
+            "en": "button",
+            "ipa": "/ˈbʌtn/",
+            "zh": "按钮",
+            "level": 2,
+            "pos": "n",
+            "example": "At the push of a button, the van turns into a little house."
+          },
+          {
+            "en": "surprised",
+            "ipa": "/səˈpraɪzd/",
+            "zh": "惊讶的",
+            "level": 2,
+            "pos": "adj",
+            "example": "Peppa is surprised."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Peppa and her family are going on holiday.",
+            "zh": "佩奇一家要去度假。",
+            "why": "交代本集出行背景，holiday 是核心词。",
+            "grammar": "be going on holiday 表示去度假",
+            "repeat": true
+          },
+          {
+            "en": "At the push of a button, the van turns into a little house.",
+            "zh": "按一下按钮，露营车变成了一座小房子。",
+            "why": "本集关键转折，push/button/turn into 一起记。",
+            "grammar": "At the push of a button 表示一按按钮；turn into 变成",
+            "repeat": true
+          },
+          {
+            "en": "Peppa is surprised.",
+            "zh": "佩奇很惊讶。",
+            "why": "表达人物情绪，surprised 是形容词。",
+            "grammar": "be surprised 表示感到惊讶",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "露营车按一下按钮后变成了什么？",
+            "expect": "一座小房子"
+          },
+          {
+            "type": "想象",
+            "q": "如果露营车能变，你想让它变成什么？",
+            "expect": "自由回答"
+          },
+          {
+            "type": "判断",
+            "q": "佩奇发现车变房子时是什么心情？",
+            "expect": "惊讶又快乐"
+          },
+          {
+            "type": "联系生活",
+            "q": "你坐过露营车或房车吗？",
+            "expect": "自由回答"
+          }
+        ],
+        "play": {
+          "activity": "用大纸箱当露营车，画一个按钮。孩子按按钮，家长打开纸箱变成小房子，一起说英文句型，再钻进去假装睡觉。",
+          "duration_min": 10,
+          "materials": [
+            "大纸箱",
+            "彩笔",
+            "小毯子"
+          ],
+          "indoor": true,
+          "lang_en": "At the push of a button, the van turns into a little house. Peppa is surprised."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "button 的 t 常弱读，读作 /ˈbʌtn/，不要读成两个清晰音节。"
+          },
+          {
+            "kind": "文化",
+            "text": "camper van 是带床和厨房的露营车，适合全家旅行。"
+          },
+          {
+            "kind": "育儿",
+            "text": "鼓励孩子观察变化，并用自己的话描述车怎样变成房子。"
+          },
+          {
+            "kind": "安全",
+            "text": "纸箱玩耍要留通风口，不要把孩子关在密闭箱内。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "露营车按按钮后变成什么？",
+            "options": [
+              "小房子",
+              "小船",
+              "帐篷"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "surprised 是什么意思？",
+            "options": [
+              "惊讶的",
+              "生气的",
+              "困的"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          },
+          {
+            "q": "露营车适合做什么？",
+            "options": [
+              "全家度假",
+              "消防灭火",
+              "比赛跑步"
+            ],
+            "answer": 0,
+            "kind": "常识"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇一家坐什么车去度假？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-06",
+      "day": 110,
+      "date": "2027-01-08",
+      "title": {
+        "zh": "Camping Holiday",
+        "en": "Camping Holiday"
+      },
+      "day_type": "创作日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "佩奇一家开着特别的露营车去度假，他们来到鸭子乐园看河里的鸭子。爸爸把车开进水里，露营车居然浮了起来，还变成了一条船，一家人在水上又惊又喜地继续看鸭子。",
+          "source": "llm",
+          "source_en": "Peppa and her family are on holiday in their special camper van. They decide to go to Duck Land, a special park where they can see the ducks in the river, and are surprised when their van turns into a boat."
+        },
+        "core": {
+          "lesson": "大胆尝试，意外也能变成惊喜。",
+          "keywords": [
+            "露营车",
+            "鸭子乐园",
+            "变形",
+            "惊喜"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "旅行",
+          "鸭子",
+          "变形",
+          "惊喜"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇一家开着特别的露营车出发去度假。",
+            "en": "We're going on holiday in our camper van!"
+          },
+          {
+            "stage": "铺垫",
+            "desc": "他们来到鸭子乐园，准备看河里的鸭子。",
+            "en": "This is Duck Land."
+          },
+          {
+            "stage": "转折",
+            "desc": "爸爸把车开进水里，车子竟然浮了起来。",
+            "en": "The camper van is floating!"
+          },
+          {
+            "stage": "高潮",
+            "desc": "露营车变成了一条船，大家又惊又喜。",
+            "en": "The camper van has turned into a boat!"
+          },
+          {
+            "stage": "结尾",
+            "desc": "一家人在水上继续开心地看鸭子。",
+            "en": "Look at the ducks!"
+          }
+        ],
+        "roles": [
+          {
+            "who": "Peppa",
+            "emotion_path": "兴奋→惊讶→快乐",
+            "learned": "和家人一起，意外也很好玩",
+            "say": "Look at the ducks!"
+          },
+          {
+            "who": "George",
+            "emotion_path": "好奇→惊喜→快乐",
+            "learned": "车子也能变成船",
+            "say": "Ducks!"
+          },
+          {
+            "who": "Daddy Pig",
+            "emotion_path": "自信→得意→快乐",
+            "learned": "大胆尝试会有惊喜",
+            "say": "The camper van has turned into a boat!"
+          },
+          {
+            "who": "Mummy Pig",
+            "emotion_path": "平静→担心→快乐",
+            "learned": "一家人在一起最安心",
+            "say": "This is Duck Land."
+          }
+        ],
+        "words": [
+          {
+            "en": "duck",
+            "ipa": "/dʌk/",
+            "zh": "鸭子",
+            "level": 1,
+            "pos": "n",
+            "example": "Look at the ducks!"
+          },
+          {
+            "en": "river",
+            "ipa": "/ˈrɪvə/",
+            "zh": "河流",
+            "level": 2,
+            "pos": "n",
+            "example": "Look at the ducks in the river!"
+          },
+          {
+            "en": "special",
+            "ipa": "/ˈspeʃl/",
+            "zh": "特别的",
+            "level": 2,
+            "pos": "adj",
+            "example": "Duck Land is a special park."
+          },
+          {
+            "en": "park",
+            "ipa": "/pɑːk/",
+            "zh": "公园",
+            "level": 1,
+            "pos": "n",
+            "example": "Duck Land is a special park."
+          },
+          {
+            "en": "float",
+            "ipa": "/fləʊt/",
+            "zh": "漂浮",
+            "level": 2,
+            "pos": "v",
+            "example": "The camper van is floating!"
+          },
+          {
+            "en": "turn into",
+            "ipa": "/tɜːn ˈɪntuː/",
+            "zh": "变成",
+            "level": 2,
+            "pos": "phrase",
+            "example": "The camper van has turned into a boat!"
+          }
+        ],
+        "lines": [
+          {
+            "en": "We're going on holiday in our camper van!",
+            "zh": "我们要开着露营车去度假啦！",
+            "why": "出发时的兴奋心情，适合出门前说。",
+            "grammar": "be going on holiday 表示将要去度假",
+            "repeat": true
+          },
+          {
+            "en": "This is Duck Land.",
+            "zh": "这里是鸭子乐园。",
+            "why": "介绍地点时的简单句型，孩子容易跟读。",
+            "grammar": "This is... 用来介绍地点或事物",
+            "repeat": true
+          },
+          {
+            "en": "The camper van has turned into a boat!",
+            "zh": "露营车变成了一条船！",
+            "why": "本集最大的惊喜，语气要夸张。",
+            "grammar": "has turned into 现在完成时，表示已经变成",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇一家开着什么去度假？",
+            "expect": "露营车"
+          },
+          {
+            "type": "预测",
+            "q": "车子开进水里，接下来会发生什么？",
+            "expect": "露营车变成船，浮在水上"
+          },
+          {
+            "type": "想象",
+            "q": "如果你有一辆会变形的车，你想让它变成什么？",
+            "expect": "开放回答，如飞机、潜水艇"
+          },
+          {
+            "type": "判断",
+            "q": "鸭子乐园的鸭子住在哪里？",
+            "expect": "河里的水中"
+          }
+        ],
+        "play": {
+          "activity": "玩「水上变形车」：水盆里放一个塑料盒当车，孩子当船长，家长当乘客；先说 This is Duck Land.，再把盒子翻过来当船，说 It's floating! 用纸画鸭子贴在水盆边。",
+          "duration_min": 10,
+          "materials": [
+            "水盆",
+            "塑料盒",
+            "纸",
+            "彩笔"
+          ],
+          "indoor": true,
+          "lang_en": "This is Duck Land. / It's floating! / Look at the ducks!"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "duck /dʌk/ 要短促，不要读成“达克”。"
+          },
+          {
+            "kind": "文化",
+            "text": "Duck Land 是动画里的鸭子公园，英国常见家庭自驾露营度假。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子猜错时先接住想象，再一起回看画面验证。"
+          },
+          {
+            "kind": "安全",
+            "text": "玩水时家长全程在旁，水深不超过孩子手掌。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "佩奇一家去了哪里？",
+            "options": [
+              "鸭子乐园",
+              "动物园",
+              "海边"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "露营车最后变成了什么？",
+            "options": [
+              "飞机",
+              "船",
+              "房子"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          },
+          {
+            "q": "special 是什么意思？",
+            "options": [
+              "普通的",
+              "特别的",
+              "旧的"
+            ],
+            "answer": 1,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "佩奇家的露营车在鸭子乐园发生了什么变化？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-07",
+      "day": 111,
+      "date": "2027-01-09",
+      "title": {
+        "zh": "Compost",
+        "en": "Compost"
+      },
+      "day_type": "家庭日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "佩奇和乔治提着一桶蔬菜果皮，送到爷爷猪的堆肥堆；桶里的蚯蚓把果皮变成堆肥，爷爷和奶奶用堆肥帮植物长得更好。",
+          "source": "llm",
+          "source_en": "Peppa and George take a bin of vegetable peelings to Grandpa Pig's compost heap. Worms inside the bin turn the peelings into compost, which Granny and Grandpa use to help their plants grow."
+        },
+        "core": {
+          "lesson": "果皮和菜叶能变成堆肥，蚯蚓帮忙，植物长得更好。",
+          "keywords": [
+            "堆肥",
+            "蚯蚓",
+            "果皮",
+            "植物"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "堆肥",
+          "蚯蚓",
+          "植物生长",
+          "厨余利用"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇和乔治提着一桶蔬菜果皮，去花园找爷爷猪。",
+            "en": ""
+          },
+          {
+            "stage": "铺垫",
+            "desc": "爷爷猪带他们看花园里的堆肥堆。",
+            "en": ""
+          },
+          {
+            "stage": "转折",
+            "desc": "桶里和堆肥堆里有许多蚯蚓在动。",
+            "en": "There are worms in the compost heap."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "佩奇和乔治好奇：蚯蚓为什么吃果皮？",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "蚯蚓把蔬菜果皮变成了堆肥。",
+            "en": "The worms turn the vegetable peelings into compost."
+          },
+          {
+            "stage": "解决",
+            "desc": "爷爷奶奶把堆肥撒到花坛里，帮植物生长。",
+            "en": "Compost helps the plants grow."
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "好奇→快乐",
+            "learned": "果皮可以变成堆肥",
+            "say": "Where do the peelings go?"
+          },
+          {
+            "who": "乔治",
+            "emotion_path": "好奇→快乐",
+            "learned": "堆肥堆里有蚯蚓",
+            "say": "Worms!"
+          },
+          {
+            "who": "爷爷猪",
+            "emotion_path": "快乐→骄傲",
+            "learned": "教孩子认识堆肥",
+            "say": "This is the compost heap."
+          },
+          {
+            "who": "奶奶猪",
+            "emotion_path": "快乐",
+            "learned": "堆肥让植物长得好",
+            "say": "Thank you, Peppa and George."
+          }
+        ],
+        "words": [
+          {
+            "en": "compost",
+            "ipa": "/ˈkɒmpɒst/",
+            "zh": "堆肥",
+            "level": 2,
+            "pos": "n",
+            "example": "The worms turn the vegetable peelings into compost."
+          },
+          {
+            "en": "peelings",
+            "ipa": "/ˈpiːlɪŋz/",
+            "zh": "果皮、菜皮",
+            "level": 2,
+            "pos": "n",
+            "example": "Peppa and George are taking the vegetable peelings to Grandpa Pig's compost heap."
+          },
+          {
+            "en": "worm",
+            "ipa": "/wɜːm/",
+            "zh": "蚯蚓",
+            "level": 1,
+            "pos": "n",
+            "example": "There are worms in the compost heap."
+          },
+          {
+            "en": "turn",
+            "ipa": "/tɜːn/",
+            "zh": "变成",
+            "level": 2,
+            "pos": "v",
+            "example": "The worms turn the vegetable peelings into compost."
+          },
+          {
+            "en": "grow",
+            "ipa": "/ɡrəʊ/",
+            "zh": "生长",
+            "level": 1,
+            "pos": "v",
+            "example": "Compost helps the plants grow."
+          }
+        ],
+        "lines": [
+          {
+            "en": "The worms turn the vegetable peelings into compost.",
+            "zh": "蚯蚓把蔬菜果皮变成堆肥。",
+            "why": "一句话说清变化过程，孩子容易复述。",
+            "grammar": "turn A into B：把A变成B",
+            "repeat": true
+          },
+          {
+            "en": "Compost helps the plants grow.",
+            "zh": "堆肥帮助植物生长。",
+            "why": "点出本集因果，可边浇花边说。",
+            "grammar": "help sb do sth：帮助某人做某事",
+            "repeat": true
+          },
+          {
+            "en": "There are worms in the compost heap.",
+            "zh": "堆肥堆里有蚯蚓。",
+            "why": "练习There are加复数的句型。",
+            "grammar": "There are + 复数名词",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "佩奇和乔治把什么送到了爷爷的堆肥堆？",
+            "expect": "蔬菜果皮"
+          },
+          {
+            "type": "想象",
+            "q": "如果你有一小桶果皮，你会把它倒在哪里？",
+            "expect": "堆肥堆、花盆或菜园"
+          },
+          {
+            "type": "判断",
+            "q": "蚯蚓在堆肥里是帮忙还是捣乱？",
+            "expect": "帮忙，它们把果皮变成堆肥"
+          }
+        ],
+        "play": {
+          "activity": "在家做「果皮堆肥小罐」：透明罐里放一层土一层果皮，贴日期便签。孩子当「蚯蚓小助手」，每天观察并说英文句型。",
+          "duration_min": 15,
+          "materials": [
+            "透明塑料罐",
+            "土",
+            "香蕉皮或菜叶",
+            "喷壶",
+            "便签"
+          ],
+          "indoor": true,
+          "lang_en": "The worms turn the peelings into compost. / Compost helps the plants grow."
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "compost重音在第一个音节：COM-post，不要读成com-POST。"
+          },
+          {
+            "kind": "安全",
+            "text": "观察蚯蚓后要洗手；堆肥罐只放果皮菜叶，不放肉和油。"
+          },
+          {
+            "kind": "育儿",
+            "text": "让孩子负责每天倒果皮，感受自己能帮植物长大。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "蚯蚓把蔬菜果皮变成了什么？",
+            "options": [
+              "堆肥",
+              "沙子",
+              "水"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "compost是什么意思？",
+            "options": [
+              "堆肥",
+              "垃圾车",
+              "花盆"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          },
+          {
+            "q": "堆肥对植物有什么好处？",
+            "options": [
+              "帮助植物生长",
+              "让植物变冷",
+              "让植物睡觉"
+            ],
+            "answer": 0,
+            "kind": "常识"
+          }
+        ],
+        "review": {
+          "recall_prompt": "蚯蚓把蔬菜果皮变成了什么？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-08",
+      "day": 112,
+      "date": "2027-01-10",
+      "title": {
+        "zh": "Richard Rabbit Comes to Play",
+        "en": "Richard Rabbit Comes to Play"
+      },
+      "day_type": "复习日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "Richard Rabbit来找George玩，Suzy Sheep来找Peppa玩。男孩和女孩想玩的游戏不一样，谁也不愿玩对方的游戏；最后大家一起跳泥坑，玩得特别开心。",
+          "source": "llm",
+          "source_en": "Richard Rabbit comes to play with George, while Suzy Sheep comes to play with Peppa. The little boys don't want to play the same games as Peppa and Suzy, so they all play jumping up and down in muddle puddles."
+        },
+        "core": {
+          "lesson": "朋友爱好不同，也能商量一起玩。",
+          "keywords": [
+            "朋友",
+            "游戏",
+            "泥坑",
+            "一起玩"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "友谊",
+          "合作",
+          "游戏",
+          "分享"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "Richard Rabbit来找George玩，Suzy来找Peppa。",
+            "en": "Richard Rabbit has come to play with George."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "女孩想玩女孩的游戏，男孩想玩男孩的游戏，各玩各的。",
+            "en": ""
+          },
+          {
+            "stage": "转折",
+            "desc": "两边想玩的游戏不一样，谁也不愿让步。",
+            "en": ""
+          },
+          {
+            "stage": "小冲突",
+            "desc": "Peppa提议一起玩，男孩们摇头拒绝。",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "有人提议跳泥坑，大家眼睛一亮。",
+            "en": "Jumping up and down in muddy puddles!"
+          },
+          {
+            "stage": "解决",
+            "desc": "四个孩子一起在泥坑里跳上跳下。",
+            "en": "Everyone loves jumping up and down in muddy puddles."
+          }
+        ],
+        "roles": [
+          {
+            "who": "Richard Rabbit",
+            "emotion_path": "期待→失落→快乐",
+            "learned": "可以和朋友商量玩什么。",
+            "say": "Jumping up and down in muddy puddles!"
+          },
+          {
+            "who": "George",
+            "emotion_path": "平静→失落→快乐",
+            "learned": "和好朋友一起跳泥坑最开心。",
+            "say": "Jumping up and down in muddy puddles!"
+          },
+          {
+            "who": "Suzy Sheep",
+            "emotion_path": "快乐→失望→快乐",
+            "learned": "女孩也可以加入男孩的游戏。",
+            "say": "Let's all play together!"
+          },
+          {
+            "who": "Peppa",
+            "emotion_path": "快乐→生气→快乐",
+            "learned": "想一起玩就要先商量。",
+            "say": "Let's all play together!"
+          }
+        ],
+        "words": [
+          {
+            "en": "rabbit",
+            "ipa": "/ˈræbɪt/",
+            "zh": "兔子",
+            "level": 1,
+            "pos": "n",
+            "example": "Richard Rabbit has come to play with George."
+          },
+          {
+            "en": "sheep",
+            "ipa": "/ʃiːp/",
+            "zh": "绵羊",
+            "level": 1,
+            "pos": "n",
+            "example": "Suzy Sheep has come to play with Peppa."
+          },
+          {
+            "en": "muddy",
+            "ipa": "/ˈmʌdi/",
+            "zh": "泥泞的",
+            "level": 2,
+            "pos": "adj",
+            "example": "Everyone loves jumping up and down in muddy puddles."
+          },
+          {
+            "en": "puddle",
+            "ipa": "/ˈpʌdl/",
+            "zh": "水坑",
+            "level": 2,
+            "pos": "n",
+            "example": "Everyone loves jumping up and down in muddy puddles."
+          },
+          {
+            "en": "jump",
+            "ipa": "/dʒʌmp/",
+            "zh": "跳",
+            "level": 1,
+            "pos": "v",
+            "example": "Everyone loves jumping up and down in muddy puddles."
+          },
+          {
+            "en": "play",
+            "ipa": "/pleɪ/",
+            "zh": "玩",
+            "level": 1,
+            "pos": "v",
+            "example": "Richard Rabbit has come to play with George."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Richard Rabbit has come to play with George.",
+            "zh": "Richard Rabbit来找George玩了。",
+            "why": "用has come to play介绍来玩的人，名字要听清。",
+            "grammar": "现在完成时：has come to + 动词原形",
+            "repeat": true
+          },
+          {
+            "en": "Suzy Sheep has come to play with Peppa.",
+            "zh": "Suzy Sheep来找Peppa玩了。",
+            "why": "平行句型，帮孩子记住两位小客人。",
+            "grammar": "现在完成时：has come to + 动词原形",
+            "repeat": true
+          },
+          {
+            "en": "Everyone loves jumping up and down in muddy puddles.",
+            "zh": "大家都喜欢在泥坑里跳上跳下。",
+            "why": "love doing sth.表达喜欢做某事，收束剧情。",
+            "grammar": "love + 动名词；up and down",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "本集里谁来找George玩？",
+            "expect": "Richard Rabbit。"
+          },
+          {
+            "type": "想象",
+            "q": "如果你是Peppa，会想什么游戏让男孩也加入？",
+            "expect": "开放式回答，如跳泥坑、赛跑。"
+          },
+          {
+            "type": "判断",
+            "q": "男孩们一开始愿意玩女孩的游戏吗？",
+            "expect": "不愿意。"
+          }
+        ],
+        "play": {
+          "activity": "用棕色毯子铺成“泥坑”，家长和孩子轮流说“Jumping up and down in muddy puddles!”再一起原地跳，跳完一起擦脚。",
+          "duration_min": 8,
+          "materials": [
+            "棕色毯子或纸板",
+            "湿巾"
+          ],
+          "indoor": true,
+          "lang_en": "Jumping up and down in muddy puddles!"
+        },
+        "tips": [
+          {
+            "kind": "育儿",
+            "text": "孩子不愿分享游戏时，先接纳情绪，再引导商量轮流玩。"
+          },
+          {
+            "kind": "安全",
+            "text": "室内跳“泥坑”先清空周围硬物，铺软垫，避免滑倒。"
+          },
+          {
+            "kind": "发音",
+            "text": "puddle读/ˈpʌdl/，重音在前，/ʌ/像短促的“阿”。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "谁来找George玩？",
+            "options": [
+              "Richard Rabbit",
+              "Suzy Sheep"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "最后大家一起玩什么？",
+            "options": [
+              "跳泥坑",
+              "看书",
+              "搭积木"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "“muddy puddles”是什么意思？",
+            "options": [
+              "泥坑",
+              "水杯",
+              "雨伞"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "Richard和Suzy分别来找谁玩？最后大家怎么一起玩？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-09",
+      "day": 113,
+      "date": "2027-01-11",
+      "title": {
+        "zh": "Fun Run",
+        "en": "Fun Run"
+      },
+      "day_type": "新剧日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "学校屋顶需要修理，大家举办趣味跑来筹钱。爸爸猪不太擅长跑步，比赛时落在后面，一只黄蜂突然追着他，他吓得飞快冲过终点并赢得比赛，屋顶也筹到了修理费。",
+          "source": "llm",
+          "source_en": "Daddy Pig struggled to run a race to raise money to fix the school roof, but finds it far easier when a wasp is chasing him."
+        },
+        "core": {
+          "lesson": "遇到害怕的事也能爆发出力量，参与比输赢重要。",
+          "keywords": [
+            "趣味跑",
+            "黄蜂",
+            "筹款",
+            "参与"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "勇气",
+          "参与",
+          "筹款"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "学校屋顶需要修理，大家办趣味跑筹钱。",
+            "en": "The school roof needs repairing."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "爸爸猪不太擅长跑步，却还是参加比赛。",
+            "en": "Daddy Pig is not very good at running."
+          },
+          {
+            "stage": "转折",
+            "desc": "比赛开始，爸爸猪慢慢落在后面。",
+            "en": ""
+          },
+          {
+            "stage": "小冲突",
+            "desc": "一只黄蜂出现，追着爸爸猪跑。",
+            "en": "A wasp is chasing Daddy Pig."
+          },
+          {
+            "stage": "高潮",
+            "desc": "爸爸猪被追得飞快，冲过终点。",
+            "en": "Daddy Pig runs very fast."
+          },
+          {
+            "stage": "解决",
+            "desc": "爸爸猪赢得比赛，筹到修屋顶的钱。",
+            "en": "Daddy Pig has won the race."
+          }
+        ],
+        "roles": [
+          {
+            "who": "Daddy Pig",
+            "emotion_path": "自信→害怕→骄傲",
+            "learned": "被追也能跑快，别小看自己",
+            "say": "A wasp!"
+          },
+          {
+            "who": "Peppa",
+            "emotion_path": "开心→紧张→快乐",
+            "learned": "参与比赛也很重要",
+            "say": "Well done, Daddy!"
+          },
+          {
+            "who": "Mummy Pig",
+            "emotion_path": "平静→紧张→快乐",
+            "learned": "家人要互相鼓励",
+            "say": "You did it, Daddy Pig!"
+          }
+        ],
+        "words": [
+          {
+            "en": "race",
+            "ipa": "/reɪs/",
+            "zh": "比赛",
+            "level": 2,
+            "pos": "n",
+            "example": "Daddy Pig has won the race."
+          },
+          {
+            "en": "roof",
+            "ipa": "/ruːf/",
+            "zh": "屋顶",
+            "level": 2,
+            "pos": "n",
+            "example": "The school roof needs repairing."
+          },
+          {
+            "en": "wasp",
+            "ipa": "/wɒsp/",
+            "zh": "黄蜂",
+            "level": 2,
+            "pos": "n",
+            "example": "A wasp is chasing Daddy Pig."
+          },
+          {
+            "en": "chase",
+            "ipa": "/tʃeɪs/",
+            "zh": "追赶",
+            "level": 2,
+            "pos": "v",
+            "example": "A wasp is chasing Daddy Pig."
+          },
+          {
+            "en": "fast",
+            "ipa": "/fɑːst/",
+            "zh": "快地",
+            "level": 1,
+            "pos": "adv",
+            "example": "Daddy Pig runs very fast."
+          },
+          {
+            "en": "won",
+            "ipa": "/wʌn/",
+            "zh": "赢得（win的过去分词）",
+            "level": 2,
+            "pos": "v",
+            "example": "Daddy Pig has won the race."
+          }
+        ],
+        "lines": [
+          {
+            "en": "The school roof needs repairing.",
+            "zh": "学校屋顶需要修理。",
+            "why": "交代趣味跑筹款的原因，need doing 表需要被修。",
+            "grammar": "need + doing",
+            "repeat": true
+          },
+          {
+            "en": "Daddy Pig is not very good at running.",
+            "zh": "爸爸猪不太擅长跑步。",
+            "why": "铺垫爸爸猪参赛的困难，be good at doing。",
+            "grammar": "be good at + doing",
+            "repeat": true
+          },
+          {
+            "en": "A wasp is chasing Daddy Pig.",
+            "zh": "一只黄蜂正在追爸爸猪。",
+            "why": "转折点，现在进行时描述正在发生的事。",
+            "grammar": "present continuous",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "爸爸猪在比赛中为什么突然跑得飞快？",
+            "expect": "因为一只黄蜂在追他。"
+          },
+          {
+            "type": "想象",
+            "q": "如果你被黄蜂追，会怎样保护自己？",
+            "expect": "慢慢走开，不拍打，找大人帮忙。"
+          },
+          {
+            "type": "判断",
+            "q": "爸爸猪平时真的很擅长跑步吗？",
+            "expect": "不是，他不太擅长跑步。"
+          },
+          {
+            "type": "联系生活",
+            "q": "你参加过需要坚持的比赛吗？",
+            "expect": "说出自己的经历和感受。"
+          }
+        ],
+        "play": {
+          "activity": "在家办「趣味跑筹款」：胶带贴终点线，孩子当爸爸猪跑，家长拿黄色纸片当黄蜂在后面追；到终点投硬币进小盒，说英文句型。",
+          "duration_min": 10,
+          "materials": [
+            "胶带",
+            "黄色纸片",
+            "硬币",
+            "小盒子"
+          ],
+          "indoor": true,
+          "lang_en": "A wasp is chasing Daddy Pig! Daddy Pig has won the race!"
+        },
+        "tips": [
+          {
+            "kind": "安全",
+            "text": "被黄蜂追时别拍打，护住头脸慢慢离开，尽快找大人。"
+          },
+          {
+            "kind": "发音",
+            "text": "wasp /wɒsp/ 结尾 /sp/ 要轻，不要读成 was。"
+          },
+          {
+            "kind": "育儿",
+            "text": "输赢之外，肯定孩子坚持跑完的努力。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "爸爸猪为什么跑得飞快？",
+            "options": [
+              "被黄蜂追",
+              "想拿第一",
+              "赶着回家"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "趣味跑是为了筹钱修什么？",
+            "options": [
+              "学校屋顶",
+              "公园长椅",
+              "图书馆"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "wasp 是什么？",
+            "options": [
+              "黄蜂",
+              "蝴蝶",
+              "蜜蜂"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "爸爸猪在趣味跑中为什么突然跑得很快？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-10",
+      "day": 114,
+      "date": "2027-01-12",
+      "title": {
+        "zh": "Washing",
+        "en": "Washing"
+      },
+      "day_type": "台词日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "爸爸猪把干净的足球衫挂出去晾，佩奇、乔治和妈妈却把泥溅到上面。大家把衬衫放进洗衣机，佩奇又放进红裙子，结果爸爸的足球衫被染成了粉红色。",
+          "source": "llm",
+          "source_en": "Daddy Pig hangs his clean football shirt out to dry, but Peppa, George and Mummy splash it with mud. They put it in the wash, but Peppa puts her red dress in too - which turns Daddy's shirt pink."
+        },
+        "core": {
+          "lesson": "衣服要分开洗，红色会染色；弄脏了再一起想办法。",
+          "keywords": [
+            "足球衫",
+            "染色",
+            "分开洗"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "洗涤",
+          "颜色",
+          "家庭"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "爸爸猪把干净的足球衫挂出去晾。",
+            "en": ""
+          },
+          {
+            "stage": "铺垫",
+            "desc": "佩奇、乔治和妈妈玩泥时把衬衫溅脏。",
+            "en": ""
+          },
+          {
+            "stage": "转折",
+            "desc": "大家把脏衬衫放进洗衣机清洗。",
+            "en": ""
+          },
+          {
+            "stage": "小冲突",
+            "desc": "佩奇把自己的红裙子也放进洗衣机。",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "洗完后爸爸的足球衫变成粉红色。",
+            "en": "It's pink!"
+          },
+          {
+            "stage": "结尾",
+            "desc": "爸爸猪看到粉色足球衫很意外。",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "爸爸猪",
+            "emotion_path": "平静→生气→意外→平静",
+            "learned": "衣服染色会变颜色，要分开洗。",
+            "say": "我的足球衫怎么变粉了？"
+          },
+          {
+            "who": "佩奇",
+            "emotion_path": "快乐→紧张→快乐",
+            "learned": "红裙子会染到别的衣服。",
+            "say": "我也想把红裙子洗一洗。"
+          },
+          {
+            "who": "妈妈猪",
+            "emotion_path": "平静→担心→平静",
+            "learned": "发现染色后一起安慰家人。",
+            "say": "别担心，我们一起洗。"
+          }
+        ],
+        "words": [
+          {
+            "en": "shirt",
+            "ipa": "/ʃɜːt/",
+            "zh": "衬衫",
+            "level": 1,
+            "pos": "n",
+            "example": "It's my football shirt!"
+          },
+          {
+            "en": "wash",
+            "ipa": "/wɒʃ/",
+            "zh": "洗",
+            "level": 1,
+            "pos": "v",
+            "example": "We can wash it."
+          },
+          {
+            "en": "pink",
+            "ipa": "/pɪŋk/",
+            "zh": "粉红色的",
+            "level": 1,
+            "pos": "adj",
+            "example": "It's pink!"
+          }
+        ],
+        "lines": [
+          {
+            "en": "We can wash it.",
+            "zh": "我们可以洗一洗它。",
+            "why": "用 can 提出解决办法，适合亲子跟读。",
+            "grammar": "can + 动词原形",
+            "repeat": true
+          },
+          {
+            "en": "It's pink!",
+            "zh": "它是粉红色的！",
+            "why": "用 It's + 颜色说结果，孩子能快速模仿。",
+            "grammar": "It's + 颜色形容词",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "爸爸的足球衫最后变成了什么颜色？",
+            "expect": "粉红色。"
+          },
+          {
+            "type": "判断",
+            "q": "红裙子和白衬衫能一起洗吗？",
+            "expect": "不能，红色会染到白衬衫上。"
+          },
+          {
+            "type": "想象",
+            "q": "如果你是佩奇，会怎样帮爸爸把衬衫变回白色？",
+            "expect": "先承认错误，再和妈妈一起想办法分开洗或漂白。"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「洗衣分类小游戏」：准备白袜子和红布、两个水盆，孩子当洗衣管理员，先把衣物分类，再说 We can wash it. 和 It's pink!",
+          "duration_min": 10,
+          "materials": [
+            "白袜子",
+            "红布",
+            "两个水盆",
+            "水"
+          ],
+          "indoor": true,
+          "lang_en": "We can wash it. / It's pink!"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "shirt 的 sh 发 /ʃ/，不要读成 s；pink 的 p 轻送气。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子弄脏衣服时先共情，再一起想办法解决。"
+          },
+          {
+            "kind": "安全",
+            "text": "洗衣液和洗衣机门要放在孩子够不到的地方，成人全程看护。"
+          },
+          {
+            "kind": "文化",
+            "text": "英国家庭常把洗好的衣服挂到户外晾晒。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "爸爸的足球衫最后变成什么颜色？",
+            "options": [
+              "白色",
+              "粉红色",
+              "蓝色"
+            ],
+            "answer": 1,
+            "kind": "剧情"
+          },
+          {
+            "q": "红裙子和白衬衫一起洗，最可能怎样？",
+            "options": [
+              "更白",
+              "被染色",
+              "变干"
+            ],
+            "answer": 1,
+            "kind": "常识"
+          },
+          {
+            "q": "“It's pink!”中 pink 是什么意思？",
+            "options": [
+              "粉红色",
+              "白色",
+              "绿色"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "爸爸的足球衫为什么变成粉红色？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-12",
+      "day": 116,
+      "date": "2027-01-14",
+      "title": {
+        "zh": "Delphine Donkey",
+        "en": "Delphine Donkey"
+      },
+      "day_type": "动手日",
+      "difficulty": "中等",
+      "airdate": "2010-11-13",
+      "content": {
+        "plot": {
+          "summary": "佩奇的法国朋友Delphine Donkey来她家做客。佩奇带Delphine去幼儿园参观，小朋友们都欢迎她。Delphine不会唱班里的Bing Bong Song，大家一起教她唱这首全班最爱的歌，Delphine很快学会了。",
+          "source": "llm",
+          "source_en": "Peppa's French friend Delphine Donkey comes to stay. Peppa takes Delphine to playgroup for a visit, where they teach her the 'Bing Bong Song', the class' favourite song to sing."
+        },
+        "core": {
+          "lesson": "新朋友来自不同地方，耐心教她就能一起玩。",
+          "keywords": [
+            "新朋友",
+            "法国",
+            "唱歌"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "友谊",
+          "跨文化",
+          "音乐"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "佩奇的法国朋友Delphine来家里做客",
+            "en": "Delphine is from France."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "佩奇带Delphine去幼儿园参观",
+            "en": ""
+          },
+          {
+            "stage": "转折",
+            "desc": "小朋友们热情欢迎这位法国新朋友",
+            "en": "Bonjour, Peppa!"
+          },
+          {
+            "stage": "小冲突",
+            "desc": "Delphine不会唱班里的歌，有点不好意思",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "大家一起教Delphine唱Bing Bong Song",
+            "en": "This is the Bing Bong Song."
+          },
+          {
+            "stage": "结尾",
+            "desc": "Delphine学会这首歌，和大家一起唱",
+            "en": ""
+          }
+        ],
+        "roles": [
+          {
+            "who": "Delphine",
+            "emotion_path": "紧张→开心",
+            "learned": "学会用歌声和新朋友一起玩",
+            "say": "Bonjour, Peppa!"
+          },
+          {
+            "who": "佩奇",
+            "emotion_path": "开心→骄傲",
+            "learned": "主动带新朋友参观幼儿园",
+            "say": "This is the Bing Bong Song."
+          }
+        ],
+        "words": [
+          {
+            "en": "donkey",
+            "ipa": "/ˈdɒŋki/",
+            "zh": "驴",
+            "level": 1,
+            "pos": "n",
+            "example": "This is Delphine Donkey."
+          },
+          {
+            "en": "France",
+            "ipa": "/frɑːns/",
+            "zh": "法国",
+            "level": 2,
+            "pos": "n",
+            "example": "Delphine is from France."
+          },
+          {
+            "en": "friend",
+            "ipa": "/frend/",
+            "zh": "朋友",
+            "level": 1,
+            "pos": "n",
+            "example": "Delphine is Peppa's friend."
+          },
+          {
+            "en": "song",
+            "ipa": "/sɒŋ/",
+            "zh": "歌",
+            "level": 1,
+            "pos": "n",
+            "example": "This is the Bing Bong Song."
+          },
+          {
+            "en": "favourite",
+            "ipa": "/ˈfeɪvərɪt/",
+            "zh": "最喜欢的",
+            "level": 2,
+            "pos": "adj",
+            "example": "It's our favourite song."
+          },
+          {
+            "en": "visit",
+            "ipa": "/ˈvɪzɪt/",
+            "zh": "参观",
+            "level": 2,
+            "pos": "v",
+            "example": "Delphine has come to visit."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Bonjour, Peppa!",
+            "zh": "你好，佩奇！",
+            "why": "Delphine用法语打招呼，点出她来自法国。",
+            "grammar": "Bonjour是法语「你好」，见面打招呼用。",
+            "repeat": true
+          },
+          {
+            "en": "Delphine is from France.",
+            "zh": "Delphine来自法国。",
+            "why": "be from句型介绍来处，可替换成自己的城市。",
+            "grammar": "主语+is/are+from+地点。",
+            "repeat": true
+          },
+          {
+            "en": "This is the Bing Bong Song.",
+            "zh": "这是《叮咚歌》。",
+            "why": "介绍全班最爱的歌，是本集核心情节。",
+            "grammar": "This is...用来介绍人或物。",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "Delphine是从哪个国家来的？",
+            "expect": "法国。"
+          },
+          {
+            "type": "想象",
+            "q": "如果你是佩奇，会用什么办法教Delphine唱这首歌？",
+            "expect": "一句一句慢慢唱，加上拍手动作。"
+          },
+          {
+            "type": "判断",
+            "q": "Delphine不会唱班里的歌，小朋友们会嘲笑她吗？",
+            "expect": "不会，大家一起耐心教她唱。"
+          },
+          {
+            "type": "预测",
+            "q": "学会Bing Bong Song后，Delphine会唱给谁听？",
+            "expect": "唱给法国的家人听。"
+          }
+        ],
+        "play": {
+          "activity": "玩「叮咚歌小课堂」：孩子抱一个玩偶当新朋友Delphine，拍手打节奏唱Bing Bong Song，一句一句教玩偶跟唱，再请家长当同学一起合唱。",
+          "duration_min": 8,
+          "materials": [
+            "玩偶或毛绒玩具",
+            "小鼓或两个锅盖",
+            "节奏卡片"
+          ],
+          "indoor": true,
+          "lang_en": "This is the Bing Bong Song. Let's sing together!"
+        },
+        "tips": [
+          {
+            "kind": "文化",
+            "text": "法国人见面说Bonjour（你好），可让孩子和玩偶互道Bonjour。"
+          },
+          {
+            "kind": "发音",
+            "text": "Bing Bong读/bɪŋ bɒŋ/，边拍手边唱节奏更清楚。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子当小老师教玩偶时多肯定，体验「我会教别人」的成就感。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Delphine来自哪个国家？",
+            "options": [
+              "法国",
+              "英国",
+              "中国"
+            ],
+            "answer": 0,
+            "kind": "常识"
+          },
+          {
+            "q": "小朋友们教Delphine唱哪首歌？",
+            "options": [
+              "Bing Bong Song",
+              "生日歌",
+              "摇篮曲"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "Bonjour是什么意思？",
+            "options": [
+              "你好",
+              "再见",
+              "谢谢"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "Delphine从哪儿来？大家教她唱哪首歌？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-14",
+      "day": 118,
+      "date": "2027-01-16",
+      "title": {
+        "zh": "Princess Peppa",
+        "en": "Princess Peppa"
+      },
+      "day_type": "家庭日",
+      "difficulty": "中等",
+      "airdate": "2009-11-02",
+      "content": {
+        "plot": {
+          "summary": "爷爷奶奶来佩奇家吃晚饭，晚饭后佩奇和乔治却不肯去睡觉。爸爸猪只好给他们讲了一个公主的故事：从前有一位公主叫佩奇。故事讲完，两个孩子才终于安静下来睡着了。",
+          "source": "llm",
+          "source_en": "Granny and Grandpa Pig come for a dinner party with Mummy and Daddy Pig, but Peppa and George are too tired to go to bed, until they are told a story."
+        },
+        "core": {
+          "lesson": "睡前听个小故事，也能开开心心去睡觉。",
+          "keywords": [
+            "公主",
+            "讲故事",
+            "睡前",
+            "一家人"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "睡前故事",
+          "童话想象",
+          "家人陪伴"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "爷爷奶奶来佩奇家吃晚饭，一家人很开心。",
+            "en": ""
+          },
+          {
+            "stage": "铺垫",
+            "desc": "晚饭后到了睡觉时间，佩奇和乔治却说还不困。",
+            "en": ""
+          },
+          {
+            "stage": "转折",
+            "desc": "爸爸猪决定讲一个公主的故事来哄他们睡觉。",
+            "en": "Once upon a time, there was a princess called Peppa."
+          },
+          {
+            "stage": "高潮",
+            "desc": "故事里的公主佩奇经历奇遇，两个孩子听得入迷。",
+            "en": ""
+          },
+          {
+            "stage": "结尾",
+            "desc": "故事幸福收尾，佩奇和乔治终于安心睡着了。",
+            "en": "And they all lived happily ever after."
+          }
+        ],
+        "roles": [
+          {
+            "who": "佩奇",
+            "emotion_path": "兴奋→好奇→平静",
+            "learned": "听完故事愿意乖乖睡觉了",
+            "say": "再讲一个故事吧！"
+          },
+          {
+            "who": "爸爸猪",
+            "emotion_path": "平静→开心→平静",
+            "learned": "用故事比催促更管用",
+            "say": "Once upon a time..."
+          },
+          {
+            "who": "乔治",
+            "emotion_path": "兴奋→好奇→平静",
+            "learned": "听着故事就困了",
+            "say": "我还想听！"
+          }
+        ],
+        "words": [
+          {
+            "en": "princess",
+            "ipa": "/ˌprɪnˈses/",
+            "zh": "公主",
+            "level": 1,
+            "pos": "n",
+            "example": "Once upon a time, there was a princess called Peppa."
+          },
+          {
+            "en": "tired",
+            "ipa": "/ˈtaɪəd/",
+            "zh": "累的；困的",
+            "level": 1,
+            "pos": "adj",
+            "example": "Peppa and George are too tired to go to bed."
+          },
+          {
+            "en": "dinner",
+            "ipa": "/ˈdɪnə/",
+            "zh": "晚餐",
+            "level": 1,
+            "pos": "n",
+            "example": "Granny and Grandpa Pig come for a dinner party."
+          },
+          {
+            "en": "story",
+            "ipa": "/ˈstɔːri/",
+            "zh": "故事",
+            "level": 1,
+            "pos": "n",
+            "example": "until they are told a story."
+          },
+          {
+            "en": "happily",
+            "ipa": "/ˈhæpɪli/",
+            "zh": "快乐地；幸福地",
+            "level": 2,
+            "pos": "adv",
+            "example": "And they all lived happily ever after."
+          },
+          {
+            "en": "once upon a time",
+            "ipa": "/wʌns əˈpɒn ə taɪm/",
+            "zh": "从前",
+            "level": 3,
+            "pos": "phrase",
+            "example": "Once upon a time, there was a princess called Peppa."
+          }
+        ],
+        "lines": [
+          {
+            "en": "Once upon a time, there was a princess called Peppa.",
+            "zh": "从前，有一位公主叫佩奇。",
+            "why": "童话最经典的开头，用 there was 引出人物。",
+            "grammar": "there was + 名词（过去时存在句）",
+            "repeat": true
+          },
+          {
+            "en": "And they all lived happily ever after.",
+            "zh": "从此他们幸福地生活在一起。",
+            "why": "童话结尾句，lived 是 live 的过去式。",
+            "grammar": "一般过去时；happily ever after 固定搭配",
+            "repeat": true
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "爸爸猪讲的公主故事里，公主叫什么名字？",
+            "expect": "佩奇"
+          },
+          {
+            "type": "想象",
+            "q": "如果你是佩奇，你想当故事里的公主还是骑士？为什么？",
+            "expect": "说出自己的选择和理由"
+          },
+          {
+            "type": "预测",
+            "q": "如果爸爸猪不讲故事，佩奇和乔治会乖乖睡觉吗？",
+            "expect": "预测他们还会爬下床"
+          },
+          {
+            "type": "判断",
+            "q": "故事是爸爸猪讲的，还是妈妈猪讲的？",
+            "expect": "爸爸猪"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「公主与骑士小剧场」：关灯用手电当月光，孩子当讲故事的人，用 Once upon a time... 开头编一个公主故事，家长当听众，结尾一起说 And they all lived happily ever after.",
+          "duration_min": 10,
+          "materials": [
+            "手电筒",
+            "小毯子（当城堡帐篷）",
+            "玩偶"
+          ],
+          "indoor": true,
+          "lang_en": "Once upon a time, there was a ... / And they all lived happily ever after."
+        },
+        "tips": [
+          {
+            "kind": "育儿",
+            "text": "孩子说不困时别急着讲道理，用一个小故事当睡前仪式，更容易过渡到睡觉。"
+          },
+          {
+            "kind": "发音",
+            "text": "princess 重音在第二个音节 /prɪnˈses/，别读成 PRIH-ness。"
+          },
+          {
+            "kind": "文化",
+            "text": "Once upon a time... 与 happily ever after 是英语童话最经典的开头与结尾。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "故事里的公主叫什么名字？",
+            "options": [
+              "佩奇",
+              "苏西",
+              "瑞贝卡"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "本集的睡前故事是谁讲的？",
+            "options": [
+              "爸爸猪",
+              "妈妈猪",
+              "爷爷猪"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "princess 是什么意思？",
+            "options": [
+              "公主",
+              "王子",
+              "骑士"
+            ],
+            "answer": 0,
+            "kind": "词汇"
+          }
+        ],
+        "review": {
+          "recall_prompt": "爸爸猪讲的公主故事是怎么开头的？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
+    },
+    {
+      "ep": "3-16",
+      "day": 120,
+      "date": "2027-01-18",
+      "title": {
+        "zh": "Danny's Pirate Party",
+        "en": "Danny's Pirate Party"
+      },
+      "day_type": "新剧日",
+      "difficulty": "中等",
+      "airdate": "2009-11-04",
+      "content": {
+        "plot": {
+          "summary": "今天是丹尼狗的生日，狗爷爷和猪爷爷扮成海盗来帮忙。孩子们也扮成小海盗，跟着一张藏宝图在花园里东找西找，挖了一个大坑，最后一起找到了宝藏，开心地庆祝生日。",
+          "source": "llm",
+          "source_en": "It's Danny Dog's birthday, and with the help of Grandad Dog and Grandpa Pig, the children take part in a pirate treasure hunt."
+        },
+        "core": {
+          "lesson": "一起看地图、一起动手，合作就能找到宝藏。",
+          "keywords": [
+            "海盗",
+            "藏宝图",
+            "寻宝"
+          ],
+          "emotion": "快乐"
+        },
+        "concepts": [
+          "海盗",
+          "藏宝图",
+          "生日会",
+          "合作"
+        ],
+        "beats": [
+          {
+            "stage": "开场",
+            "desc": "丹尼狗的生日会开始了，孩子们扮成小海盗。",
+            "en": "Danny Dog's birthday party is today."
+          },
+          {
+            "stage": "铺垫",
+            "desc": "狗爷爷和猪爷爷也扮成海盗，来给大家帮忙。",
+            "en": "Ahoy there, me hearties!"
+          },
+          {
+            "stage": "转折",
+            "desc": "爷爷们拿出藏宝图，教大家看 X 找位置。",
+            "en": "X marks the spot."
+          },
+          {
+            "stage": "小冲突",
+            "desc": "大家挖了一个大坑，可宝藏还没出现。",
+            "en": ""
+          },
+          {
+            "stage": "高潮",
+            "desc": "继续挖下去，终于找到了装满宝藏的箱子。",
+            "en": "We've found the treasure!"
+          },
+          {
+            "stage": "结尾",
+            "desc": "大家一起分宝藏，为丹尼狗庆祝生日。",
+            "en": "Happy birthday, Danny!"
+          }
+        ],
+        "roles": [
+          {
+            "who": "丹尼狗",
+            "emotion_path": "期待→紧张→快乐",
+            "learned": "和朋友一起找宝藏最开心",
+            "say": "Ahoy there, me hearties!"
+          },
+          {
+            "who": "佩奇",
+            "emotion_path": "好奇→兴奋→快乐",
+            "learned": "跟着地图一步步找，就能找到宝藏",
+            "say": "X marks the spot."
+          },
+          {
+            "who": "狗爷爷",
+            "emotion_path": "平静→骄傲→快乐",
+            "learned": "给孩子提示，不如让他们自己找",
+            "say": "We've found the treasure!"
+          }
+        ],
+        "words": [
+          {
+            "en": "pirate",
+            "ipa": "/ˈpaɪrət/",
+            "zh": "海盗",
+            "level": 2,
+            "pos": "n",
+            "example": "Grandpa Pig is a pirate."
+          },
+          {
+            "en": "treasure",
+            "ipa": "/ˈtreʒə(r)/",
+            "zh": "宝藏",
+            "level": 2,
+            "pos": "n",
+            "example": "We've found the treasure!"
+          },
+          {
+            "en": "map",
+            "ipa": "/mæp/",
+            "zh": "地图",
+            "level": 1,
+            "pos": "n",
+            "example": "Follow the map!"
+          },
+          {
+            "en": "dig",
+            "ipa": "/dɪɡ/",
+            "zh": "挖",
+            "level": 2,
+            "pos": "v",
+            "example": "Let's dig here!"
+          },
+          {
+            "en": "spot",
+            "ipa": "/spɒt/",
+            "zh": "地点，位置",
+            "level": 2,
+            "pos": "n",
+            "example": "X marks the spot."
+          },
+          {
+            "en": "ahoy",
+            "ipa": "/əˈhɔɪ/",
+            "zh": "喂，嗨（船上招呼语）",
+            "level": 3,
+            "pos": "phrase",
+            "example": "Ahoy there, me hearties!"
+          }
+        ],
+        "lines": [
+          {
+            "en": "Ahoy there, me hearties!",
+            "zh": "嘿，伙计们，你们好啊！",
+            "why": "海盗式招呼语，一开口就有海盗味儿。",
+            "grammar": "me 是 my 的口语化说法；hearties 指“伙伴们”，常用复数。",
+            "repeat": true
+          },
+          {
+            "en": "X marks the spot.",
+            "zh": "X 标出了那个位置。",
+            "why": "寻宝图上的经典说法，孩子一看就懂。",
+            "grammar": "mark 是动词“标记”，主语 X 为第三人称单数，故用 marks。",
+            "repeat": true
+          },
+          {
+            "en": "We've found the treasure!",
+            "zh": "我们找到宝藏啦！",
+            "why": "找到东西时最自然的欢呼句。",
+            "grammar": "have/has + 过去分词构成现在完成时，表示“已经找到了”。",
+            "repeat": false
+          }
+        ],
+        "ask": [
+          {
+            "type": "回忆",
+            "q": "丹尼狗的生日会上，是谁扮成海盗来帮忙？",
+            "expect": "狗爷爷和猪爷爷"
+          },
+          {
+            "type": "想象",
+            "q": "如果你去寻宝，会带什么工具？",
+            "expect": "铲子、地图、篮子等"
+          },
+          {
+            "type": "预测",
+            "q": "挖了一个大坑还没找到宝藏，接下来会怎样？",
+            "expect": "继续挖或照地图换个地方找"
+          },
+          {
+            "type": "判断",
+            "q": "为什么大家能一起找到宝藏？",
+            "expect": "因为一起看地图、一起动手合作"
+          }
+        ],
+        "play": {
+          "activity": "在家玩「海盗寻宝图」：家长用彩笔画一张简单藏宝图，用 X 标出位置，把硬币或小玩具藏在沙发下、花盆边。孩子当小海盗，说一句 “X marks the spot!” 再照着图找，找到后一起数宝藏。",
+          "duration_min": 15,
+          "materials": [
+            "白纸",
+            "彩笔",
+            "硬币或小玩具",
+            "小勺子（当铲子）"
+          ],
+          "indoor": true,
+          "lang_en": "Ahoy there, me hearties! / X marks the spot! / We've found the treasure!"
+        },
+        "tips": [
+          {
+            "kind": "发音",
+            "text": "treasure 中的 -sure 读 /ʒə/，别读成 /s/；pirate 重音在第一音节。"
+          },
+          {
+            "kind": "文化",
+            "text": "海盗常用 Ahoy 打招呼，寻宝图上用 X marks the spot 表示宝藏位置。"
+          },
+          {
+            "kind": "育儿",
+            "text": "孩子找不到时先别急着给答案，让他自己对照地图找，过程比结果更重要。"
+          },
+          {
+            "kind": "安全",
+            "text": "在家寻宝别真的挖土或翻高柜，选安全角落；小件物品别留给小宝单独玩。"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "谁扮成海盗帮孩子们寻宝？",
+            "options": [
+              "狗爷爷和猪爷爷",
+              "兔小姐",
+              "猪爸爸"
+            ],
+            "answer": 0,
+            "kind": "剧情"
+          },
+          {
+            "q": "X marks the spot 里的 X 表示什么？",
+            "options": [
+              "宝藏的位置",
+              "一个字母",
+              "一把叉子"
+            ],
+            "answer": 0,
+            "kind": "常识"
+          },
+          {
+            "q": "寻宝时大家最好怎么做？",
+            "options": [
+              "一起看地图合作",
+              "各自跑开",
+              "坐着等别人找"
+            ],
+            "answer": 0,
+            "kind": "判断"
+          }
+        ],
+        "review": {
+          "recall_prompt": "丹尼狗的生日会上，爷爷们靠什么带大家找到宝藏？",
+          "review_days": [
+            1,
+            3,
+            7,
+            21
+          ],
+          "links_to": []
+        }
+      }
     }
   ]
 }
