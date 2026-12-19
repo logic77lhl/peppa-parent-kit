@@ -14,3 +14,5 @@ samples/*.pdf
 # 生成器运行时产物（失败队列、临时文件）
 *.failed.json
 *.tmp
+data/run.log
+data/*.bak

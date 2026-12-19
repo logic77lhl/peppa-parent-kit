@@ -468,12 +468,22 @@ def all_summary_episodes():
     """全部有摘要的集，带稳定序号（按 ep 排序的连续序号 1..N）。
     优化#4：day 用稳定序号，不受中断/跳过/无摘要集影响。"""
     out = []
+    # 少数集 number=None（TVMaze 特别集脏数据）。原先用 id 兜底，会生成
+    # "4-975318" 这种不合 ep 格式的编号；改为接在该季最大集号之后顺延。
+    max_num = {}
+    for season, num, raw in load_flat_episodes():
+        if isinstance(num, int):
+            max_num[season] = max(max_num.get(season, 0), num)
+    extra = {}
     for season, num, raw in load_flat_episodes():
         summary = (raw.get("summary") or "").strip()
         if not summary:
             continue
-        # 少数集 number=None（TVMaze 脏数据），用 id 兜底保证 ep 号合法唯一
-        ep_num = num if isinstance(num, int) else raw.get("id", 0)
+        if isinstance(num, int):
+            ep_num = num
+        else:
+            extra[season] = extra.get(season, 0) + 1
+            ep_num = max_num.get(season, 0) + extra[season]
         out.append({
             "ep": "%d-%02d" % (season or 0, ep_num),
             "season": season or 0, "num": num, "raw": raw,
